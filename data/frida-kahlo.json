@@ -21,7 +21,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -46,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +71,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +96,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +146,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141305848",
+      "title": "Self-Portrait Dedicated to Dr. Eloesser",
+      "date": "1940",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "frida-kahlo",
+      "artistName": "Frida Kahlo",
+      "locationId": "lucas-museum-of-narrative-art-los-angeles",
+      "location": "Lucas Museum of Narrative Art",
+      "city": "Los Angeles",
+      "country": "United States",
+      "lat": 34.015277777,
+      "lon": -118.290833333,
+      "source": "http://www.wikidata.org/entity/Q141305848",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Frida%20Kahlo%2C%20by%20Guillermo%20Kahlo%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q5588",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -321,14 +346,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
     {
       "id": "Q16038651",
       "title": "My Grandparents, My Parents, and I (Family Tree)",
-      "date": "2026",
+      "date": "1936",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "frida-kahlo",
@@ -346,7 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -371,7 +396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -396,7 +421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q5588",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     }

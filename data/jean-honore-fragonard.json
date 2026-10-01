@@ -21,7 +21,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -46,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +71,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +96,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +221,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q117217890",
+      "title": "Untitled record",
+      "date": "1775",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "bibliotheque-municipale-de-besancon-besancon",
+      "location": "Bibliothèque municipale de Besançon",
+      "city": "Besançon",
+      "country": "France",
+      "lat": 47.23611111,
+      "lon": 6.0275,
+      "source": "http://www.wikidata.org/entity/Q117217890",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeune%20couple%20%C3%A0%20la%20fen%C3%AAtre%20-%20Jean%20Honor%C3%A9%20Fragonard%20-%20MBAB%20D.843.1.17.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -308,9 +333,9 @@
       "attribution": "Accepted",
       "artistId": "jean-honore-fragonard",
       "artistName": "Jean-Honoré Fragonard",
-      "locationId": "chrysler-museum-of-art-location-unknown",
+      "locationId": "chrysler-museum-of-art-norfolk",
       "location": "Chrysler Museum of Art",
-      "city": "Location unknown",
+      "city": "Norfolk",
       "country": "United States",
       "lat": 36.857,
       "lon": -76.2924,
@@ -321,7 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -346,7 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -371,7 +396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -396,7 +421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -546,7 +571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -571,7 +596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -596,7 +621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -621,7 +646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -646,7 +671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -671,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -796,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -821,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -846,7 +871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -871,7 +896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -921,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -946,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1096,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1121,7 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1146,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1171,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1196,7 +1221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1221,7 +1246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1246,7 +1271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1271,7 +1296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1296,7 +1321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1321,7 +1346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1346,7 +1371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1371,7 +1396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1396,7 +1421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1421,7 +1446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1446,7 +1471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1471,7 +1496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1496,7 +1521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1521,7 +1546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1546,7 +1571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1571,7 +1596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1596,7 +1621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1621,7 +1646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1646,7 +1671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1671,7 +1696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1696,7 +1721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1721,7 +1746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1746,7 +1771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1771,7 +1796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1796,32 +1821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q39042360",
-      "title": "The Return of the Drove",
-      "date": "1769",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "collection-unknown-worcester",
-      "location": "Collection unknown",
-      "city": "Worcester",
-      "country": "United States",
-      "lat": 42.273055555,
-      "lon": -71.802222222,
-      "source": "http://www.wikidata.org/entity/Q39042360",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Return%20of%20the%20Drove%20by%20Jean-Honore%20Fragonard%20%281732-1806%29%20-%20IMG%207242.JPG",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1846,7 +1846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1871,7 +1871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1896,7 +1896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1921,7 +1921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1946,7 +1946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1971,7 +1971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1996,7 +1996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2021,7 +2021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2046,7 +2046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2071,7 +2071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2096,7 +2096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2121,7 +2121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2146,7 +2146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2171,7 +2171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2196,7 +2196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2221,7 +2221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2246,7 +2246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2271,7 +2271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2296,7 +2296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2321,7 +2321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2346,7 +2346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2371,7 +2371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2396,7 +2396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2421,7 +2421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2446,7 +2446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2471,7 +2471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2496,7 +2496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2521,7 +2521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2546,7 +2546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2571,7 +2571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2596,7 +2596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2621,7 +2621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2646,7 +2646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2671,62 +2671,12 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q29855862",
-      "title": "Untitled record",
-      "date": "1780",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q29855862",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q29855858",
-      "title": "Untitled record",
-      "date": "1750",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q29855858",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q29855876",
+      "id": "Q19966732",
       "title": "Untitled record",
       "date": "1762",
       "type": "Painting",
@@ -2739,164 +2689,14 @@
       "country": "Country unknown",
       "lat": 48.861111,
       "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q29855876",
+      "source": "http://www.wikidata.org/entity/Q19966732",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%2C%20bambino%20con%20fiori%2C%201780-85%20ca..JPG",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%2C%20il%20sogno%20d%27amore%20del%20guerriero%2C%20ante%201791.JPG",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q29855874",
-      "title": "Untitled record",
-      "date": "1755",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q29855874",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q29644480",
-      "title": "Untitled record",
-      "date": "1775",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q29644480",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q115670889",
-      "title": "Untitled record",
-      "date": "1765",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q115670889",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%20Vieillard%20nice.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q115675888",
-      "title": "Untitled record",
-      "date": "1768",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q115675888",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q29855863",
-      "title": "Untitled record",
-      "date": "1725",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q29855863",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q19061460",
-      "title": "Untitled record",
-      "date": "1761",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
-      "location": "Department of Paintings of the Louvre",
-      "city": "Location unknown",
-      "country": "Country unknown",
-      "lat": 48.861111,
-      "lon": 2.335833,
-      "source": "http://www.wikidata.org/entity/Q19061460",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%2C%20cascate%20di%20tivoli%2C%201761-62%20ca..JPG",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2921,7 +2721,207 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q115673544",
+      "title": "Untitled record",
+      "date": "1750",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q115673544",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q115670889",
+      "title": "Untitled record",
+      "date": "1765",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q115670889",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%20Vieillard%20nice.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q115675888",
+      "title": "Untitled record",
+      "date": "1768",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q115675888",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q29855862",
+      "title": "Untitled record",
+      "date": "1780",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q29855862",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q19061460",
+      "title": "Untitled record",
+      "date": "1761",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q19061460",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%2C%20cascate%20di%20tivoli%2C%201761-62%20ca..JPG",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q29855874",
+      "title": "Untitled record",
+      "date": "1755",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q29855874",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q29644480",
+      "title": "Untitled record",
+      "date": "1775",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q29644480",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q29855863",
+      "title": "Untitled record",
+      "date": "1725",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q29855863",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2946,7 +2946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2971,7 +2971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2996,7 +2996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3021,7 +3021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3046,7 +3046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3071,7 +3071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3096,7 +3096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3121,7 +3121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3146,7 +3146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3171,107 +3171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q70781057",
-      "title": "The Beloved Child",
-      "date": "1785",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "fogg-museum-cambridge",
-      "location": "Fogg Museum",
-      "city": "Cambridge",
-      "country": "United States",
-      "lat": 42.37409,
-      "lon": -71.114358,
-      "source": "http://www.wikidata.org/entity/Q70781057",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20The%20Beloved%20Child%20-%201961.165%20-%20Fogg%20Museum.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q70781067",
-      "title": "The First Steps",
-      "date": "1785",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "fogg-museum-cambridge",
-      "location": "Fogg Museum",
-      "city": "Cambridge",
-      "country": "United States",
-      "lat": 42.37409,
-      "lon": -71.114358,
-      "source": "http://www.wikidata.org/entity/Q70781067",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20The%20First%20Steps%20-%201961.166%20-%20Fogg%20Museum.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q70781048",
-      "title": "The Pre-arranged Flight",
-      "date": "1772",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "fogg-museum-cambridge",
-      "location": "Fogg Museum",
-      "city": "Cambridge",
-      "country": "United States",
-      "lat": 42.37409,
-      "lon": -71.114358,
-      "source": "http://www.wikidata.org/entity/Q70781048",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20The%20Pre-Arranged%20Flight%20-%201975.72%20-%20Fogg%20Museum.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q70781040",
-      "title": "Young Woman with Brown Hair",
-      "date": "1769",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "fogg-museum-cambridge",
-      "location": "Fogg Museum",
-      "city": "Cambridge",
-      "country": "United States",
-      "lat": 42.37409,
-      "lon": -71.114358,
-      "source": "http://www.wikidata.org/entity/Q70781040",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20Young%20Woman%20with%20Brown%20Hair%20-%201975.73%20-%20Fogg%20Museum.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3296,14 +3196,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q111645046",
-      "title": "\"Le Cabaret\"",
-      "date": "1757",
+      "id": "Q974414",
+      "title": "Blind Man's Bluff",
+      "date": "1760",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "jean-honore-fragonard",
@@ -3314,14 +3214,14 @@
       "country": "Austria",
       "lat": 48.2901,
       "lon": 14.292,
-      "source": "http://www.wikidata.org/entity/Q111645046",
+      "source": "http://www.wikidata.org/entity/Q974414",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Honor%C3%A9%20Fragonard%20%281732-1806%29%20-%20Le%20cabaret%20rustique%20%28Dorfschenke%29%20-%201891%20-%20F%C3%BChrermuseum.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Honor%C3%A9%20Fragonard%20%281732-1806%29%20-%20Das%20Blindekuhspiel%20-%203220%20-%20F%C3%BChrermuseum.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3346,7 +3246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3371,7 +3271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3396,7 +3296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3421,7 +3321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3446,7 +3346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3471,7 +3371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3496,7 +3396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3521,7 +3421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3546,7 +3446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3571,7 +3471,82 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q70781057",
+      "title": "The Beloved Child",
+      "date": "1785",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "harvard-art-museums-cambridge",
+      "location": "Harvard Art Museums",
+      "city": "Cambridge",
+      "country": "United States",
+      "lat": 42.37416667,
+      "lon": -71.11472222,
+      "source": "http://www.wikidata.org/entity/Q70781057",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20The%20Beloved%20Child%20-%201961.165%20-%20Fogg%20Museum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q70781067",
+      "title": "The First Steps",
+      "date": "1785",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "harvard-art-museums-cambridge",
+      "location": "Harvard Art Museums",
+      "city": "Cambridge",
+      "country": "United States",
+      "lat": 42.37416667,
+      "lon": -71.11472222,
+      "source": "http://www.wikidata.org/entity/Q70781067",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20The%20First%20Steps%20-%201961.166%20-%20Fogg%20Museum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q70781048",
+      "title": "The Pre-arranged Flight",
+      "date": "1772",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "harvard-art-museums-cambridge",
+      "location": "Harvard Art Museums",
+      "city": "Cambridge",
+      "country": "United States",
+      "lat": 42.37416667,
+      "lon": -71.11472222,
+      "source": "http://www.wikidata.org/entity/Q70781048",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20The%20Pre-Arranged%20Flight%20-%201975.72%20-%20Fogg%20Museum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3596,7 +3571,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q70781040",
+      "title": "Young Woman with Brown Hair",
+      "date": "1769",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "harvard-art-museums-cambridge",
+      "location": "Harvard Art Museums",
+      "city": "Cambridge",
+      "country": "United States",
+      "lat": 42.37416667,
+      "lon": -71.11472222,
+      "source": "http://www.wikidata.org/entity/Q70781040",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20Young%20Woman%20with%20Brown%20Hair%20-%201975.73%20-%20Fogg%20Museum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3621,7 +3621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3646,7 +3646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3671,7 +3671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3696,7 +3696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3721,7 +3721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3746,7 +3746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3771,7 +3771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3796,7 +3796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3808,9 +3808,9 @@
       "attribution": "Accepted",
       "artistId": "jean-honore-fragonard",
       "artistName": "Jean-Honoré Fragonard",
-      "locationId": "kunsthaus-zurich-district-1",
+      "locationId": "kunsthaus-zurich-zurich",
       "location": "Kunsthaus Zürich",
-      "city": "District 1",
+      "city": "Zurich",
       "country": "Switzerland",
       "lat": 47.370277777,
       "lon": 8.548055555,
@@ -3821,7 +3821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3846,7 +3846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3871,7 +3871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3896,7 +3896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3921,7 +3921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3946,7 +3946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3971,7 +3971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3996,7 +3996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4021,7 +4021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4046,7 +4046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4071,7 +4071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4096,7 +4096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4121,7 +4121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4146,7 +4146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4171,7 +4171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4196,7 +4196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4221,7 +4221,282 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q111645046",
+      "title": "\"Le Cabaret\"",
+      "date": "1757",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q111645046",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Honor%C3%A9%20Fragonard%20%281732-1806%29%20-%20Le%20cabaret%20rustique%20%28Dorfschenke%29%20-%201891%20-%20F%C3%BChrermuseum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112226843",
+      "title": "Boissy d'Anglas, president of the convention",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112226843",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112226630",
+      "title": "flying Putto with fool's cord",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112226630",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112226877",
+      "title": "little landscape",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112226877",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112226851",
+      "title": "mythological scene",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112226851",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112231016",
+      "title": "Portrait of a gentleman",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112231016",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112226921",
+      "title": "portrait of a lady",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112226921",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112230642",
+      "title": "portrait of Mille Colombe",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112230642",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112230634",
+      "title": "portrait of Mlle. Colombe",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112230634",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q120001731",
+      "title": "The monkey as a goldfish predator",
+      "date": "1757",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q120001731",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q111644366",
+      "title": "Untitled record",
+      "date": "1757",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q111644366",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Honor%C3%A9%20Fragonard%20%281732-1806%29%20-%20M%C3%A4nnliches%20Bildnis%2C%20Vorstudie%20zum%20Bild%20des%20St.%20Non%20-%201489%20-%20F%C3%BChrermuseum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4246,7 +4521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4271,7 +4546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4296,7 +4571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4321,7 +4596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4346,7 +4621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4371,7 +4646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4396,7 +4671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4421,7 +4696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4446,7 +4721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4471,7 +4746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4496,7 +4771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4521,7 +4796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4546,7 +4821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4571,7 +4846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4596,7 +4871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4621,7 +4896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4646,7 +4921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4671,7 +4946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4696,7 +4971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4721,7 +4996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4746,7 +5021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4771,7 +5046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4796,7 +5071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4821,7 +5096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4846,7 +5121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4871,7 +5146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4896,7 +5171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4921,7 +5196,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q29643027",
+      "title": "Untitled record",
+      "date": "1750",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "musee-des-beaux-arts-de-valence-valence",
+      "location": "musée des Beaux-Arts de Valence",
+      "city": "Valence",
+      "country": "France",
+      "lat": 44.9317,
+      "lon": 4.88944,
+      "source": "http://www.wikidata.org/entity/Q29643027",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4946,7 +5246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4971,7 +5271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4996,32 +5296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q117217890",
-      "title": "Untitled record",
-      "date": "1775",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "musee-des-beaux-arts-et-d-archeologie-de-besancon-besancon",
-      "location": "Musée des Beaux-Arts et d'Archéologie de Besançon",
-      "city": "Besançon",
-      "country": "France",
-      "lat": 47.24027778,
-      "lon": 6.02305556,
-      "source": "http://www.wikidata.org/entity/Q117217890",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeune%20couple%20%C3%A0%20la%20fen%C3%AAtre%20-%20Jean%20Honor%C3%A9%20Fragonard%20-%20MBAB%20D.843.1.17.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5046,7 +5321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5071,7 +5346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5096,7 +5371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5121,7 +5396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5146,7 +5421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5171,7 +5446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5196,7 +5471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5221,7 +5496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5246,7 +5521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5271,7 +5546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5296,7 +5571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5321,7 +5596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5346,7 +5621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5371,7 +5646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5396,7 +5671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5421,7 +5696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5446,7 +5721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5471,32 +5746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q115673544",
-      "title": "Untitled record",
-      "date": "1750",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "museum-of-fine-arts-of-nancy-nancy",
-      "location": "Museum of Fine Arts of Nancy",
-      "city": "Nancy",
-      "country": "France",
-      "lat": 48.69346,
-      "lon": 6.18234,
-      "source": "http://www.wikidata.org/entity/Q115673544",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5521,7 +5771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5546,7 +5796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5571,7 +5821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5596,7 +5846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5621,7 +5871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5646,7 +5896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5671,7 +5921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5696,7 +5946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5721,7 +5971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5746,7 +5996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5771,7 +6021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5796,7 +6046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5821,7 +6071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5846,7 +6096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5871,7 +6121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5896,7 +6146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5921,7 +6171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5946,7 +6196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5971,7 +6221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5996,7 +6246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6021,7 +6271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6046,7 +6296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6071,32 +6321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q124365400",
-      "title": "Happy Lovers",
-      "date": "1753",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "norton-simon-museum-pasadena",
-      "location": "Norton Simon Museum",
-      "city": "Pasadena",
-      "country": "United States",
-      "lat": 34.146225,
-      "lon": -118.159162,
-      "source": "http://www.wikidata.org/entity/Q124365400",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Happy%20Lovers.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6121,7 +6346,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q124365400",
+      "title": "The Happy Lovers",
+      "date": "1753",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "norton-simon-museum-pasadena",
+      "location": "Norton Simon Museum",
+      "city": "Pasadena",
+      "country": "United States",
+      "lat": 34.146225,
+      "lon": -118.159162,
+      "source": "http://www.wikidata.org/entity/Q124365400",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Happy%20Lovers.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6146,7 +6396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6171,7 +6421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6196,7 +6446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6221,7 +6471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6246,7 +6496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6271,7 +6521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6296,7 +6546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6321,7 +6571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6346,7 +6596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6371,7 +6621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6396,7 +6646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6421,7 +6671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6446,7 +6696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6471,7 +6721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6496,7 +6746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6521,7 +6771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6546,7 +6796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6571,7 +6821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6596,7 +6846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6621,7 +6871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6646,7 +6896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6671,7 +6921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6696,7 +6946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6721,7 +6971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6746,7 +6996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6771,7 +7021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6796,7 +7046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6821,7 +7071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6846,32 +7096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q974414",
-      "title": "Blind Man's Bluff",
-      "date": "1760",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "locationId": "toledo-museum-of-art-toledo",
-      "location": "Toledo Museum of Art",
-      "city": "Toledo",
-      "country": "United States",
-      "lat": 41.658333333,
-      "lon": -83.559444444,
-      "source": "http://www.wikidata.org/entity/Q974414",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%20collin%20maillard.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6896,7 +7121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6921,7 +7146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6946,7 +7171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6971,7 +7196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6996,7 +7221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7021,7 +7246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7046,7 +7271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7071,7 +7296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7096,7 +7321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7121,7 +7346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7146,7 +7371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7171,7 +7396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7196,7 +7421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7221,7 +7446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7246,7 +7471,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q39042360",
+      "title": "The Return of the Drove",
+      "date": "1769",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "locationId": "worcester-art-museum-worcester",
+      "location": "Worcester Art Museum",
+      "city": "Worcester",
+      "country": "United States",
+      "lat": 42.273055555,
+      "lon": -71.802222222,
+      "source": "http://www.wikidata.org/entity/Q39042360",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Return%20of%20the%20Drove%20by%20Jean-Honore%20Fragonard%20%281732-1806%29%20-%20IMG%207242.JPG",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q127171",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7271,7 +7521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -7296,7 +7546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q127171",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     }

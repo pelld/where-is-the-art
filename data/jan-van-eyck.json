@@ -1,31 +1,6 @@
 {
   "artworks": [
     {
-      "id": "Q134348603",
-      "title": "Prophet Zacharias; Angel of The Annunciation",
-      "date": "1432",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jan-van-eyck",
-      "artistName": "Jan van Eyck",
-      "locationId": "altes-museum-bezirk-mitte",
-      "location": "Altes Museum",
-      "city": "Bezirk Mitte",
-      "country": "Germany",
-      "lat": 52.519444444,
-      "lon": 13.398888888,
-      "source": "http://www.wikidata.org/entity/Q134348603",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20The%20Ghent%20Altarpiece%20-%20Prophet%20Zacharias%2C%20Angel%20of%20the%20Annunciation%20-%20closer%20to%20van%20Eyck.jpeg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20a%20Man%20%28Self%20Portrait%3F%29%201433.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
       "id": "Q112181467",
       "title": "Prophet Zechariah",
       "date": "1432",
@@ -46,7 +21,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +71,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +96,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -321,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -346,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -371,7 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -396,7 +371,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q134348603",
+      "title": "Prophet Zacharias; Angel of The Annunciation",
+      "date": "1432",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jan-van-eyck",
+      "artistName": "Jan van Eyck",
+      "locationId": "ghent-city-hall-ghent",
+      "location": "Ghent City Hall",
+      "city": "Ghent",
+      "country": "Belgium",
+      "lat": 51.054527,
+      "lon": 3.725274,
+      "source": "http://www.wikidata.org/entity/Q134348603",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20The%20Ghent%20Altarpiece%20-%20Prophet%20Zacharias%2C%20Angel%20of%20the%20Annunciation%20-%20closer%20to%20van%20Eyck.jpeg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20a%20Man%20%28Self%20Portrait%3F%29%201433.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q102272",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -546,7 +546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -571,7 +571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -596,7 +596,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q734834",
+      "title": "Ghent Altarpiece",
+      "date": "1432",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jan-van-eyck",
+      "artistName": "Jan van Eyck",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q734834",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ghent%20Altarpiece%20by%20Jan%20van%20Eyck%20ALL.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20a%20Man%20%28Self%20Portrait%3F%29%201433.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q102272",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112252638",
+      "title": "Portrait of a Man",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "jan-van-eyck",
+      "artistName": "Jan van Eyck",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q112252638",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20a%20Man%20%28Self%20Portrait%3F%29%201433.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q102272",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -621,7 +671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -646,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -671,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -796,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -821,7 +871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -846,7 +896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -871,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -921,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -946,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1096,32 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q734834",
-      "title": "Ghent Altarpiece",
-      "date": "1432",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "jan-van-eyck",
-      "artistName": "Jan van Eyck",
-      "locationId": "st-bavo-s-cathedral-ghent",
-      "location": "St Bavo's Cathedral",
-      "city": "Ghent",
-      "country": "Belgium",
-      "lat": 51.052974,
-      "lon": 3.727059,
-      "source": "http://www.wikidata.org/entity/Q734834",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ghent%20Altarpiece%20by%20Jan%20van%20Eyck%20ALL.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20a%20Man%20%28Self%20Portrait%3F%29%201433.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1146,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1171,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1196,7 +1221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1221,7 +1246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1246,7 +1271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1271,7 +1296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1296,7 +1321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1321,7 +1346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1346,7 +1371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1371,7 +1396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1396,7 +1421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1421,7 +1446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q102272",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     }

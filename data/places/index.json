@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-09-01T10:20:03.222Z",
+  "generatedAt": "2026-10-01T11:41:42.517Z",
   "countries": [
     {
       "id": "united-states",
       "name": "United States",
-      "works": 13655,
+      "works": 13409,
       "artists": 100,
-      "institutions": 258,
+      "institutions": 260,
       "cities": 163
     },
     {
       "id": "united-kingdom",
       "name": "United Kingdom",
-      "works": 3926,
-      "artists": 88,
-      "institutions": 295,
-      "cities": 188
+      "works": 4035,
+      "artists": 90,
+      "institutions": 297,
+      "cities": 193
     },
     {
       "id": "france",
       "name": "France",
-      "works": 2783,
+      "works": 2780,
       "artists": 88,
-      "institutions": 231,
-      "cities": 173
+      "institutions": 227,
+      "cities": 172
     },
     {
       "id": "germany",
       "name": "Germany",
-      "works": 2154,
+      "works": 2330,
       "artists": 85,
-      "institutions": 137,
-      "cities": 88
+      "institutions": 134,
+      "cities": 82
     },
     {
       "id": "italy",
       "name": "Italy",
-      "works": 1349,
+      "works": 1355,
       "artists": 68,
-      "institutions": 252,
-      "cities": 77
+      "institutions": 254,
+      "cities": 78
     },
     {
       "id": "netherlands",
       "name": "Netherlands",
       "works": 1255,
       "artists": 70,
-      "institutions": 44,
+      "institutions": 46,
       "cities": 30
     },
     {
       "id": "spain",
       "name": "Spain",
-      "works": 1161,
+      "works": 1155,
       "artists": 69,
       "institutions": 95,
       "cities": 47
@@ -60,47 +60,47 @@
     {
       "id": "switzerland",
       "name": "Switzerland",
-      "works": 819,
+      "works": 836,
       "artists": 56,
-      "institutions": 44,
-      "cities": 32
+      "institutions": 43,
+      "cities": 31
     },
     {
       "id": "russia",
       "name": "Russia",
-      "works": 795,
+      "works": 797,
       "artists": 63,
-      "institutions": 51,
-      "cities": 40
+      "institutions": 53,
+      "cities": 41
     },
     {
       "id": "norway",
       "name": "Norway",
-      "works": 675,
-      "artists": 29,
-      "institutions": 9,
+      "works": 785,
+      "artists": 30,
+      "institutions": 8,
       "cities": 5
     },
     {
       "id": "japan",
       "name": "Japan",
-      "works": 597,
+      "works": 584,
       "artists": 54,
-      "institutions": 68,
-      "cities": 63
+      "institutions": 66,
+      "cities": 62
     },
     {
       "id": "sweden",
       "name": "Sweden",
-      "works": 540,
-      "artists": 60,
-      "institutions": 13,
-      "cities": 7
+      "works": 544,
+      "artists": 61,
+      "institutions": 11,
+      "cities": 6
     },
     {
       "id": "austria",
       "name": "Austria",
-      "works": 480,
+      "works": 469,
       "artists": 60,
       "institutions": 24,
       "cities": 7
@@ -108,23 +108,23 @@
     {
       "id": "belgium",
       "name": "Belgium",
-      "works": 382,
-      "artists": 56,
-      "institutions": 34,
-      "cities": 17
+      "works": 401,
+      "artists": 55,
+      "institutions": 40,
+      "cities": 18
     },
     {
       "id": "denmark",
       "name": "Denmark",
-      "works": 270,
-      "artists": 50,
-      "institutions": 9,
+      "works": 266,
+      "artists": 49,
+      "institutions": 8,
       "cities": 6
     },
     {
       "id": "canada",
       "name": "Canada",
-      "works": 161,
+      "works": 162,
       "artists": 49,
       "institutions": 10,
       "cities": 7
@@ -132,47 +132,47 @@
     {
       "id": "hungary",
       "name": "Hungary",
-      "works": 130,
-      "artists": 39,
-      "institutions": 5,
-      "cities": 5
-    },
-    {
-      "id": "australia",
-      "name": "Australia",
-      "works": 129,
-      "artists": 50,
-      "institutions": 7,
-      "cities": 7
+      "works": 143,
+      "artists": 40,
+      "institutions": 4,
+      "cities": 4
     },
     {
       "id": "ireland",
       "name": "Ireland",
-      "works": 126,
+      "works": 143,
       "artists": 50,
       "institutions": 4,
       "cities": 2
     },
     {
+      "id": "australia",
+      "name": "Australia",
+      "works": 127,
+      "artists": 49,
+      "institutions": 8,
+      "cities": 8
+    },
+    {
       "id": "brazil",
       "name": "Brazil",
-      "works": 124,
-      "artists": 46,
+      "works": 127,
+      "artists": 47,
       "institutions": 13,
       "cities": 7
     },
     {
       "id": "poland",
       "name": "Poland",
-      "works": 112,
+      "works": 111,
       "artists": 47,
-      "institutions": 19,
+      "institutions": 18,
       "cities": 12
     },
     {
       "id": "israel",
       "name": "Israel",
-      "works": 98,
+      "works": 100,
       "artists": 33,
       "institutions": 5,
       "cities": 5
@@ -188,7 +188,7 @@
     {
       "id": "mexico",
       "name": "Mexico",
-      "works": 81,
+      "works": 80,
       "artists": 26,
       "institutions": 13,
       "cities": 6
@@ -196,50 +196,50 @@
     {
       "id": "argentina",
       "name": "Argentina",
-      "works": 70,
-      "artists": 32,
+      "works": 67,
+      "artists": 30,
       "institutions": 6,
       "cities": 3
     },
     {
       "id": "finland",
       "name": "Finland",
-      "works": 55,
-      "artists": 18,
-      "institutions": 3,
+      "works": 54,
+      "artists": 17,
+      "institutions": 2,
+      "cities": 1
+    },
+    {
+      "id": "palestine",
+      "name": "Palestine",
+      "works": 46,
+      "artists": 21,
+      "institutions": 1,
       "cities": 1
     },
     {
       "id": "portugal",
       "name": "Portugal",
-      "works": 46,
-      "artists": 20,
+      "works": 45,
+      "artists": 19,
       "institutions": 5,
       "cities": 4
     },
     {
-      "id": "palestine",
-      "name": "Palestine",
-      "works": 44,
-      "artists": 20,
-      "institutions": 1,
-      "cities": 1
+      "id": "greece",
+      "name": "Greece",
+      "works": 29,
+      "artists": 12,
+      "institutions": 8,
+      "cities": 5
     },
     {
       "id": "armenia",
       "name": "Armenia",
-      "works": 29,
+      "works": 28,
       "artists": 8,
       "institutions": 2,
       "cities": 2
-    },
-    {
-      "id": "greece",
-      "name": "Greece",
-      "works": 28,
-      "artists": 13,
-      "institutions": 8,
-      "cities": 5
     },
     {
       "id": "serbia",
@@ -250,14 +250,6 @@
       "cities": 1
     },
     {
-      "id": "romania",
-      "name": "Romania",
-      "works": 20,
-      "artists": 14,
-      "institutions": 3,
-      "cities": 2
-    },
-    {
       "id": "ukraine",
       "name": "Ukraine",
       "works": 20,
@@ -266,12 +258,12 @@
       "cities": 7
     },
     {
-      "id": "egypt",
-      "name": "Egypt",
-      "works": 16,
-      "artists": 8,
-      "institutions": 1,
-      "cities": 1
+      "id": "romania",
+      "name": "Romania",
+      "works": 17,
+      "artists": 12,
+      "institutions": 3,
+      "cities": 2
     },
     {
       "id": "iran",
@@ -284,50 +276,66 @@
     {
       "id": "new-zealand",
       "name": "New Zealand",
-      "works": 15,
+      "works": 14,
       "artists": 12,
-      "institutions": 4,
-      "cities": 4
+      "institutions": 3,
+      "cities": 3
     },
     {
       "id": "algeria",
       "name": "Algeria",
-      "works": 14,
-      "artists": 12,
+      "works": 13,
+      "artists": 10,
+      "institutions": 1,
+      "cities": 1
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "works": 13,
+      "artists": 8,
       "institutions": 1,
       "cities": 1
     },
     {
       "id": "cuba",
       "name": "Cuba",
-      "works": 10,
-      "artists": 8,
+      "works": 12,
+      "artists": 9,
       "institutions": 1,
       "cities": 1
     },
     {
       "id": "czech-republic",
       "name": "Czech Republic",
-      "works": 10,
+      "works": 12,
       "artists": 6,
-      "institutions": 4,
-      "cities": 4
+      "institutions": 3,
+      "cities": 3
     },
     {
       "id": "united-arab-emirates",
       "name": "United Arab Emirates",
-      "works": 10,
-      "artists": 10,
+      "works": 11,
+      "artists": 11,
       "institutions": 1,
       "cities": 1
     },
     {
       "id": "colombia",
       "name": "Colombia",
-      "works": 7,
-      "artists": 6,
+      "works": 10,
+      "artists": 8,
       "institutions": 2,
       "cities": 2
+    },
+    {
+      "id": "slovakia",
+      "name": "Slovakia",
+      "works": 9,
+      "artists": 5,
+      "institutions": 2,
+      "cities": 1
     },
     {
       "id": "kingdom-of-italy",
@@ -346,14 +354,6 @@
       "cities": 2
     },
     {
-      "id": "slovakia",
-      "name": "Slovakia",
-      "works": 6,
-      "artists": 4,
-      "institutions": 2,
-      "cities": 1
-    },
-    {
       "id": "chile",
       "name": "Chile",
       "works": 5,
@@ -364,8 +364,8 @@
     {
       "id": "south-africa",
       "name": "South Africa",
-      "works": 5,
-      "artists": 5,
+      "works": 4,
+      "artists": 4,
       "institutions": 2,
       "cities": 2
     },
@@ -392,14 +392,6 @@
       "artists": 3,
       "institutions": 2,
       "cities": 2
-    },
-    {
-      "id": "bavaria",
-      "name": "Bavaria",
-      "works": 2,
-      "artists": 1,
-      "institutions": 1,
-      "cities": 1
     },
     {
       "id": "luxembourg",

@@ -402,25 +402,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%2C%20photograph%20Atelier%20Nadar%2C%20c.%201860s.jpg"
     },
     {
-      "id": "Q62129152",
-      "artistId": "anthony-van-dyck",
-      "artistName": "Anthony van Dyck",
-      "reviewStatus": "generated",
-      "title": "Portrait of Lucas Vorsterman the Elder",
-      "date": "1630",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-ancient-art-estrela",
-      "location": "National Museum of Ancient Art",
-      "city": "Estrela",
-      "country": "Portugal",
-      "lat": 38.7053,
-      "lon": -9.16072,
-      "source": "http://www.wikidata.org/entity/Q62129152",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20Portrait%20of%20Lucas%20Vorsterman%20the%20Elder.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20van%20Dyck%20-%20Self-portrait.jpg"
-    },
-    {
       "id": "Q131541131",
       "artistId": "bartolome-esteban-murillo",
       "artistName": "Bartolomé Esteban Murillo",

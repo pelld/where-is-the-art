@@ -114,7 +114,7 @@
       "dataFile": "data/raphael.json",
       "defaultLocationId": "vatican-museums-vatican-city",
       "reviewStatus": "generated",
-      "intro": "353 works across 106 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "353 works across 107 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Raphael; verify individual works against the linked source before making a special journey."
     },
     {
@@ -125,9 +125,9 @@
       "shortName": "Albrecht Dürer",
       "years": "",
       "dataFile": "data/albrecht-durer.json",
-      "defaultLocationId": "metropolitan-museum-of-art-manhattan",
+      "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "175 works across 14 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "88 works across 15 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Albrecht Dürer; verify individual works against the linked source before making a special journey."
     },
     {
@@ -140,7 +140,7 @@
       "dataFile": "data/francisco-goya.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "725 works across 131 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "730 works across 133 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Francisco Goya; verify individual works against the linked source before making a special journey."
     },
     {
@@ -153,7 +153,7 @@
       "dataFile": "data/henri-matisse.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "730 works across 158 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "735 works across 158 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Henri Matisse; verify individual works against the linked source before making a special journey."
     },
     {
@@ -179,7 +179,7 @@
       "dataFile": "data/peter-paul-rubens.json",
       "defaultLocationId": "royal-museum-of-fine-arts-antwerp-antwerp",
       "reviewStatus": "generated",
-      "intro": "422 works across 77 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "568 works across 157 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Peter Paul Rubens; verify individual works against the linked source before making a special journey."
     },
     {
@@ -192,7 +192,7 @@
       "dataFile": "data/diego-velazquez.json",
       "defaultLocationId": "museo-del-prado-madrid",
       "reviewStatus": "generated",
-      "intro": "184 works across 65 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "178 works across 67 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Diego Velázquez; verify individual works against the linked source before making a special journey."
     },
     {
@@ -205,7 +205,7 @@
       "dataFile": "data/william-blake.json",
       "defaultLocationId": "yale-center-for-british-art-new-haven",
       "reviewStatus": "generated",
-      "intro": "414 works across 34 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "414 works across 35 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with William Blake; verify individual works against the linked source before making a special journey."
     },
     {
@@ -218,7 +218,7 @@
       "dataFile": "data/paul-cezanne.json",
       "defaultLocationId": "musee-d-orsay-7th-arrondissement-of-paris",
       "reviewStatus": "generated",
-      "intro": "662 works across 172 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "664 works across 172 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Paul Cézanne; verify individual works against the linked source before making a special journey."
     },
     {
@@ -231,7 +231,7 @@
       "dataFile": "data/paul-gauguin.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "614 works across 158 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "615 works across 162 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Paul Gauguin; verify individual works against the linked source before making a special journey."
     },
     {
@@ -244,7 +244,7 @@
       "dataFile": "data/jean-auguste-dominique-ingres.json",
       "defaultLocationId": "department-of-paintings-of-the-louvre-location-unknown",
       "reviewStatus": "generated",
-      "intro": "267 works across 93 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "271 works across 94 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Jean-Auguste-Dominique Ingres; verify individual works against the linked source before making a special journey."
     },
     {
@@ -257,7 +257,7 @@
       "dataFile": "data/eugene-delacroix.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "546 works across 181 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "548 works across 182 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Eugène Delacroix; verify individual works against the linked source before making a special journey."
     },
     {
@@ -270,7 +270,7 @@
       "dataFile": "data/edvard-munch.json",
       "defaultLocationId": "munch-museum-oslo-municipality",
       "reviewStatus": "generated",
-      "intro": "797 works across 53 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "782 works across 52 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Edvard Munch; verify individual works against the linked source before making a special journey."
     },
     {
@@ -283,7 +283,7 @@
       "dataFile": "data/pierre-auguste-renoir.json",
       "defaultLocationId": "barnes-foundation-philadelphia",
       "reviewStatus": "generated",
-      "intro": "646 works across 102 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "673 works across 130 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Pierre-Auguste Renoir; verify individual works against the linked source before making a special journey."
     },
     {
@@ -296,7 +296,7 @@
       "dataFile": "data/el-greco.json",
       "defaultLocationId": "museo-del-prado-madrid",
       "reviewStatus": "generated",
-      "intro": "428 works across 167 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "427 works across 168 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with El Greco; verify individual works against the linked source before making a special journey."
     },
     {
@@ -309,7 +309,7 @@
       "dataFile": "data/sandro-botticelli.json",
       "defaultLocationId": "uffizi-gallery-florence",
       "reviewStatus": "generated",
-      "intro": "184 works across 85 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "184 works across 84 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Sandro Botticelli; verify individual works against the linked source before making a special journey."
     },
     {
@@ -322,7 +322,7 @@
       "dataFile": "data/caravaggio.json",
       "defaultLocationId": "galleria-borghese-roma-capitale",
       "reviewStatus": "generated",
-      "intro": "99 works across 58 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "102 works across 59 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Caravaggio; verify individual works against the linked source before making a special journey."
     },
     {
@@ -335,7 +335,7 @@
       "dataFile": "data/edgar-degas.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "676 works across 154 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "686 works across 157 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Edgar Degas; verify individual works against the linked source before making a special journey."
     },
     {
@@ -348,7 +348,7 @@
       "dataFile": "data/edouard-manet.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "382 works across 131 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "389 works across 131 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Édouard Manet; verify individual works against the linked source before making a special journey."
     },
     {
@@ -361,7 +361,7 @@
       "dataFile": "data/titian.json",
       "defaultLocationId": "museo-del-prado-madrid",
       "reviewStatus": "generated",
-      "intro": "419 works across 143 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "419 works across 145 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Titian; verify individual works against the linked source before making a special journey."
     },
     {
@@ -400,7 +400,7 @@
       "dataFile": "data/giotto.json",
       "defaultLocationId": "scrovegni-chapel-padua",
       "reviewStatus": "generated",
-      "intro": "148 works across 39 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "149 works across 40 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Giotto; verify individual works against the linked source before making a special journey."
     },
     {
@@ -413,7 +413,7 @@
       "dataFile": "data/henri-de-toulouse-lautrec.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "479 works across 98 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "484 works across 100 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Henri de Toulouse-Lautrec; verify individual works against the linked source before making a special journey."
     },
     {
@@ -426,7 +426,7 @@
       "dataFile": "data/rene-magritte.json",
       "defaultLocationId": "menil-collection-houston",
       "reviewStatus": "generated",
-      "intro": "186 works across 77 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "186 works across 78 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with René Magritte; verify individual works against the linked source before making a special journey."
     },
     {
@@ -439,7 +439,7 @@
       "dataFile": "data/jacques-louis-david.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "351 works across 86 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "351 works across 85 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Jacques-Louis David; verify individual works against the linked source before making a special journey."
     },
     {
@@ -452,7 +452,7 @@
       "dataFile": "data/hieronymus-bosch.json",
       "defaultLocationId": "museo-del-prado-madrid",
       "reviewStatus": "generated",
-      "intro": "119 works across 49 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "120 works across 49 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Hieronymus Bosch; verify individual works against the linked source before making a special journey."
     },
     {
@@ -465,7 +465,7 @@
       "dataFile": "data/ilya-repin.json",
       "defaultLocationId": "russian-museum-saint-petersburg",
       "reviewStatus": "generated",
-      "intro": "269 works across 73 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "268 works across 72 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Ilya Repin; verify individual works against the linked source before making a special journey."
     },
     {
@@ -491,7 +491,7 @@
       "dataFile": "data/caspar-david-friedrich.json",
       "defaultLocationId": "national-museum-of-art-architecture-and-design-oslo",
       "reviewStatus": "generated",
-      "intro": "314 works across 60 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "315 works across 59 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Caspar David Friedrich; verify individual works against the linked source before making a special journey."
     },
     {
@@ -504,7 +504,7 @@
       "dataFile": "data/mary-cassatt.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "223 works across 75 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "224 works across 77 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Mary Cassatt; verify individual works against the linked source before making a special journey."
     },
     {
@@ -530,7 +530,7 @@
       "dataFile": "data/camille-pissarro.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "618 works across 208 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "620 works across 208 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Camille Pissarro; verify individual works against the linked source before making a special journey."
     },
     {
@@ -543,7 +543,7 @@
       "dataFile": "data/amedeo-modigliani.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "206 works across 105 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "206 works across 107 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Amedeo Modigliani; verify individual works against the linked source before making a special journey."
     },
     {
@@ -556,7 +556,7 @@
       "dataFile": "data/jan-van-eyck.json",
       "defaultLocationId": "st-bavo-s-cathedral-ghent",
       "reviewStatus": "generated",
-      "intro": "57 works across 27 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "58 works across 29 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Jan van Eyck; verify individual works against the linked source before making a special journey."
     },
     {
@@ -569,7 +569,7 @@
       "dataFile": "data/kazimir-malevich.json",
       "defaultLocationId": "russian-museum-saint-petersburg",
       "reviewStatus": "generated",
-      "intro": "133 works across 31 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "133 works across 32 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Kazimir Malevich; verify individual works against the linked source before making a special journey."
     },
     {
@@ -595,7 +595,7 @@
       "dataFile": "data/anthony-van-dyck.json",
       "defaultLocationId": "bavarian-state-painting-collections-munich",
       "reviewStatus": "generated",
-      "intro": "673 works across 175 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "686 works across 174 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Anthony van Dyck; verify individual works against the linked source before making a special journey."
     },
     {
@@ -621,7 +621,7 @@
       "dataFile": "data/tintoretto.json",
       "defaultLocationId": "scuola-grande-di-san-rocco-venice",
       "reviewStatus": "generated",
-      "intro": "392 works across 131 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "392 works across 132 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Tintoretto; verify individual works against the linked source before making a special journey."
     },
     {
@@ -634,7 +634,7 @@
       "dataFile": "data/william-hogarth.json",
       "defaultLocationId": "yale-center-for-british-art-new-haven",
       "reviewStatus": "generated",
-      "intro": "479 works across 91 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "478 works across 91 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with William Hogarth; verify individual works against the linked source before making a special journey."
     },
     {
@@ -645,9 +645,9 @@
       "shortName": "Gustave Courbet",
       "years": "",
       "dataFile": "data/gustave-courbet.json",
-      "defaultLocationId": "metropolitan-museum-of-art-manhattan",
+      "defaultLocationId": "musee-d-orsay-7th-arrondissement-of-paris",
       "reviewStatus": "generated",
-      "intro": "664 works across 264 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "675 works across 263 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Gustave Courbet; verify individual works against the linked source before making a special journey."
     },
     {
@@ -673,7 +673,7 @@
       "dataFile": "data/bartolome-esteban-murillo.json",
       "defaultLocationId": "museo-del-prado-madrid",
       "reviewStatus": "generated",
-      "intro": "307 works across 131 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "308 works across 131 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Bartolomé Esteban Murillo; verify individual works against the linked source before making a special journey."
     },
     {
@@ -723,9 +723,9 @@
       "shortName": "Giovanni Bellini",
       "years": "",
       "dataFile": "data/giovanni-bellini.json",
-      "defaultLocationId": "gallerie-dell-accademia-venice",
+      "defaultLocationId": "gallerie-dell-accademia-venezia-murano-burano",
       "reviewStatus": "generated",
-      "intro": "188 works across 98 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "189 works across 99 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Giovanni Bellini; verify individual works against the linked source before making a special journey."
     },
     {
@@ -736,9 +736,9 @@
       "shortName": "Giorgione",
       "years": "",
       "dataFile": "data/giorgione.json",
-      "defaultLocationId": "gallerie-dell-accademia-venice",
+      "defaultLocationId": "gallerie-dell-accademia-venezia-murano-burano",
       "reviewStatus": "generated",
-      "intro": "47 works across 27 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "48 works across 28 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Giorgione; verify individual works against the linked source before making a special journey."
     },
     {
@@ -749,9 +749,9 @@
       "shortName": "Lucas Cranach the Elder",
       "years": "",
       "dataFile": "data/lucas-cranach-the-elder.json",
-      "defaultLocationId": "bavarian-state-painting-collections-munich",
+      "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "704 works across 192 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "706 works across 171 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Lucas Cranach the Elder; verify individual works against the linked source before making a special journey."
     },
     {
@@ -764,7 +764,7 @@
       "dataFile": "data/hans-holbein-the-younger.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "225 works across 81 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "227 works across 82 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Hans Holbein the Younger; verify individual works against the linked source before making a special journey."
     },
     {
@@ -775,9 +775,9 @@
       "shortName": "Paolo Veronese",
       "years": "",
       "dataFile": "data/paolo-veronese.json",
-      "defaultLocationId": "bavarian-state-painting-collections-munich",
+      "defaultLocationId": "department-of-paintings-of-the-louvre-location-unknown",
       "reviewStatus": "generated",
-      "intro": "345 works across 119 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "347 works across 120 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Paolo Veronese; verify individual works against the linked source before making a special journey."
     },
     {
@@ -790,7 +790,7 @@
       "dataFile": "data/parmigianino.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "106 works across 44 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "106 works across 43 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Parmigianino; verify individual works against the linked source before making a special journey."
     },
     {
@@ -816,7 +816,7 @@
       "dataFile": "data/giovanni-battista-tiepolo.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "380 works across 131 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "387 works across 132 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Giovanni Battista Tiepolo; verify individual works against the linked source before making a special journey."
     },
     {
@@ -829,7 +829,7 @@
       "dataFile": "data/antoine-watteau.json",
       "defaultLocationId": "nationalmuseum-stockholm-municipality",
       "reviewStatus": "generated",
-      "intro": "210 works across 75 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "215 works across 74 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Antoine Watteau; verify individual works against the linked source before making a special journey."
     },
     {
@@ -842,7 +842,7 @@
       "dataFile": "data/jean-honore-fragonard.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "292 works across 110 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "302 works across 110 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Jean-Honoré Fragonard; verify individual works against the linked source before making a special journey."
     },
     {
@@ -855,7 +855,7 @@
       "dataFile": "data/francois-boucher.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "475 works across 154 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "505 works across 159 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with François Boucher; verify individual works against the linked source before making a special journey."
     },
     {
@@ -868,7 +868,7 @@
       "dataFile": "data/jean-baptiste-simeon-chardin.json",
       "defaultLocationId": "department-of-paintings-of-the-louvre-location-unknown",
       "reviewStatus": "generated",
-      "intro": "213 works across 90 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "219 works across 92 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Jean-Baptiste-Siméon Chardin; verify individual works against the linked source before making a special journey."
     },
     {
@@ -881,7 +881,7 @@
       "dataFile": "data/thomas-gainsborough.json",
       "defaultLocationId": "yale-center-for-british-art-new-haven",
       "reviewStatus": "generated",
-      "intro": "607 works across 170 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "607 works across 168 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Thomas Gainsborough; verify individual works against the linked source before making a special journey."
     },
     {
@@ -894,7 +894,7 @@
       "dataFile": "data/john-constable.json",
       "defaultLocationId": "victoria-and-albert-museum-royal-borough-of-kensington-and-chelsea",
       "reviewStatus": "generated",
-      "intro": "519 works across 120 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "521 works across 122 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with John Constable; verify individual works against the linked source before making a special journey."
     },
     {
@@ -920,7 +920,7 @@
       "dataFile": "data/jean-baptiste-camille-corot.json",
       "defaultLocationId": "department-of-paintings-of-the-louvre-location-unknown",
       "reviewStatus": "generated",
-      "intro": "790 works across 216 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "802 works across 209 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Jean-Baptiste-Camille Corot; verify individual works against the linked source before making a special journey."
     },
     {
@@ -933,7 +933,7 @@
       "dataFile": "data/honore-daumier.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "922 works across 38 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "963 works across 15 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Honoré Daumier; verify individual works against the linked source before making a special journey."
     },
     {
@@ -959,7 +959,7 @@
       "dataFile": "data/alfred-sisley.json",
       "defaultLocationId": "musee-d-orsay-7th-arrondissement-of-paris",
       "reviewStatus": "generated",
-      "intro": "391 works across 197 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "392 works across 197 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Alfred Sisley; verify individual works against the linked source before making a special journey."
     },
     {
@@ -972,7 +972,7 @@
       "dataFile": "data/georges-seurat.json",
       "defaultLocationId": "musee-d-orsay-7th-arrondissement-of-paris",
       "reviewStatus": "generated",
-      "intro": "176 works across 65 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "176 works across 67 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Georges Seurat; verify individual works against the linked source before making a special journey."
     },
     {
@@ -985,7 +985,7 @@
       "dataFile": "data/paul-signac.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "202 works across 101 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "205 works across 104 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Paul Signac; verify individual works against the linked source before making a special journey."
     },
     {
@@ -996,9 +996,9 @@
       "shortName": "Henri Rousseau",
       "years": "",
       "dataFile": "data/henri-rousseau.json",
-      "defaultLocationId": "barnes-foundation-philadelphia",
+      "defaultLocationId": "barnes-foundation-merion-station",
       "reviewStatus": "generated",
-      "intro": "141 works across 70 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "140 works across 71 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Henri Rousseau; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1011,7 +1011,7 @@
       "dataFile": "data/pierre-bonnard.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "696 works across 149 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "690 works across 164 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Pierre Bonnard; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1024,7 +1024,7 @@
       "dataFile": "data/edouard-vuillard.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "506 works across 191 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "505 works across 190 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Édouard Vuillard; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1037,7 +1037,7 @@
       "dataFile": "data/paul-klee.json",
       "defaultLocationId": "metropolitan-museum-of-art-manhattan",
       "reviewStatus": "generated",
-      "intro": "591 works across 105 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "591 works across 106 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Paul Klee; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1050,7 +1050,7 @@
       "dataFile": "data/marc-chagall.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "626 works across 128 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "625 works across 127 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Marc Chagall; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1063,7 +1063,7 @@
       "dataFile": "data/john-singer-sargent.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "747 works across 140 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "750 works across 140 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with John Singer Sargent; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1076,7 +1076,7 @@
       "dataFile": "data/james-mcneill-whistler.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "780 works across 64 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "760 works across 51 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with James McNeill Whistler; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1089,7 +1089,7 @@
       "dataFile": "data/winslow-homer.json",
       "defaultLocationId": "collection-unknown-washington-d-c",
       "reviewStatus": "generated",
-      "intro": "549 works across 95 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "549 works across 96 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Winslow Homer; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1102,7 +1102,7 @@
       "dataFile": "data/thomas-eakins.json",
       "defaultLocationId": "philadelphia-museum-of-art-philadelphia",
       "reviewStatus": "generated",
-      "intro": "261 works across 57 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "287 works across 65 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Thomas Eakins; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1115,7 +1115,7 @@
       "dataFile": "data/frida-kahlo.json",
       "defaultLocationId": "frida-kahlo-museum-coyoacan",
       "reviewStatus": "generated",
-      "intro": "18 works across 13 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "19 works across 14 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Frida Kahlo; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1165,9 +1165,9 @@
       "shortName": "Judith Leyster",
       "years": "",
       "dataFile": "data/judith-leyster.json",
-      "defaultLocationId": "frans-hals-museum-haarlem",
+      "defaultLocationId": "munich-central-collecting-point-munich",
       "reviewStatus": "generated",
-      "intro": "31 works across 25 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "34 works across 25 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Judith Leyster; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1180,7 +1180,7 @@
       "dataFile": "data/rosa-bonheur.json",
       "defaultLocationId": "metropolitan-museum-of-art-manhattan",
       "reviewStatus": "generated",
-      "intro": "155 works across 96 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "158 works across 97 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Rosa Bonheur; verify individual works against the linked source before making a special journey."
     },
     {
@@ -1206,7 +1206,7 @@
       "dataFile": "data/suzanne-valadon.json",
       "defaultLocationId": "musee-national-d-art-moderne-quartier-saint-merri",
       "reviewStatus": "generated",
-      "intro": "104 works across 56 mapped collections. Check individual records against the linked source before travelling.",
+      "intro": "104 works across 55 mapped collections. Check individual records against the linked source before travelling.",
       "tripSummary": "Explore the mapped collections currently associated with Suzanne Valadon; verify individual works against the linked source before making a special journey."
     },
     {

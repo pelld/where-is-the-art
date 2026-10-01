@@ -22,25 +22,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg"
     },
     {
-      "id": "Q123697100",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "reviewStatus": "generated",
-      "title": "Maria tenisheva",
-      "date": "1893",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "belarusian-national-arts-museum-minsk",
-      "location": "Belarusian National Arts Museum",
-      "city": "Minsk",
-      "country": "Belarus",
-      "lat": 53.89833333,
-      "lon": 27.56055556,
-      "source": "http://www.wikidata.org/entity/Q123697100",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Tenisheva%20by%20I.Repin%20%281892-1893%2C%20Belarus%20museum%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg"
-    },
-    {
       "id": "Q19697998",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
@@ -57,6 +38,25 @@
       "lon": 27.56055556,
       "source": "http://www.wikidata.org/entity/Q19697998",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Repin%20Iliya%20Moon%20night.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg"
+    },
+    {
+      "id": "Q123697100",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "reviewStatus": "generated",
+      "title": "Princess Maria Tenisheva",
+      "date": "1893",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "belarusian-national-arts-museum-minsk",
+      "location": "Belarusian National Arts Museum",
+      "city": "Minsk",
+      "country": "Belarus",
+      "lat": 53.89833333,
+      "lon": 27.56055556,
+      "source": "http://www.wikidata.org/entity/Q123697100",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Tenisheva%20by%20I.Repin%20%281892-1893%2C%20Belarus%20museum%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg"
     },
     {

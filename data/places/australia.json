@@ -117,6 +117,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille%20Corot%20c1850.png"
     },
     {
+      "id": "Q96482700",
+      "artistId": "jean-baptiste-camille-corot",
+      "artistName": "Jean-Baptiste-Camille Corot",
+      "reviewStatus": "generated",
+      "title": "Woodland glade",
+      "date": "1843",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "art-gallery-of-south-australia-adelaide",
+      "location": "Art Gallery of South Australia",
+      "city": "Adelaide",
+      "country": "Australia",
+      "lat": -34.920643,
+      "lon": 138.603942,
+      "source": "http://www.wikidata.org/entity/Q96482700",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Corot%20-%20Woodland%20glade%2C%20c.1840-45%2C%200.1471.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille%20Corot%20c1850.png"
+    },
+    {
       "id": "Q61038660",
       "artistId": "katsushika-hokusai",
       "artistName": "Katsushika Hokusai",
@@ -570,7 +589,7 @@
       "lon": 149.136388888,
       "source": "http://www.wikidata.org/entity/Q50755197",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Harmony%20in%20Blue%20and%20Pearl%20%28The%20Sands%2C%20Dieppe%29%20by%20James%20McNeill%20Whistler.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Whistler%20Selbstportr%C3%A4t.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20A.%20McNeill%20Whistler%2C%20half-length%20portrait%20LCCN2002736830%20%28detail%29.jpg"
     },
     {
       "id": "Q118108051",
@@ -589,7 +608,7 @@
       "lon": 149.136388888,
       "source": "http://www.wikidata.org/entity/Q118108051",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Abbott%20McNeill%20Whistler%2C%20Upright%20Venice%2C%20circa%201879-80.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Whistler%20Selbstportr%C3%A4t.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20A.%20McNeill%20Whistler%2C%20half-length%20portrait%20LCCN2002736830%20%28detail%29.jpg"
     },
     {
       "id": "Q50701137",
@@ -1257,25 +1276,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Henri%20Matisse%201933%20May%2020.jpg"
     },
     {
-      "id": "Q20425371",
-      "artistId": "honore-daumier",
-      "artistName": "Honoré Daumier",
-      "reviewStatus": "generated",
-      "title": "Don Quixote reading",
-      "date": "1867",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-gallery-of-victoria-city-of-melbourne",
-      "location": "National Gallery of Victoria",
-      "city": "City of Melbourne",
-      "country": "Australia",
-      "lat": -37.8225,
-      "lon": 144.968888888,
-      "source": "http://www.wikidata.org/entity/Q20425371",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Daumier%20-%20Don%20Quixote%20reading%2C%20c.%201867.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Honore%20Daumier-Nadar.jpg"
-    },
-    {
       "id": "Q20426698",
       "artistId": "jean-auguste-dominique-ingres",
       "artistName": "Jean-Auguste-Dominique Ingres",
@@ -1542,25 +1542,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%201903.jpg"
     },
     {
-      "id": "Q252485",
-      "artistId": "katsushika-hokusai",
-      "artistName": "Katsushika Hokusai",
-      "reviewStatus": "generated",
-      "title": "The Great Wave off Kanagawap",
-      "date": "1830",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-gallery-of-victoria-city-of-melbourne",
-      "location": "National Gallery of Victoria",
-      "city": "City of Melbourne",
-      "country": "Australia",
-      "lat": -37.8225,
-      "lon": 144.968888888,
-      "source": "http://www.wikidata.org/entity/Q252485",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Katsushika%20Hokusai%20-%20The%20Great%20Wave%20off%20the%20Coast%20of%20Kanagawa%20LCCN2008660568.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Hokusai%20as%20an%20old%20man.jpg"
-    },
-    {
       "id": "Q134528987",
       "artistId": "lavinia-fontana",
       "artistName": "Lavinia Fontana",
@@ -1653,7 +1634,7 @@
       "lon": 144.968888888,
       "source": "http://www.wikidata.org/entity/Q20422159",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Signac%20-%20Gasometers%20at%20Clichy%20-%20Google%20Art%20Project.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Seurat%20Paul%20Signac.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Signac%201923.jpg"
     },
     {
       "id": "Q20422126",
@@ -1960,25 +1941,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vecellio%20di%20Gregorio%20Tiziano%20-%20autoritratto.jpg"
     },
     {
-      "id": "Q26220176",
-      "artistId": "van-gogh",
-      "artistName": "Vincent van Gogh",
-      "reviewStatus": "generated",
-      "title": "Portrait of a male person",
-      "date": "1887",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-gallery-of-victoria-city-of-melbourne",
-      "location": "National Gallery of Victoria",
-      "city": "City of Melbourne",
-      "country": "Australia",
-      "lat": -37.8225,
-      "lon": 144.968888888,
-      "source": "http://www.wikidata.org/entity/Q26220176",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Bildnis%20eines%20Mannes.jpeg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20-%20Vincent%20van%20Gogh.jpg"
-    },
-    {
       "id": "Q23693193",
       "artistId": "william-blake",
       "artistName": "William Blake",
@@ -2110,6 +2072,25 @@
       "source": "http://www.wikidata.org/entity/Q95000015",
       "externalImage": "",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg"
+    },
+    {
+      "id": "Q18338502",
+      "artistId": "albrecht-durer",
+      "artistName": "Albrecht Dürer",
+      "reviewStatus": "generated",
+      "title": "The Lady Riding and the Landsknecht",
+      "date": "1497",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "university-of-melbourne-melbourne",
+      "location": "University of Melbourne",
+      "city": "Melbourne",
+      "country": "Australia",
+      "lat": -37.7963,
+      "lon": 144.9614,
+      "source": "http://www.wikidata.org/entity/Q18338502",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%2C%20Lady%20on%20Horseback%20and%20the%20Lansquenet%2C%20c.%201497%2C%20NGA%206581.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer%20Alte%20Pinakothek.jpg"
     },
     {
       "id": "Q20482980",
@@ -2414,25 +2395,6 @@
       "source": "http://www.wikidata.org/entity/Q20442254",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Gainsborough%20-%20The%20Reverend%20Samuel%20Kilderbee%20-%20Google%20Art%20Project.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Gainsborough%20by%20Thomas%20Gainsborough.jpg"
-    },
-    {
-      "id": "Q20442391",
-      "artistId": "van-gogh",
-      "artistName": "Vincent van Gogh",
-      "reviewStatus": "generated",
-      "title": "Head of a peasant",
-      "date": "1884",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "art-gallery-of-new-south-wales-sydney",
-      "location": "Art Gallery of New South Wales",
-      "city": "Sydney",
-      "country": "Australia",
-      "lat": -33.868611111,
-      "lon": 151.217222222,
-      "source": "http://www.wikidata.org/entity/Q20442391",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Head%20of%20a%20peasant%20-%20Google%20Art%20Project.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20-%20Vincent%20van%20Gogh.jpg"
     },
     {
       "id": "Q20442928",

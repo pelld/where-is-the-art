@@ -155,6 +155,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Mondriaan.jpg"
     },
     {
+      "id": "Q21518246",
+      "artistId": "rembrandt",
+      "artistName": "Rembrandt",
+      "reviewStatus": "generated",
+      "title": "Head of Christ",
+      "date": "1648",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "louvre-abu-dhabi-abu-dhabi",
+      "location": "Louvre Abu Dhabi",
+      "city": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.533,
+      "lon": 54.40001,
+      "source": "http://www.wikidata.org/entity/Q21518246",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Oil%20Study%20of%20Christ.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20van%20Rijn%20-%20Self-Portrait%20-%20Google%20Art%20Project.jpg"
+    },
+    {
       "id": "Q69460555",
       "artistId": "rene-magritte",
       "artistName": "René Magritte",

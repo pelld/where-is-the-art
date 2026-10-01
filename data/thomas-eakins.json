@@ -1,6 +1,56 @@
 {
   "artworks": [
     {
+      "id": "Q141343255",
+      "title": "Elizabeth at the Piano",
+      "date": "1875",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "addison-gallery-of-american-art-andover",
+      "location": "Addison Gallery of American Art",
+      "city": "Andover",
+      "country": "United States",
+      "lat": 42.6486,
+      "lon": -71.1333,
+      "source": "http://www.wikidata.org/entity/Q141343255",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%20at%20Piano%20-%201875.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343758",
+      "title": "Professor Henry A. Rowland",
+      "date": "1897",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "addison-gallery-of-american-art-andover",
+      "location": "Addison Gallery of American Art",
+      "city": "Andover",
+      "country": "United States",
+      "lat": 42.6486,
+      "lon": -71.1333,
+      "source": "http://www.wikidata.org/entity/Q141343758",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Augustus%20Rowland.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
       "id": "Q7406321",
       "title": "Salutat",
       "date": "1898",
@@ -21,7 +71,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343728",
+      "title": "Study for Portrait of Professor Rowland",
+      "date": "1897",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "addison-gallery-of-american-art-andover",
+      "location": "Addison Gallery of American Art",
+      "city": "Andover",
+      "country": "United States",
+      "lat": 42.6486,
+      "lon": -71.1333,
+      "source": "http://www.wikidata.org/entity/Q141343728",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sketch%20for%20the%20Portrait%20of%20Henry%20Rowland.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -46,7 +121,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141344370",
+      "title": "Untitled record",
+      "date": "1883",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "amon-carter-museum-of-american-art-fort-worth",
+      "location": "Amon Carter Museum of American Art",
+      "city": "Fort Worth",
+      "country": "United States",
+      "lat": 32.747867,
+      "lon": -97.368447,
+      "source": "http://www.wikidata.org/entity/Q141344370",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Landscape%20for%20swimming.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +221,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141348961",
+      "title": "Zither Player",
+      "date": "1876",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "art-institute-of-chicago-chicago",
+      "location": "Art Institute of Chicago",
+      "city": "Chicago",
+      "country": "United States",
+      "lat": 41.879444444,
+      "lon": -87.623888888,
+      "source": "http://www.wikidata.org/entity/Q141348961",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Zither%20Player%201876.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141305215",
+      "title": "Jennie Dean Kershaw",
+      "date": "1890",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "baltimore-museum-of-art-baltimore",
+      "location": "Baltimore Museum of Art",
+      "city": "Baltimore",
+      "country": "United States",
+      "lat": 39.3259955,
+      "lon": -76.6195034,
+      "source": "http://www.wikidata.org/entity/Q141305215",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20Jennie%20Dean%20Kershaw%20G298.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -321,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -346,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -371,7 +521,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141573694",
+      "title": "Portrait of Dr. Edward Anthony Spitzka",
+      "date": "1913",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "cedarhurst-center-for-the-arts-mount-vernon",
+      "location": "Cedarhurst Center for the Arts",
+      "city": "Mount Vernon",
+      "country": "United States",
+      "lat": 38.32833611,
+      "lon": -88.92104722,
+      "source": "http://www.wikidata.org/entity/Q141573694",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Anthony%20Spitzka.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343231",
+      "title": "Samuel Murray",
+      "date": "1889",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "cedarhurst-center-for-the-arts-mount-vernon",
+      "location": "Cedarhurst Center for the Arts",
+      "city": "Mount Vernon",
+      "country": "United States",
+      "lat": 38.32833611,
+      "lon": -88.92104722,
+      "source": "http://www.wikidata.org/entity/Q141343231",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Samuel%20Murray%201889.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -396,7 +596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -546,7 +746,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141325887",
+      "title": "Dr John H Brinton",
+      "date": "1876",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "collection-unknown-washington-d-c",
+      "location": "Collection unknown",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.891388888,
+      "lon": -77.02,
+      "source": "http://www.wikidata.org/entity/Q141325887",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Dr%20John%20H%20Brinton%201876.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343136",
+      "title": "Dr William Thompson 1907",
+      "date": "1907",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "collection-unknown-washington-d-c",
+      "location": "Collection unknown",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.891388888,
+      "lon": -77.02,
+      "source": "http://www.wikidata.org/entity/Q141343136",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Dr%20William%20Thompson%201907.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -571,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -596,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -621,7 +871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -646,7 +896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -671,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -796,32 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q38576233",
-      "title": "Study of Dr Samuel David Gross",
-      "date": "1875",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "thomas-eakins",
-      "artistName": "Thomas Eakins",
-      "locationId": "collection-unknown-worcester",
-      "location": "Collection unknown",
-      "city": "Worcester",
-      "country": "United States",
-      "lat": 42.273055555,
-      "lon": -71.802222222,
-      "source": "http://www.wikidata.org/entity/Q38576233",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Study%20of%20Dr%20Samuel%20David%20Gross.png",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -846,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -871,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -921,32 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q38575754",
-      "title": "The Spinner",
-      "date": "1876",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "thomas-eakins",
-      "artistName": "Thomas Eakins",
-      "locationId": "collection-unknown-worcester",
-      "location": "Collection unknown",
-      "city": "Worcester",
-      "country": "United States",
-      "lat": 42.273055555,
-      "lon": -71.802222222,
-      "source": "http://www.wikidata.org/entity/Q38575754",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Spinner.png",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1096,7 +1296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1121,7 +1321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1146,7 +1346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1171,7 +1371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1196,7 +1396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1221,7 +1421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1246,7 +1446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1271,7 +1471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1296,7 +1496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1321,7 +1521,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141364592",
+      "title": "Study for the Thinker",
+      "date": "1900",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "farnsworth-art-museum-maine",
+      "location": "Farnsworth Art Museum",
+      "city": "Maine",
+      "country": "United States",
+      "lat": 44.1035,
+      "lon": -69.1098,
+      "source": "http://www.wikidata.org/entity/Q141364592",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Study%20for%20the%20Thinker.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1346,7 +1571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1371,7 +1596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1396,7 +1621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1421,7 +1646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1446,7 +1671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1471,7 +1696,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343235",
+      "title": "Sebastiano Cardinal Martinelli",
+      "date": "1902",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "hammer-museum-los-angeles",
+      "location": "Hammer Museum",
+      "city": "Los Angeles",
+      "country": "United States",
+      "lat": 34.059468,
+      "lon": -118.443662,
+      "source": "http://www.wikidata.org/entity/Q141343235",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Sebastiano%20Cardinal%20Martinelli%201902.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1496,7 +1746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1521,7 +1771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1546,7 +1796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1571,7 +1821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1596,7 +1846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1621,7 +1871,82 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141326653",
+      "title": "Portrait of Frank B. A. Linton",
+      "date": "1904",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "hirshhorn-museum-and-sculpture-garden-washington-d-c",
+      "location": "Hirshhorn Museum and Sculpture Garden",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.888161,
+      "lon": -77.022968,
+      "source": "http://www.wikidata.org/entity/Q141326653",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Frank%20Linton%201904.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343241",
+      "title": "Portrait of Susan MacDowell Eakins",
+      "date": "1899",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "hirshhorn-museum-and-sculpture-garden-washington-d-c",
+      "location": "Hirshhorn Museum and Sculpture Garden",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.888161,
+      "lon": -77.022968,
+      "source": "http://www.wikidata.org/entity/Q141343241",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Susan%20MacDowell%20Eakins%2C%201899.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141325272",
+      "title": "Study of a Girl's Head",
+      "date": "1868",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "hirshhorn-museum-and-sculpture-garden-washington-d-c",
+      "location": "Hirshhorn Museum and Sculpture Garden",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.888161,
+      "lon": -77.022968,
+      "source": "http://www.wikidata.org/entity/Q141325272",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20Study%20of%20a%20Girl%27s%20Head%20G24.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1646,7 +1971,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141345646",
+      "title": "William Merritt Chase",
+      "date": "1899",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "hirshhorn-museum-and-sculpture-garden-washington-d-c",
+      "location": "Hirshhorn Museum and Sculpture Garden",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.888161,
+      "lon": -77.022968,
+      "source": "http://www.wikidata.org/entity/Q141345646",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20William%20Merritt%20Chase%201899.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1671,7 +2021,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141325347",
+      "title": "Study of a leg",
+      "date": "1867",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "joslyn-art-museum-nebraska",
+      "location": "Joslyn Art Museum",
+      "city": "Nebraska",
+      "country": "United States",
+      "lat": 41.260254,
+      "lon": -95.946022,
+      "source": "http://www.wikidata.org/entity/Q141325347",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20Study%20of%20a%20leg%20G21.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1696,7 +2071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1721,7 +2096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1746,7 +2121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1771,7 +2146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1796,7 +2171,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141325405",
+      "title": "Cowboy Singing",
+      "date": "1892",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "metropolitan-museum-of-art-manhattan",
+      "location": "Metropolitan Museum of Art",
+      "city": "Manhattan",
+      "country": "United States",
+      "lat": 40.779444444,
+      "lon": -73.963333333,
+      "source": "http://www.wikidata.org/entity/Q141325405",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Cowboy%20Singing%20MET%20DT373302.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1821,7 +2221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1846,7 +2246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1871,7 +2271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1896,7 +2296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1921,7 +2321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1946,7 +2346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1971,7 +2371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -1996,7 +2396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2021,7 +2421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2046,7 +2446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2071,7 +2471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2096,7 +2496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2121,7 +2521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2146,7 +2546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2171,7 +2571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2196,7 +2596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2221,7 +2621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2246,7 +2646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2271,7 +2671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2296,7 +2696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2321,7 +2721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2346,7 +2746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2371,7 +2771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2396,7 +2796,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343702",
+      "title": "Charles Fussell",
+      "date": "1905",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "montclair-art-museum-montclair",
+      "location": "Montclair Art Museum",
+      "city": "Montclair",
+      "country": "United States",
+      "lat": 40.818611,
+      "lon": -74.224167,
+      "source": "http://www.wikidata.org/entity/Q141343702",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20L%20Fussell.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141364602",
+      "title": "Charles Haseltine; The Connoisseur",
+      "date": "1901",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "montclair-art-museum-montclair",
+      "location": "Montclair Art Museum",
+      "city": "Montclair",
+      "country": "United States",
+      "lat": 40.818611,
+      "lon": -74.224167,
+      "source": "http://www.wikidata.org/entity/Q141364602",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Eakins%20-%20Portrait%20of%20Charles%20Haseltine%20%28c.1901%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2421,7 +2871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2446,7 +2896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2471,7 +2921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2496,7 +2946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2521,7 +2971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2546,7 +2996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2571,7 +3021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2596,7 +3046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2621,7 +3071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2646,7 +3096,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141324480",
+      "title": "Negro boy on a bay horse",
+      "date": "1879",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "new-britain-museum-of-american-art-new-britain",
+      "location": "New Britain Museum of American Art",
+      "city": "New Britain",
+      "country": "United States",
+      "lat": 41.664317,
+      "lon": -72.791603,
+      "source": "http://www.wikidata.org/entity/Q141324480",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20G130%20verso.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2671,7 +3146,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141324581",
+      "title": "Sketch of an interior",
+      "date": "1879",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "new-britain-museum-of-american-art-new-britain",
+      "location": "New Britain Museum of American Art",
+      "city": "New Britain",
+      "country": "United States",
+      "lat": 41.664317,
+      "lon": -72.791603,
+      "source": "http://www.wikidata.org/entity/Q141324581",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20G132%20verso.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2696,7 +3196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2721,7 +3221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2746,7 +3246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2771,7 +3271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2796,7 +3296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2821,7 +3321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2846,7 +3346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2871,7 +3371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2896,7 +3396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2921,7 +3421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2946,7 +3446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2971,7 +3471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -2996,7 +3496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3021,7 +3521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3046,7 +3546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3071,7 +3571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3096,7 +3596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3121,7 +3621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3146,7 +3646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3171,7 +3671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3196,7 +3696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3221,7 +3721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3246,7 +3746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3271,7 +3771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3296,7 +3796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3321,7 +3821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3346,7 +3846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3371,7 +3871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3396,7 +3896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3421,7 +3921,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141324596",
+      "title": "Untitled record",
+      "date": "1879",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "pennsylvania-academy-of-the-fine-arts-philadelphia",
+      "location": "Pennsylvania Academy of the Fine Arts",
+      "city": "Philadelphia",
+      "country": "United States",
+      "lat": 39.955683,
+      "lon": -75.163217,
+      "source": "http://www.wikidata.org/entity/Q141324596",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20G135%20circa%201933.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3446,7 +3971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3471,7 +3996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3496,7 +4021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3521,7 +4046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3546,7 +4071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3571,7 +4096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3596,7 +4121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3621,7 +4146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3646,7 +4171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3671,7 +4196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3696,7 +4221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3721,7 +4246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3746,7 +4271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3771,7 +4296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3796,7 +4321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3821,7 +4346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3846,7 +4371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3871,7 +4396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3896,7 +4421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3921,7 +4446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3946,7 +4471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3971,7 +4496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -3996,7 +4521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4021,7 +4546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4046,7 +4571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4071,7 +4596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4096,7 +4621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4121,7 +4646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4146,7 +4671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4171,7 +4696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4196,7 +4721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4221,7 +4746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4246,7 +4771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4271,7 +4796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4296,7 +4821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4321,7 +4846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4346,7 +4871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4371,7 +4896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4396,7 +4921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4421,7 +4946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4433,9 +4958,9 @@
       "attribution": "Accepted",
       "artistId": "thomas-eakins",
       "artistName": "Thomas Eakins",
-      "locationId": "philadelphia-museum-of-art-philadelphia",
+      "locationId": "philadelphia-museum-of-art-philadelphia-county",
       "location": "Philadelphia Museum of Art",
-      "city": "Philadelphia",
+      "city": "Philadelphia County",
       "country": "United States",
       "lat": 39.965833333,
       "lon": -75.181388888,
@@ -4446,7 +4971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4471,7 +4996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4483,9 +5008,9 @@
       "attribution": "Accepted",
       "artistId": "thomas-eakins",
       "artistName": "Thomas Eakins",
-      "locationId": "philadelphia-museum-of-art-philadelphia",
+      "locationId": "philadelphia-museum-of-art-philadelphia-county",
       "location": "Philadelphia Museum of Art",
-      "city": "Philadelphia",
+      "city": "Philadelphia County",
       "country": "United States",
       "lat": 39.965833333,
       "lon": -75.181388888,
@@ -4496,7 +5021,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141324640",
+      "title": "Sketch for In Grandmother's Time",
+      "date": "1876",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "philadelphia-museum-of-art-philadelphia-county",
+      "location": "Philadelphia Museum of Art",
+      "city": "Philadelphia County",
+      "country": "United States",
+      "lat": 39.965833333,
+      "lon": -75.181388888,
+      "source": "http://www.wikidata.org/entity/Q141324640",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20In%20Grandmother%27s%20Time%20G106A.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4508,9 +5058,9 @@
       "attribution": "Accepted",
       "artistId": "thomas-eakins",
       "artistName": "Thomas Eakins",
-      "locationId": "philadelphia-museum-of-art-philadelphia",
+      "locationId": "philadelphia-museum-of-art-philadelphia-county",
       "location": "Philadelphia Museum of Art",
-      "city": "Philadelphia",
+      "city": "Philadelphia County",
       "country": "United States",
       "lat": 39.965833333,
       "lon": -75.181388888,
@@ -4521,7 +5071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4546,7 +5096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4571,7 +5121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4596,7 +5146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4621,7 +5171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4646,7 +5196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4671,7 +5221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4696,7 +5246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4721,7 +5271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4746,7 +5296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4771,7 +5321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4796,7 +5346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4821,7 +5371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4846,7 +5396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4871,7 +5421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4896,7 +5446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4921,7 +5471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4946,7 +5496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4971,7 +5521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -4983,9 +5533,9 @@
       "attribution": "Accepted",
       "artistId": "thomas-eakins",
       "artistName": "Thomas Eakins",
-      "locationId": "philadelphia-museum-of-art-philadelphia",
+      "locationId": "philadelphia-museum-of-art-philadelphia-county",
       "location": "Philadelphia Museum of Art",
-      "city": "Philadelphia",
+      "city": "Philadelphia County",
       "country": "United States",
       "lat": 39.965833333,
       "lon": -75.181388888,
@@ -4996,7 +5546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5008,9 +5558,9 @@
       "attribution": "Accepted",
       "artistId": "thomas-eakins",
       "artistName": "Thomas Eakins",
-      "locationId": "philadelphia-museum-of-art-philadelphia",
+      "locationId": "philadelphia-museum-of-art-philadelphia-county",
       "location": "Philadelphia Museum of Art",
-      "city": "Philadelphia",
+      "city": "Philadelphia County",
       "country": "United States",
       "lat": 39.965833333,
       "lon": -75.181388888,
@@ -5021,7 +5571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5046,7 +5596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5071,7 +5621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5096,7 +5646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5121,7 +5671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5146,7 +5696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5171,7 +5721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5196,7 +5746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5221,7 +5771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5246,7 +5796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5271,7 +5821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5296,7 +5846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5321,7 +5871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5346,7 +5896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5371,7 +5921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5396,7 +5946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5421,7 +5971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5446,7 +5996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5471,7 +6021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5496,7 +6046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5521,7 +6071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5546,7 +6096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5571,7 +6121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5596,7 +6146,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141327043",
+      "title": "Jennie Dean Kershaw",
+      "date": "1897",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "sheldon-museum-of-art-lincoln",
+      "location": "Sheldon Museum of Art",
+      "city": "Lincoln",
+      "country": "United States",
+      "lat": 40.817547,
+      "lon": -96.704469,
+      "source": "http://www.wikidata.org/entity/Q141327043",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%2C%20Jennie%20Dean%20Kershaw%201897.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5621,7 +6196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5646,7 +6221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5671,7 +6246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5696,7 +6271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5721,7 +6296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5746,7 +6321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5771,7 +6346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5796,7 +6371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5821,7 +6396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5846,7 +6421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5871,7 +6446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5896,7 +6471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5921,7 +6496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5946,7 +6521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5971,7 +6546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -5996,7 +6571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6021,7 +6596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6046,7 +6621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6071,7 +6646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6096,7 +6671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6121,7 +6696,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q38576233",
+      "title": "Study of Dr Samuel David Gross",
+      "date": "1875",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "worcester-art-museum-worcester",
+      "location": "Worcester Art Museum",
+      "city": "Worcester",
+      "country": "United States",
+      "lat": 42.273055555,
+      "lon": -71.802222222,
+      "source": "http://www.wikidata.org/entity/Q38576233",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Study%20of%20Dr%20Samuel%20David%20Gross.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q38575754",
+      "title": "The Spinner",
+      "date": "1876",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "worcester-art-museum-worcester",
+      "location": "Worcester Art Museum",
+      "city": "Worcester",
+      "country": "United States",
+      "lat": 42.273055555,
+      "lon": -71.802222222,
+      "source": "http://www.wikidata.org/entity/Q38575754",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Spinner.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6146,7 +6771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6171,7 +6796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6196,7 +6821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6221,7 +6846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6246,7 +6871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6271,7 +6896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6296,7 +6921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6321,7 +6946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6346,7 +6971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6371,7 +6996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6396,7 +7021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6421,7 +7046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6446,7 +7071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6471,7 +7096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6496,7 +7121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     },
@@ -6521,7 +7146,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q214905",
-        "retrieved": "2026-09-01",
+        "retrieved": "2026-10-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141343560",
+      "title": "Between Rounds Study for the Timer",
+      "date": "1899",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "thomas-eakins",
+      "artistName": "Thomas Eakins",
+      "locationId": "yale-university-library-new-haven",
+      "location": "Yale University Library",
+      "city": "New Haven",
+      "country": "United States",
+      "lat": 41.311111111,
+      "lon": -72.928611111,
+      "source": "http://www.wikidata.org/entity/Q141343560",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Between%20Rounds%20Study%20for%20the%20Timer%2C%20by%20Thomas%20Eakins.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q214905",
+        "retrieved": "2026-10-01",
         "reviewStatus": "generated"
       }
     }

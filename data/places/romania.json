@@ -41,44 +41,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pissarro-portrait-c1900.jpg"
     },
     {
-      "id": "Q68372817",
-      "artistId": "monet",
-      "artistName": "Claude Monet",
-      "reviewStatus": "generated",
-      "title": "Camille in green dress",
-      "date": "1866",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-art-of-romania-bucharest",
-      "location": "National Museum of Art of Romania",
-      "city": "Bucharest",
-      "country": "Romania",
-      "lat": 44.43978,
-      "lon": 26.09598,
-      "source": "http://www.wikidata.org/entity/Q68372817",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Monet%20w%2066.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%201899%20Nadar%20crop.jpg"
-    },
-    {
-      "id": "Q68372814",
-      "artistId": "monet",
-      "artistName": "Claude Monet",
-      "reviewStatus": "generated",
-      "title": "fisher boats at Honfleur",
-      "date": "1866",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-art-of-romania-bucharest",
-      "location": "National Museum of Art of Romania",
-      "city": "Bucharest",
-      "country": "Romania",
-      "lat": 44.43978,
-      "lon": 26.09598,
-      "source": "http://www.wikidata.org/entity/Q68372814",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Monet%20Bateaux%20de%20p%C3%AAche%2C%20Honfleur%20w74.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%201899%20Nadar%20crop.jpg"
-    },
-    {
       "id": "Q5965648",
       "artistId": "el-greco",
       "artistName": "El Greco",
@@ -171,7 +133,7 @@
       "lon": 26.09598,
       "source": "http://www.wikidata.org/entity/Q68372770",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Signac%20-%20Gate%20%28Saint-Tropez%29%2C%20Inv.%2083652526.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Seurat%20Paul%20Signac.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Signac%201923.jpg"
     },
     {
       "id": "Q114860155",
@@ -343,25 +305,6 @@
       "source": "http://www.wikidata.org/entity/Q3553389",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Man%20in%20a%20Blue%20Cap%20%28c.1430%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20a%20Man%20%28Self%20Portrait%3F%29%201433.jpg"
-    },
-    {
-      "id": "Q116962041",
-      "artistId": "lucas-cranach-the-elder",
-      "artistName": "Lucas Cranach the Elder",
-      "reviewStatus": "generated",
-      "title": "Virgin and Child adored by St. John the Baptist as a boy",
-      "date": "1512",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "brukenthal-national-museum-sibiu",
-      "location": "Brukenthal National Museum",
-      "city": "Sibiu",
-      "country": "Romania",
-      "lat": 45.7965,
-      "lon": 24.15061111,
-      "source": "http://www.wikidata.org/entity/Q116962041",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Madonna%20mit%20dem%20Kind%20und%20dem%20Johannesknaben%20%28Brukenthal-Museum%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%20%C3%84.%20063.jpg"
     },
     {
       "id": "Q28045350",

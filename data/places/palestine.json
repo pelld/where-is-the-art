@@ -174,6 +174,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20self%20portrait%201855FXD.jpg"
     },
     {
+      "id": "Q141191867",
+      "artistId": "edgar-degas",
+      "artistName": "Edgar Degas",
+      "reviewStatus": "generated",
+      "title": "Fallen jockey",
+      "date": "1870",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "israel-museum-jerusalem",
+      "location": "Israel Museum",
+      "city": "Jerusalem",
+      "country": "Palestine",
+      "lat": 31.7725,
+      "lon": 35.204166666,
+      "source": "http://www.wikidata.org/entity/Q141191867",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%2C%20Fallen%20Jockey%20%28Israel%20Museum%20B%2097.%200493%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20self%20portrait%201855FXD.jpg"
+    },
+    {
       "id": "Q76628130",
       "artistId": "edgar-degas",
       "artistName": "Edgar Degas",
@@ -304,7 +323,7 @@
       "lon": 35.204166666,
       "source": "http://www.wikidata.org/entity/Q95951414",
       "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Klimt%20in%201887.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Klimt%201912.jpg"
     },
     {
       "id": "Q76627022",
@@ -459,25 +478,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Shagal%20Choumoff.jpg"
     },
     {
-      "id": "Q28797018",
-      "artistId": "paul-cezanne",
-      "artistName": "Paul Cézanne",
-      "reviewStatus": "generated",
-      "title": "Country House by a River",
-      "date": "1890",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "israel-museum-jerusalem",
-      "location": "Israel Museum",
-      "city": "Jerusalem",
-      "country": "Palestine",
-      "lat": 31.7725,
-      "lon": 35.204166666,
-      "source": "http://www.wikidata.org/entity/Q28797018",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20C%C3%A9zanne%20-%20Country%20House%20by%20a%20River%20-%20Google%20Art%20Project.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul-Cezanne.jpg"
-    },
-    {
       "id": "Q28797026",
       "artistId": "paul-cezanne",
       "artistName": "Paul Cézanne",
@@ -630,12 +630,12 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Klee%201911.jpg"
     },
     {
-      "id": "Q76844469",
-      "artistId": "pierre-bonnard",
-      "artistName": "Pierre Bonnard",
+      "id": "Q28797058",
+      "artistId": "paul-signac",
+      "artistName": "Paul Signac",
       "reviewStatus": "generated",
-      "title": "The Dining Room",
-      "date": "1923",
+      "title": "The Tugboat, Canal in Samois",
+      "date": "1901",
       "type": "Painting",
       "attribution": "Accepted",
       "locationId": "israel-museum-jerusalem",
@@ -644,9 +644,9 @@
       "country": "Palestine",
       "lat": 31.7725,
       "lon": 35.204166666,
-      "source": "http://www.wikidata.org/entity/Q76844469",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait-1889.jpg"
+      "source": "http://www.wikidata.org/entity/Q28797058",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Signac%20-%20The%20Tugboat%2C%20Canal%20in%20Samois%20-%20Google%20Art%20Project.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Signac%201923.jpg"
     },
     {
       "id": "Q102258280",
@@ -799,6 +799,44 @@
       "source": "http://www.wikidata.org/entity/Q76626535",
       "externalImage": "",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ren%C3%A9%20Magritte%20in%201961.jpg"
+    },
+    {
+      "id": "Q26221150",
+      "artistId": "van-gogh",
+      "artistName": "Vincent van Gogh",
+      "reviewStatus": "generated",
+      "title": "Green Ears of Wheat",
+      "date": "1888",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "israel-museum-jerusalem",
+      "location": "Israel Museum",
+      "city": "Jerusalem",
+      "country": "Palestine",
+      "lat": 31.7725,
+      "lon": 35.204166666,
+      "source": "http://www.wikidata.org/entity/Q26221150",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Gr%C3%BCne%20Kornhalme.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20-%20Vincent%20van%20Gogh.jpg"
+    },
+    {
+      "id": "Q26221146",
+      "artistId": "van-gogh",
+      "artistName": "Vincent van Gogh",
+      "reviewStatus": "generated",
+      "title": "Harvest in Provence",
+      "date": "1888",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "israel-museum-jerusalem",
+      "location": "Israel Museum",
+      "city": "Jerusalem",
+      "country": "Palestine",
+      "lat": 31.7725,
+      "lon": 35.204166666,
+      "source": "http://www.wikidata.org/entity/Q26221146",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20Van%20Gogh%20-%20Corn%20Harvest%20in%20Provence%20-%20Google%20Art%20Project.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20-%20Vincent%20van%20Gogh.jpg"
     },
     {
       "id": "Q76625674",

@@ -98,6 +98,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Rivera%20-%20Google%20Art%20Project%20%28cropped%29.jpg"
     },
     {
+      "id": "Q129255773",
+      "artistId": "anthony-van-dyck",
+      "artistName": "Anthony van Dyck",
+      "reviewStatus": "generated",
+      "title": "Head of a bearded Man",
+      "date": "1650",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-nacional-de-san-carlos-cuauhtemoc",
+      "location": "Museo Nacional de San Carlos",
+      "city": "Cuauhtémoc",
+      "country": "Mexico",
+      "lat": 19.43804,
+      "lon": -99.1519,
+      "source": "http://www.wikidata.org/entity/Q129255773",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Antoon%20van%20Dyck%20-%20Cabe%C3%A7a%20de%20homem%20barbado.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20van%20Dyck%20-%20Self-portrait.jpg"
+    },
+    {
       "id": "Q91063454",
       "artistId": "francisco-de-zurbaran",
       "artistName": "Francisco de Zurbarán",
@@ -361,7 +380,7 @@
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q131542819",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Perez%20Murillo%20-%20Ecce%20Homo.JPG",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
     },
     {
       "id": "Q24569472",
@@ -399,7 +418,7 @@
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q131537857",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Murillo%20-%20Retrato%20de%20un%20caballero.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
     },
     {
       "id": "Q131537854",
@@ -418,7 +437,7 @@
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q131537854",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Murillo%20-%20Tres%20%C3%81ngeles%20Ni%C3%B1os.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
     },
     {
       "id": "Q130287438",
@@ -514,6 +533,25 @@
       "source": "http://www.wikidata.org/entity/Q17266577",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Montaje%20de%20R%C3%ADo%20Juchit%C3%A1n%20en%20el%20Museo%20Soumaya.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Rivera%20-%20Google%20Art%20Project%20%28cropped%29.jpg"
+    },
+    {
+      "id": "Q141437965",
+      "artistId": "edgar-degas",
+      "artistName": "Edgar Degas",
+      "reviewStatus": "generated",
+      "title": "Dante and Virgil at the Entrance to Hell",
+      "date": "1857",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-soumaya-mexico-city",
+      "location": "Museo Soumaya",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.44066,
+      "lon": -99.20462,
+      "source": "http://www.wikidata.org/entity/Q141437965",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20Dante%20y%20Virgilio%20en%20el%20Infierno%20-%20Google%20Art%20Project.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20self%20portrait%201855FXD.jpg"
     },
     {
       "id": "Q130297866",
@@ -915,44 +953,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Photolautrec.jpg"
     },
     {
-      "id": "Q25412604",
-      "artistId": "honore-daumier",
-      "artistName": "Honoré Daumier",
-      "reviewStatus": "generated",
-      "title": "The Legislative Belly",
-      "date": "1834",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-soumaya-mexico-city",
-      "location": "Museo Soumaya",
-      "city": "Mexico City",
-      "country": "Mexico",
-      "lat": 19.44066,
-      "lon": -99.20462,
-      "source": "http://www.wikidata.org/entity/Q25412604",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Honore%20Daumier-Nadar.jpg"
-    },
-    {
-      "id": "Q25412603",
-      "artistId": "honore-daumier",
-      "artistName": "Honoré Daumier",
-      "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "1854",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-soumaya-mexico-city",
-      "location": "Museo Soumaya",
-      "city": "Mexico City",
-      "country": "Mexico",
-      "lat": 19.44066,
-      "lon": -99.20462,
-      "source": "http://www.wikidata.org/entity/Q25412603",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Honore%20Daumier-Nadar.jpg"
-    },
-    {
       "id": "Q130297864",
       "artistId": "jean-auguste-dominique-ingres",
       "artistName": "Jean-Auguste-Dominique Ingres",
@@ -1197,25 +1197,6 @@
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q18418958",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20una%20ni%C3%B1a%20-%20Renoir%2C%201880.JPG",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Auguste%20Renoir%2C%20uncropped%20image.jpg"
-    },
-    {
-      "id": "Q27655534",
-      "artistId": "pierre-auguste-renoir",
-      "artistName": "Pierre-Auguste Renoir",
-      "reviewStatus": "generated",
-      "title": "Studies of landscapes and nudes",
-      "date": "1900",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-soumaya-mexico-city",
-      "location": "Museo Soumaya",
-      "city": "Mexico City",
-      "country": "Mexico",
-      "lat": 19.44066,
-      "lon": -99.20462,
-      "source": "http://www.wikidata.org/entity/Q27655534",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/50594%20%C3%89tudes%20de%20paysages%20et%20nus.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Auguste%20Renoir%2C%20uncropped%20image.jpg"
     },
     {
