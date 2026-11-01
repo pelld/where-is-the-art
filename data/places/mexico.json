@@ -399,7 +399,7 @@
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q24569472",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Murillo%20-%20Immaculada%20Concepci%C3%B3n%2C%20c.%201670.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q131537857",
@@ -573,25 +573,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20self%20portrait%201855FXD.jpg"
     },
     {
-      "id": "Q130287441",
-      "artistId": "edgar-degas",
-      "artistName": "Edgar Degas",
-      "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "1906",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-soumaya-mexico-city",
-      "location": "Museo Soumaya",
-      "city": "Mexico City",
-      "country": "Mexico",
-      "lat": 19.44066,
-      "lon": -99.20462,
-      "source": "http://www.wikidata.org/entity/Q130287441",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20Woman%20Washing%2C%20c.%201906.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20self%20portrait%201855FXD.jpg"
-    },
-    {
       "id": "Q117112742",
       "artistId": "edgar-degas",
       "artistName": "Edgar Degas",
@@ -608,6 +589,25 @@
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q117112742",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%27Seaside%20Landscape%27%20%28ca.%201895-1898%29%20by%20Edgar%20Degas%20-%20Museo%20Soumaya%20-%20Mexico%202024.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20self%20portrait%201855FXD.jpg"
+    },
+    {
+      "id": "Q130287441",
+      "artistId": "edgar-degas",
+      "artistName": "Edgar Degas",
+      "reviewStatus": "generated",
+      "title": "Untitled record",
+      "date": "1906",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-soumaya-mexico-city",
+      "location": "Museo Soumaya",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.44066,
+      "lon": -99.20462,
+      "source": "http://www.wikidata.org/entity/Q130287441",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20Woman%20Washing%2C%20c.%201906.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20self%20portrait%201855FXD.jpg"
     },
     {
@@ -1105,6 +1105,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul-Cezanne.jpg"
     },
     {
+      "id": "Q18221499",
+      "artistId": "peter-paul-rubens",
+      "artistName": "Peter Paul Rubens",
+      "reviewStatus": "generated",
+      "title": "A Bearded Man",
+      "date": "1618",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-soumaya-mexico-city",
+      "location": "Museo Soumaya",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.44066,
+      "lon": -99.20462,
+      "source": "http://www.wikidata.org/entity/Q18221499",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%27Head%20of%20a%20Bearded%20Man%27%20%28ca%201617-1618%29%20by%20Peter%20Paul%20Rubens%20-%20Museo%20Soumaya%20-%20Mexico%202024.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Peter%20Paul%20Rubens%20-%20Portrait%20of%20the%20Artist%20-%20Google%20Art%20Project.jpg"
+    },
+    {
       "id": "Q47009609",
       "artistId": "pierre-bonnard",
       "artistName": "Pierre Bonnard",
@@ -1197,6 +1216,25 @@
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q18418958",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20una%20ni%C3%B1a%20-%20Renoir%2C%201880.JPG",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Auguste%20Renoir%2C%20uncropped%20image.jpg"
+    },
+    {
+      "id": "Q27655534",
+      "artistId": "pierre-auguste-renoir",
+      "artistName": "Pierre-Auguste Renoir",
+      "reviewStatus": "generated",
+      "title": "Studies of landscapes and nudes",
+      "date": "1900",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-soumaya-mexico-city",
+      "location": "Museo Soumaya",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.44066,
+      "lon": -99.20462,
+      "source": "http://www.wikidata.org/entity/Q27655534",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/50594%20%C3%89tudes%20de%20paysages%20et%20nus.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Auguste%20Renoir%2C%20uncropped%20image.jpg"
     },
     {
@@ -1348,7 +1386,7 @@
       "lat": 19.44066,
       "lon": -99.20462,
       "source": "http://www.wikidata.org/entity/Q131613873",
-      "externalImage": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/7036%20La%20oraci%C3%B3n%20en%20el%20Huerto%20de%20Getseman%C3%AD.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg"
     },
     {

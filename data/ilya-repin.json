@@ -1,6 +1,31 @@
 {
   "artworks": [
     {
+      "id": "Q98523217",
+      "title": "Untitled record",
+      "date": "1878",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "abramtsevo-moscow-oblast",
+      "location": "Abramtsevo",
+      "city": "Moscow Oblast",
+      "country": "Russia",
+      "lat": 56.23406,
+      "lon": 37.96861,
+      "source": "http://www.wikidata.org/entity/Q98523217",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B5%D0%BF%D1%96%D0%BD%20%D0%91%D1%83%D0%BA%D0%B5%D1%82%20%D0%90%D0%B1%D1%80%D0%B0%D0%BC%D1%86%D0%B5%D0%B2%D0%BE.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
       "id": "Q123690327",
       "title": "Untitled record",
       "date": "1879",
@@ -21,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -46,32 +71,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q98523217",
-      "title": "Untitled record",
-      "date": "1878",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "abramtsevo-moscow-oblast",
-      "location": "Abramtsevo",
-      "city": "Moscow Oblast",
-      "country": "Russia",
-      "lat": 56.23406,
-      "lon": 37.96861,
-      "source": "http://www.wikidata.org/entity/Q98523217",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B5%D0%BF%D1%96%D0%BD%20%D0%91%D1%83%D0%BA%D0%B5%D1%82%20%D0%90%D0%B1%D1%80%D0%B0%D0%BC%D1%86%D0%B5%D0%B2%D0%BE.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +96,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -321,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -346,7 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -371,7 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -396,7 +396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -546,7 +546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -571,7 +571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -596,7 +596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -621,7 +621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -646,7 +646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -671,7 +671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -796,7 +796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -821,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -846,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -871,7 +871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -921,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -946,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1096,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1121,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1146,7 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1171,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1196,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1221,7 +1221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1246,7 +1246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1271,7 +1271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1296,7 +1296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1321,7 +1321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1346,7 +1346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1371,7 +1371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1396,7 +1396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1421,7 +1421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1446,7 +1446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1471,7 +1471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1496,7 +1496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1521,7 +1521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1546,7 +1546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1571,7 +1571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1596,7 +1596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1621,7 +1621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1646,7 +1646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1671,7 +1671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1696,7 +1696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1721,7 +1721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1746,7 +1746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1771,7 +1771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1796,7 +1796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1821,7 +1821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1846,7 +1846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1858,9 +1858,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
+      "locationId": "national-gallery-of-armenia-yerevan",
       "location": "National Gallery of Armenia",
-      "city": "Kentron District",
+      "city": "Yerevan",
       "country": "Armenia",
       "lat": 40.17875,
       "lon": 44.514167,
@@ -1871,7 +1871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1883,9 +1883,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
+      "locationId": "national-gallery-of-armenia-yerevan",
       "location": "National Gallery of Armenia",
-      "city": "Kentron District",
+      "city": "Yerevan",
       "country": "Armenia",
       "lat": 40.17875,
       "lon": 44.514167,
@@ -1896,157 +1896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77862892",
-      "title": "Untitled record",
-      "date": "1898",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
-      "location": "National Gallery of Armenia",
-      "city": "Kentron District",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77862892",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin.%20The%20blonde%20woman%20%28portrait%20of%20Tevashova%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77862886",
-      "title": "Untitled record",
-      "date": "1897",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
-      "location": "National Gallery of Armenia",
-      "city": "Kentron District",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77862886",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77862881",
-      "title": "Untitled record",
-      "date": "1903",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
-      "location": "National Gallery of Armenia",
-      "city": "Kentron District",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77862881",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77862891",
-      "title": "Untitled record",
-      "date": "1870",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
-      "location": "National Gallery of Armenia",
-      "city": "Kentron District",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77862891",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123358525",
-      "title": "Untitled record",
-      "date": "1883",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
-      "location": "National Gallery of Armenia",
-      "city": "Kentron District",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q123358525",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/1883%D0%9A%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D0%9F%D0%B5%D0%B2%D0%B8%D1%86%D0%B0%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123529073",
-      "title": "Untitled record",
-      "date": "1913",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
-      "location": "National Gallery of Armenia",
-      "city": "Kentron District",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q123529073",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/1913%D0%AD%D1%82%D1%8E%D0%B4%D0%94%D1%83%D1%8D%D0%BB%D1%8C%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2071,107 +1921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77865730",
-      "title": "Untitled record",
-      "date": "1887",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-yerevan",
-      "location": "National Gallery of Armenia",
-      "city": "Yerevan",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77865730",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77862906",
-      "title": "Untitled record",
-      "date": "1876",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-yerevan",
-      "location": "National Gallery of Armenia",
-      "city": "Yerevan",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77862906",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77865859",
-      "title": "Untitled record",
-      "date": "1915",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
-      "location": "National Gallery of Armenia",
-      "city": "Kentron District",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77865859",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q77865874",
-      "title": "Untitled record",
-      "date": "1889",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-yerevan",
-      "location": "National Gallery of Armenia",
-      "city": "Yerevan",
-      "country": "Armenia",
-      "lat": 40.17875,
-      "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77865874",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2196,14 +1946,64 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q77866288",
+      "id": "Q77865730",
       "title": "Untitled record",
-      "date": "Date unknown",
+      "date": "1887",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q77865730",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q77862906",
+      "title": "Untitled record",
+      "date": "1876",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q77862906",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q77865859",
+      "title": "Untitled record",
+      "date": "1915",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "ilya-repin",
@@ -2214,14 +2014,14 @@
       "country": "Armenia",
       "lat": 40.17875,
       "lon": 44.514167,
-      "source": "http://www.wikidata.org/entity/Q77866288",
+      "source": "http://www.wikidata.org/entity/Q77865859",
       "image": "",
       "externalImage": "",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2233,9 +2033,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "national-gallery-of-armenia-kentron-district",
+      "locationId": "national-gallery-of-armenia-yerevan",
       "location": "National Gallery of Armenia",
-      "city": "Kentron District",
+      "city": "Yerevan",
       "country": "Armenia",
       "lat": 40.17875,
       "lon": 44.514167,
@@ -2246,7 +2046,182 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123358525",
+      "title": "Untitled record",
+      "date": "1883",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q123358525",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/1883%D0%9A%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%D0%9F%D0%B5%D0%B2%D0%B8%D1%86%D0%B0%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123529073",
+      "title": "Untitled record",
+      "date": "1913",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q123529073",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/1913%D0%AD%D1%82%D1%8E%D0%B4%D0%94%D1%83%D1%8D%D0%BB%D1%8C%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q77865874",
+      "title": "Untitled record",
+      "date": "1889",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q77865874",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q77862886",
+      "title": "Untitled record",
+      "date": "1897",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q77862886",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q77862881",
+      "title": "Untitled record",
+      "date": "1903",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q77862881",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q77862891",
+      "title": "Untitled record",
+      "date": "1870",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q77862891",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q77862892",
+      "title": "Untitled record",
+      "date": "1898",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-gallery-of-armenia-yerevan",
+      "location": "National Gallery of Armenia",
+      "city": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.17875,
+      "lon": 44.514167,
+      "source": "http://www.wikidata.org/entity/Q77862892",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin.%20The%20blonde%20woman%20%28portrait%20of%20Tevashova%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2271,7 +2246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2296,7 +2271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2321,7 +2296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2346,7 +2321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2371,7 +2346,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q18582692",
+      "title": "Adelaide von Skilondz, 1882-1969, operasångerska, sångpedagog, gift med Vladislav Skilondz",
+      "date": "1915",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "national-portrait-gallery-of-sweden-strangnas-municipality",
+      "location": "National Portrait Gallery of Sweden",
+      "city": "Strängnäs Municipality",
+      "country": "Sweden",
+      "lat": 59.25611111,
+      "lon": 17.21916667,
+      "source": "http://www.wikidata.org/entity/Q18582692",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilja%20Jefimovitsj%20Repin%20-%20Adelaide%20von%20Skilondz%2C%201882-1969%2C%20operas%C3%A5ngerska%2C%20s%C3%A5ngpedagog%2C%20gift%20med%20Vladislav%20Skilondz%20-%20NMGrh%203921%20-%20Nationalmuseum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2396,7 +2396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2421,7 +2421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2446,32 +2446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q18582692",
-      "title": "Adelaide von Skilondz, 1882-1969, operasångerska, sångpedagog, gift med Vladislav Skilondz",
-      "date": "1915",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "nationalmuseum-stockholm",
-      "location": "Nationalmuseum",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "lat": 59.328611111,
-      "lon": 18.078055555,
-      "source": "http://www.wikidata.org/entity/Q18582692",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilja%20Jefimovitsj%20Repin%20-%20Adelaide%20von%20Skilondz%2C%201882-1969%2C%20operas%C3%A5ngerska%2C%20s%C3%A5ngpedagog%2C%20gift%20med%20Vladislav%20Skilondz%20-%20NMGrh%203921%20-%20Nationalmuseum.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2496,7 +2471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2521,7 +2496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2546,7 +2521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2571,7 +2546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2596,7 +2571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2621,7 +2596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2646,7 +2621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2671,7 +2646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2696,7 +2671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2721,7 +2696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2746,7 +2721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2771,7 +2746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2796,7 +2771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2821,7 +2796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2846,7 +2821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2871,7 +2846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2896,7 +2871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2921,7 +2896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2946,7 +2921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2971,7 +2946,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q112621507",
+      "title": "Untitled record",
+      "date": "1875",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "pushkin-apartment-museum-saint-petersburg",
+      "location": "Pushkin Apartment Museum",
+      "city": "Saint Petersburg",
+      "country": "Russia",
+      "lat": 59.941094444,
+      "lon": 30.320680555,
+      "source": "http://www.wikidata.org/entity/Q112621507",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ukrainienne%20-%20Ilia%20R%C3%A9pine%20-%20Mus%C3%A9e%20Pouchkine%20%D0%9C%D0%9B%D0%9A%20%D0%96%D0%A0%2027.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2996,7 +2996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3021,7 +3021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3046,7 +3046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3071,7 +3071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3096,32 +3096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q112621507",
-      "title": "Untitled record",
-      "date": "1875",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "pushkin-partment-museum-saint-petersburg",
-      "location": "Pushkin аpartment museum",
-      "city": "Saint Petersburg",
-      "country": "Russia",
-      "lat": 59.940761,
-      "lon": 30.321511,
-      "source": "http://www.wikidata.org/entity/Q112621507",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ukrainienne%20-%20Ilia%20R%C3%A9pine%20-%20Mus%C3%A9e%20Pouchkine%20%D0%9C%D0%9B%D0%9A%20%D0%96%D0%A0%2027.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3146,7 +3121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3171,7 +3146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3196,7 +3171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3221,7 +3196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3237,8 +3212,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q123693196",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%BB%D1%8C%D1%8F%20%D0%95.%20%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD%20-%20%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82%20%D0%BF%D0%B5%D0%B2%D0%B8%D1%86%D1%8B%20%D0%90.%20%D0%9D.%20%D0%9C%D0%BE%D0%BB%D0%B0%D1%81%2C%201883.jpg",
@@ -3246,7 +3221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3271,7 +3246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3296,7 +3271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3321,7 +3296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3346,7 +3321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3371,7 +3346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3396,7 +3371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3421,7 +3396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3446,7 +3421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3471,7 +3446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3487,8 +3462,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q140667505",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Disterlo%20Roman%20Alexandrovich%20by%20Repin.jpg",
@@ -3496,7 +3471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3512,8 +3487,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q118499697",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20-%20Get%20Thee%20Behind%20Me%2C%20Satan%20-%201895.png",
@@ -3521,7 +3496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3546,7 +3521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3571,7 +3546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3596,7 +3571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3621,7 +3596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3646,7 +3621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3671,7 +3646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3696,7 +3671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3721,7 +3696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3746,7 +3721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3771,7 +3746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3796,7 +3771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3812,8 +3787,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q115350339",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vladimir%20Aleksandrovich%20by%20Repin%20%28GRM%29.jpg",
@@ -3821,7 +3796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3846,7 +3821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3862,8 +3837,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q123699659",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Shestakova%20by%20Repin.jpg",
@@ -3871,7 +3846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3887,8 +3862,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q118163505",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Gorki%20by%20Repin.jpg",
@@ -3896,7 +3871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3921,7 +3896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3937,8 +3912,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938681,
-      "lon": 30.332386,
+      "lat": 59.938592,
+      "lon": 30.332221,
       "source": "http://www.wikidata.org/entity/Q132195440",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Belyayev%20by%20Repin.jpg",
@@ -3946,7 +3921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3962,8 +3937,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q123693210",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Nadezhda%20Stasova%20by%20Repin.jpg",
@@ -3971,7 +3946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3996,7 +3971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4012,8 +3987,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q123690338",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Stasova%20by%20Repin.jpg",
@@ -4021,7 +3996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4046,7 +4021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4071,7 +4046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4087,8 +4062,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938681,
-      "lon": 30.332386,
+      "lat": 59.938592,
+      "lon": 30.332221,
       "source": "http://www.wikidata.org/entity/Q132472792",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bekhterev%20by%20Repin.jpg",
@@ -4096,7 +4071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4121,7 +4096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4146,7 +4121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4171,7 +4146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4196,7 +4171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4221,7 +4196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4246,7 +4221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4271,7 +4246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4296,7 +4271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4321,7 +4296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4346,7 +4321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4371,7 +4346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4396,7 +4371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4421,7 +4396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4446,7 +4421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4471,7 +4446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4487,8 +4462,8 @@
       "location": "Russian Museum",
       "city": "Saint Petersburg",
       "country": "Russia",
-      "lat": 59.938592,
-      "lon": 30.332221,
+      "lat": 59.938681,
+      "lon": 30.332386,
       "source": "http://www.wikidata.org/entity/Q123697055",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Panina%20by%20Repin.jpg",
@@ -4496,7 +4471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4521,7 +4496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4546,7 +4521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4571,7 +4546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4596,7 +4571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4621,7 +4596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4646,7 +4621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4671,7 +4646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4696,7 +4671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4721,12 +4696,12 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q123697127",
+      "id": "Q98523882",
       "title": "Untitled record",
       "date": "1896",
       "type": "Painting",
@@ -4739,14 +4714,14 @@
       "country": "Russia",
       "lat": 54.780476,
       "lon": 32.046052,
-      "source": "http://www.wikidata.org/entity/Q123697127",
+      "source": "http://www.wikidata.org/entity/Q98523882",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Tenisheva%20by%20I.Repin%20%281896%2C%20Smolensk%20Art%20gallery%29.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/1896%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD%D0%98.%D0%95.%D0%92%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%D0%9E%D0%B4%D0%BE%D0%BB%D0%B5%D0%BB%D0%B8.JPG",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4771,7 +4746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4796,7 +4771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4821,7 +4796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4846,7 +4821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4871,7 +4846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4896,7 +4871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4921,7 +4896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4946,7 +4921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4971,7 +4946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4983,9 +4958,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -4996,7 +4971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5008,9 +4983,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5021,21 +4996,46 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q141713642",
+      "title": "Anton Rubinstein",
+      "date": "1881",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-moscow",
+      "location": "Tretyakov Gallery",
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q141713642",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilja%20Jefimowitsch%20Repin%20007.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
       "id": "Q98523900",
       "title": "Arrest of a Propagandist",
-      "date": "1880",
+      "date": "1878",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5046,32 +5046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q136440831",
-      "title": "Arrest of a Propagandist",
-      "date": "1878",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q136440831",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Arrest%20of%20a%20Propagandist.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5083,9 +5058,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5096,7 +5071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5108,9 +5083,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5121,7 +5096,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q18225458",
+      "title": "Baroness Varvara Ikskul von Hildenbandt",
+      "date": "1889",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-moscow",
+      "location": "Tretyakov Gallery",
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q18225458",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilja%20Jefimowitsch%20Repin%20006.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5133,9 +5133,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5146,7 +5146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5171,7 +5171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5196,7 +5196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5221,7 +5221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5233,9 +5233,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5246,7 +5246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5271,7 +5271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5283,9 +5283,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5296,7 +5296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5308,9 +5308,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-russia",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Russia",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5321,7 +5321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5333,9 +5333,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5346,7 +5346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5358,9 +5358,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5371,7 +5371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5383,9 +5383,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-russia",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Russia",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5396,7 +5396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5421,7 +5421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5446,7 +5446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5458,9 +5458,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-russia",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Russia",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5471,7 +5471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5496,32 +5496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q140306468",
-      "title": "Pavel Tretyakov",
-      "date": "1883",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q140306468",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilja%20Jefimowitsch%20Repin%20-%20Portrait%20of%20Pavel%20Mikha%C3%AFlovitch%20Tr%C3%A9tiakov.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5533,9 +5508,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-russia",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Russia",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5546,7 +5521,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q140306468",
+      "title": "Pavel Tretyakov",
+      "date": "1883",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-moscow",
+      "location": "Tretyakov Gallery",
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q140306468",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilja%20Jefimowitsch%20Repin%20-%20Portrait%20of%20Pavel%20Mikha%C3%AFlovitch%20Tr%C3%A9tiakov.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5558,9 +5558,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5571,7 +5571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5583,9 +5583,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5596,7 +5596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5608,9 +5608,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5621,32 +5621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q18225458",
-      "title": "Portrait of Baroness V.I. Ikskul von Hildenbandt",
-      "date": "1889",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q18225458",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilja%20Jefimowitsch%20Repin%20006.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5658,9 +5633,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5671,7 +5646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5696,7 +5671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5721,7 +5696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5733,9 +5708,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5746,7 +5721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5758,9 +5733,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5771,7 +5746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5796,7 +5771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5821,7 +5796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5846,7 +5821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5858,9 +5833,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5871,7 +5846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5883,9 +5858,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5896,7 +5871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5908,9 +5883,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5921,7 +5896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5933,9 +5908,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5946,7 +5921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5971,7 +5946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5983,9 +5958,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-russia",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Russia",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -5996,7 +5971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6021,7 +5996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6033,9 +6008,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -6046,7 +6021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6058,9 +6033,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -6071,7 +6046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6096,7 +6071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6121,7 +6096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6146,7 +6121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6158,9 +6133,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -6171,207 +6146,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q98400261",
-      "title": "Untitled record",
-      "date": "1878",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q98400261",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Repin%20selfportrait%201878.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123693051",
-      "title": "Untitled record",
-      "date": "1882",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
-      "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q123693051",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Strepetova%20by%20Repin.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123692606",
-      "title": "Untitled record",
-      "date": "1881",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q123692606",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Repman%20by%20Repin.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123690251",
-      "title": "Untitled record",
-      "date": "1874",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-moscow",
-      "location": "Tretyakov Gallery",
-      "city": "Moscow",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q123690251",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vera%20Repina%20by%20Repin.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123693228",
+      "id": "Q98400265",
       "title": "Untitled record",
       "date": "1887",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-russia",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Russia",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q123693228",
+      "source": "http://www.wikidata.org/entity/Q98400265",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Menter%20by%20Repin.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/RepinSelfPortrait.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123693069",
-      "title": "Untitled record",
-      "date": "1882",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q123693069",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%20%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%8C%D0%B5%D0%B2%D0%BD%D0%B0%20%28%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD%201882%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q98526035",
-      "title": "Untitled record",
-      "date": "1873",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q98526035",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya-Y.-Repin-A-Novelties-Seller-in-Paris.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q98447459",
-      "title": "Untitled record",
-      "date": "1880",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "ilya-repin",
-      "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
-      "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
-      "country": "Russia",
-      "lat": 55.741389,
-      "lon": 37.620864,
-      "source": "http://www.wikidata.org/entity/Q98447459",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%BB%D0%BB%D0%B5%D1%8F%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA%D0%B5.%20%D0%9A%D0%B0%D1%87%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20-%20%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6396,7 +6196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6408,9 +6208,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -6421,7 +6221,182 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q98400261",
+      "title": "Untitled record",
+      "date": "1878",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-moscow",
+      "location": "Tretyakov Gallery",
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q98400261",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Repin%20selfportrait%201878.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q98526035",
+      "title": "Untitled record",
+      "date": "1873",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-moscow",
+      "location": "Tretyakov Gallery",
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q98526035",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya-Y.-Repin-A-Novelties-Seller-in-Paris.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q98447459",
+      "title": "Untitled record",
+      "date": "1880",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-moscow",
+      "location": "Tretyakov Gallery",
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q98447459",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%BB%D0%BB%D0%B5%D1%8F%20%D0%B2%20%D0%BF%D0%B0%D1%80%D0%BA%D0%B5.%20%D0%9A%D0%B0%D1%87%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20-%20%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123693051",
+      "title": "Untitled record",
+      "date": "1882",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-yakimanka-district",
+      "location": "Tretyakov Gallery",
+      "city": "Yakimanka District",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q123693051",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Strepetova%20by%20Repin.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123692606",
+      "title": "Untitled record",
+      "date": "1881",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "location": "Tretyakov Gallery",
+      "city": "Central Administrative Okrug",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q123692606",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Repman%20by%20Repin.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123690251",
+      "title": "Untitled record",
+      "date": "1874",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-moscow",
+      "location": "Tretyakov Gallery",
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q123690251",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vera%20Repina%20by%20Repin.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123693069",
+      "title": "Untitled record",
+      "date": "1882",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "ilya-repin",
+      "artistName": "Ilya Repin",
+      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "location": "Tretyakov Gallery",
+      "city": "Central Administrative Okrug",
+      "country": "Russia",
+      "lat": 55.741389,
+      "lon": 37.620864,
+      "source": "http://www.wikidata.org/entity/Q123693069",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B0%20%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%8C%D0%B5%D0%B2%D0%BD%D0%B0%20%28%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD%201882%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Repin%20%281909%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q172911",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6433,9 +6408,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-yakimanka-district",
+      "locationId": "tretyakov-gallery-russia",
       "location": "Tretyakov Gallery",
-      "city": "Yakimanka District",
+      "city": "Russia",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -6446,7 +6421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6458,9 +6433,9 @@
       "attribution": "Accepted",
       "artistId": "ilya-repin",
       "artistName": "Ilya Repin",
-      "locationId": "tretyakov-gallery-central-administrative-okrug",
+      "locationId": "tretyakov-gallery-moscow",
       "location": "Tretyakov Gallery",
-      "city": "Central Administrative Okrug",
+      "city": "Moscow",
       "country": "Russia",
       "lat": 55.741389,
       "lon": 37.620864,
@@ -6471,7 +6446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6496,7 +6471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6521,7 +6496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6546,7 +6521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6571,7 +6546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6596,7 +6571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6621,7 +6596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6646,7 +6621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6671,7 +6646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6696,7 +6671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q172911",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     }

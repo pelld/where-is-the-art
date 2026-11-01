@@ -41,6 +41,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pissarro-portrait-c1900.jpg"
     },
     {
+      "id": "Q70578980",
+      "artistId": "monet",
+      "artistName": "Claude Monet",
+      "reviewStatus": "generated",
+      "title": "Untitled record",
+      "date": "1886",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "tehran-museum-of-contemporary-art-district-6",
+      "location": "Tehran Museum of Contemporary Art",
+      "city": "District 6",
+      "country": "Iran",
+      "lat": 35.711388888,
+      "lon": 51.390555555,
+      "source": "http://www.wikidata.org/entity/Q70578980",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Vue%20de%20Giverny%20-%20TMoCA.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%201899%20Nadar%20crop.jpg"
+    },
+    {
       "id": "Q105103216",
       "artistId": "edouard-vuillard",
       "artistName": "Édouard Vuillard",

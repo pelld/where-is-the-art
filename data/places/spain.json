@@ -79,6 +79,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
     },
     {
+      "id": "Q22329820",
+      "artistId": "anthony-van-dyck",
+      "artistName": "Anthony van Dyck",
+      "reviewStatus": "generated",
+      "title": "Lamentation over the Dead Christ",
+      "date": "1637",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "bilbao-fine-arts-museum-bilbao",
+      "location": "Bilbao Fine Arts Museum",
+      "city": "Bilbao",
+      "country": "Spain",
+      "lat": 43.265973888,
+      "lon": -2.93785,
+      "source": "http://www.wikidata.org/entity/Q22329820",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20Lamentation%20over%20the%20Dead%20Christ%20-%20Google%20Art%20Project.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20van%20Dyck%20-%20Self-portrait.jpg"
+    },
+    {
       "id": "Q28777900",
       "artistId": "bartolome-esteban-murillo",
       "artistName": "Bartolomé Esteban Murillo",
@@ -95,7 +114,7 @@
       "lon": -2.93785,
       "source": "http://www.wikidata.org/entity/Q28777900",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Murillo%20-%20Saint%20Peter%20in%20Tears%20-%20Google%20Art%20Project.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q16621949",
@@ -687,6 +706,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
     },
     {
+      "id": "Q141952440",
+      "artistId": "francisco-de-zurbaran",
+      "artistName": "Francisco de Zurbarán",
+      "reviewStatus": "generated",
+      "title": "St Lawrence",
+      "date": "1638",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museum-of-cadiz-cadiz",
+      "location": "Museum of Cádiz",
+      "city": "Cádiz",
+      "country": "Spain",
+      "lat": 36.535378,
+      "lon": -6.2965293,
+      "source": "http://www.wikidata.org/entity/Q141952440",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20051.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
+    },
+    {
       "id": "Q5707936",
       "artistId": "francisco-goya",
       "artistName": "Francisco Goya",
@@ -951,6 +989,63 @@
       "source": "http://www.wikidata.org/entity/Q3884942",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/OrazioneOrtoBotticelli.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20Self-portrait%20ca%201475.jpg"
+    },
+    {
+      "id": "Q71571588",
+      "artistId": "el-greco",
+      "artistName": "El Greco",
+      "reviewStatus": "generated",
+      "title": "Apostle Andrew at full-length",
+      "date": "1591",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "royal-monastery-of-saint-mary-of-guadalupe-guadalupe",
+      "location": "Royal Monastery of Saint Mary of Guadalupe",
+      "city": "Guadalupe",
+      "country": "Spain",
+      "lat": 39.452777777,
+      "lon": -5.3275,
+      "source": "http://www.wikidata.org/entity/Q71571588",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Andr%C3%A9s%2C%20de%20El%20Greco.%20%28Real%20Monasterio%20de%20Santa%20Mar%C3%ADa%20de%20Guadalupe%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
+    },
+    {
+      "id": "Q71593660",
+      "artistId": "el-greco",
+      "artistName": "El Greco",
+      "reviewStatus": "generated",
+      "title": "Apostle Peter at full-length",
+      "date": "1591",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "royal-monastery-of-saint-mary-of-guadalupe-guadalupe",
+      "location": "Royal Monastery of Saint Mary of Guadalupe",
+      "city": "Guadalupe",
+      "country": "Spain",
+      "lat": 39.452777777,
+      "lon": -5.3275,
+      "source": "http://www.wikidata.org/entity/Q71593660",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Pedro%20ap%C3%B3stol%2C%20de%20El%20Greco%20%28Real%20Monasterio%20de%20Santa%20Mar%C3%ADa%20de%20Guadalupe%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
+    },
+    {
+      "id": "Q16621891",
+      "artistId": "el-greco",
+      "artistName": "El Greco",
+      "reviewStatus": "generated",
+      "title": "Saint Andrew and Saint Peter",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "royal-monastery-of-saint-mary-of-guadalupe-guadalupe",
+      "location": "Royal Monastery of Saint Mary of Guadalupe",
+      "city": "Guadalupe",
+      "country": "Spain",
+      "lat": 39.452777777,
+      "lon": -5.3275,
+      "source": "http://www.wikidata.org/entity/Q16621891",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
       "id": "Q109250957",
@@ -2622,7 +2717,26 @@
       "lon": -3.685848,
       "source": "http://www.wikidata.org/entity/Q28777906",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Murillo%20-%20Saint%20Rose%20of%20Lima%20-%20Google%20Art%20Project.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
+    },
+    {
+      "id": "Q141807733",
+      "artistId": "diego-velazquez",
+      "artistName": "Diego Velázquez",
+      "reviewStatus": "generated",
+      "title": "Girl's head",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "lazaro-galdiano-museum-madrid",
+      "location": "Lázaro Galdiano Museum",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.436911,
+      "lon": -3.685848,
+      "source": "http://www.wikidata.org/entity/Q141807733",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Silva%20Vel%C3%A1zquez%2C%20Diego%20de%20-%20Head%20of%20a%20girl%20-%20Google%20Art%20Project.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
     },
     {
       "id": "Q70595592",
@@ -2796,6 +2910,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
+      "id": "Q141778684",
+      "artistId": "francisco-goya",
+      "artistName": "Francisco Goya",
+      "reviewStatus": "generated",
+      "title": "Penitent Magdalene",
+      "date": "1792",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "lazaro-galdiano-museum-madrid",
+      "location": "Lázaro Galdiano Museum",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.436911,
+      "lon": -3.685848,
+      "source": "http://www.wikidata.org/entity/Q141778684",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Magdalena%20penitente%20por%20Goya.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
+    },
+    {
       "id": "Q16583819",
       "artistId": "francisco-goya",
       "artistName": "Francisco Goya",
@@ -2812,6 +2945,25 @@
       "lon": -3.685848,
       "source": "http://www.wikidata.org/entity/Q16583819",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20padre%20Jose%20de%20La%20Canal%20Goya%201808-1824.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
+    },
+    {
+      "id": "Q130724132",
+      "artistId": "francisco-goya",
+      "artistName": "Francisco Goya",
+      "reviewStatus": "generated",
+      "title": "Procession of flagellants",
+      "date": "1850",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "lazaro-galdiano-museum-madrid",
+      "location": "Lázaro Galdiano Museum",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.436911,
+      "lon": -3.685848,
+      "source": "http://www.wikidata.org/entity/Q130724132",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Atribuido%20a%3B%20Goya%20-%20Procesi%C3%B3n%20de%20disciplinantes%2C%2002016.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
@@ -3024,12 +3176,12 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
-      "id": "Q59825653",
-      "artistId": "diego-velazquez",
-      "artistName": "Diego Velázquez",
+      "id": "Q59825554",
+      "artistId": "francisco-de-zurbaran",
+      "artistName": "Francisco de Zurbarán",
       "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "1701",
+      "title": "Saint Bonaventure",
+      "date": "1659",
       "type": "Painting",
       "attribution": "Accepted",
       "locationId": "museo-de-la-trinidad-madrid",
@@ -3038,9 +3190,9 @@
       "country": "Spain",
       "lat": 40.413611,
       "lon": -3.703056,
-      "source": "http://www.wikidata.org/entity/Q59825653",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
+      "source": "http://www.wikidata.org/entity/Q59825554",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Zurbar%C3%A1n%20-%20San%20Buenaventura%2C%20Hacia%201659.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
     },
     {
       "id": "Q27750467",
@@ -3060,6 +3212,25 @@
       "source": "http://www.wikidata.org/entity/Q27750467",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbaran%20James%20of%20the%20Marches.JPG",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
+    },
+    {
+      "id": "Q27698860",
+      "artistId": "paolo-veronese",
+      "artistName": "Paolo Veronese",
+      "reviewStatus": "generated",
+      "title": "Saint Jerome meditating",
+      "date": "1585",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-de-la-trinidad-madrid",
+      "location": "Museo de la Trinidad",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.413611,
+      "lon": -3.703056,
+      "source": "http://www.wikidata.org/entity/Q27698860",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Jerome%20meditating.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Veronese%20-%20AUTORITRATTO%20%282%29%20-%20Museo%20dell%27Ermitage.jpg"
     },
     {
       "id": "Q60036601",
@@ -3800,7 +3971,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59695348",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vieja%20hilando%2C%20copia%20de%20un%20original%20de%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q9191556",
@@ -3846,7 +4017,7 @@
       "artistName": "Bartolomé Esteban Murillo",
       "reviewStatus": "generated",
       "title": "Ecce Homo",
-      "date": "1665",
+      "date": "1660",
       "type": "Painting",
       "attribution": "Accepted",
       "locationId": "museo-del-prado-madrid",
@@ -3857,7 +4028,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27750970",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Ecce%20Homo%20%28Murillo%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q11770877",
@@ -3895,7 +4066,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59710104",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20Dolorosa%20%28Murillo%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27753247",
@@ -3914,7 +4085,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27753247",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20Nicol%C3%A1s%20Omazur.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q59695504",
@@ -3933,7 +4104,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59695504",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Magdalena%20penitente%2C%20copia%20de%20un%20original%20de%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27749800",
@@ -3952,7 +4123,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27749800",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Perez%20Murillo%20-%20Portrait%20of%20a%20Gentleman%20in%20a%20Ruff%20Collar%20-%20WGA16385.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q6102310",
@@ -3990,7 +4161,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27749015",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Ana%20y%20la%20Virgen.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27750021",
@@ -4009,7 +4180,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27750021",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Agust%C3%ADn%20entre%20Cristo%20y%20la%20Virgen.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q59710105",
@@ -4028,7 +4199,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59710105",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Fernando%20III%20el%20Santo%2C%20rey%20de%20Castilla%20y%20Le%C3%B3n.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q59979854",
@@ -4047,7 +4218,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59979854",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20-%20San%20Francisco%20de%20Paula%2C%20P000990.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27749754",
@@ -4066,7 +4237,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27749754",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20anunciaci%C3%B3n%20%28Murillo%2C%20h.%201660%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27701814",
@@ -4085,7 +4256,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27701814",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20anunciaci%C3%B3n%20%28Murillo%2C%201648%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27749009",
@@ -4104,7 +4275,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27749009",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20ap%C3%B3stol%20Santiago%20%28Murillo%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27749021",
@@ -4123,7 +4294,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27749021",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Aparici%C3%B3n%20de%20la%20Virgen%20a%20san%20Bernardo.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27749033",
@@ -4142,7 +4313,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27749033",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Imposici%C3%B3n%20de%20la%20casulla%20a%20san%20Ildefonso.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27752264",
@@ -4161,7 +4332,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27752264",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolome%20murillo-inmaculada.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27752303",
@@ -4180,7 +4351,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27752303",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Cristo%20en%20la%20cruz%2C%20de%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27751716",
@@ -4199,7 +4370,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27751716",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20patricio%20revela%20su%20sue%C3%B1o%20al%20papa%20Liberio.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q11694421",
@@ -4237,7 +4408,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59710113",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Cabeza%20de%20San%20Juan%20Bautista%2C%20atribuida%20a%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q16593003",
@@ -4294,7 +4465,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27751761",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Inmaculada%20Concepci%C3%B3n%20%28Murillo%2C%201665%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27751303",
@@ -4313,26 +4484,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27751303",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Inmaculada%20Concepci%C3%B3n%20%28Murillo%2C%201662%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
-    },
-    {
-      "id": "Q2456003",
-      "artistId": "bartolome-esteban-murillo",
-      "artistName": "Bartolomé Esteban Murillo",
-      "reviewStatus": "generated",
-      "title": "The Immaculate Conception of Los Venerables",
-      "date": "1660",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q2456003",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20immaculate%20conception.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27751843",
@@ -4351,7 +4503,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27751843",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Perez%20Murillo%20-%20St%20John%20the%20Baptist%20as%20a%20Boy%20-%20WGA16373.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q11681382",
@@ -4408,7 +4560,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27701811",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Jer%C3%B3nimo%2C%20de%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q19162885",
@@ -4446,7 +4598,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59695549",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Murillo%20-%20El%20hijo%20pr%C3%B3digo%20abandonado.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27751256",
@@ -4465,7 +4617,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27751256",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20hijo%20pr%C3%B3digo%20recoge%20su%20herencia.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q59710129",
@@ -4484,7 +4636,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59710129",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolome%20murillo-hijo%20prodigo2.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q59710128",
@@ -4503,7 +4655,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59710128",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolome%20murillo-hijo%20prodigo.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27749589",
@@ -4522,7 +4674,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27749589",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20Virgen%20con%20el%20Ni%C3%B1o%20%28Murillo%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27752568",
@@ -4541,7 +4693,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27752568",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Visi%C3%B3n%20de%20San%20Francisco%20en%20la%20Porci%C3%BAncula%2C%20de%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q59780105",
@@ -4560,7 +4712,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59780105",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paisaje%20con%20cascada%2C%20atribuido%20a%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q59695503",
@@ -4579,7 +4731,7 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59695503",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20cocinera%2C%20de%20un%20disc%C3%ADpulo%20de%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Museo%20del%20Prado%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q3918296",
@@ -5574,7 +5726,7 @@
       "artistId": "diego-velazquez",
       "artistName": "Diego Velázquez",
       "reviewStatus": "generated",
-      "title": "The Surrender of Brea",
+      "title": "The Surrender of Breda",
       "date": "1635",
       "type": "Painting",
       "attribution": "Accepted",
@@ -5608,44 +5760,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
     },
     {
-      "id": "Q3546969",
-      "artistId": "diego-velazquez",
-      "artistName": "Diego Velázquez",
-      "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "1619",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q3546969",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Cabeza%20de%20ap%C3%B3stol%2C%20by%20Diego%20Vel%C3%A1zquez.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
-    },
-    {
-      "id": "Q59712074",
-      "artistId": "diego-velazquez",
-      "artistName": "Diego Velázquez",
-      "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "1601",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q59712074",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Velazquez-taller-tela%20real-prado.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
-    },
-    {
       "id": "Q59979674",
       "artistId": "diego-velazquez",
       "artistName": "Diego Velázquez",
@@ -5665,6 +5779,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
     },
     {
+      "id": "Q59712074",
+      "artistId": "diego-velazquez",
+      "artistName": "Diego Velázquez",
+      "reviewStatus": "generated",
+      "title": "Untitled record",
+      "date": "1700",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-del-prado-madrid",
+      "location": "Museo del Prado",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.413888888,
+      "lon": -3.692222222,
+      "source": "http://www.wikidata.org/entity/Q59712074",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Velazquez-taller-tela%20real-prado.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
+    },
+    {
       "id": "Q59771255",
       "artistId": "diego-velazquez",
       "artistName": "Diego Velázquez",
@@ -5681,6 +5814,25 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q59771255",
       "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
+    },
+    {
+      "id": "Q3546969",
+      "artistId": "diego-velazquez",
+      "artistName": "Diego Velázquez",
+      "reviewStatus": "generated",
+      "title": "Untitled record",
+      "date": "1619",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-del-prado-madrid",
+      "location": "Museo del Prado",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.413888888,
+      "lon": -3.692222222,
+      "source": "http://www.wikidata.org/entity/Q3546969",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Cabeza%20de%20ap%C3%B3stol%2C%20by%20Diego%20Vel%C3%A1zquez.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
     },
     {
@@ -6061,25 +6213,6 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q10875359",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Antonio%20de%20Padua%20%28El%20Greco%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
-    },
-    {
-      "id": "Q6118477",
-      "artistId": "el-greco",
-      "artistName": "El Greco",
-      "reviewStatus": "generated",
-      "title": "Saint Benedict",
-      "date": "1577",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q6118477",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Benito%20%28El%20Greco%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
@@ -6821,25 +6954,6 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27700968",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Antonio%20de%20Padua%20con%20el%20Ni%C3%B1o%20Jes%C3%BAs%2C%20por%20Francisco%20de%20Zurbar%C3%A1n.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
-    },
-    {
-      "id": "Q59825554",
-      "artistId": "francisco-de-zurbaran",
-      "artistName": "Francisco de Zurbarán",
-      "reviewStatus": "generated",
-      "title": "Saint Bonaventure",
-      "date": "1659",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q59825554",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Zurbar%C3%A1n%20-%20San%20Buenaventura%2C%20Hacia%201659.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
     },
     {
@@ -8097,6 +8211,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
+      "id": "Q152867",
+      "artistId": "francisco-goya",
+      "artistName": "Francisco Goya",
+      "reviewStatus": "generated",
+      "title": "La maja desnuda",
+      "date": "1795",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-del-prado-madrid",
+      "location": "Museo del Prado",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.413888888,
+      "lon": -3.692222222,
+      "source": "http://www.wikidata.org/entity/Q152867",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Maja%20desnuda%20%28museo%20del%20Prado%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
+    },
+    {
       "id": "Q5966685",
       "artistId": "francisco-goya",
       "artistName": "Francisco Goya",
@@ -8496,6 +8629,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
+      "id": "Q59260209",
+      "artistId": "francisco-goya",
+      "artistName": "Francisco Goya",
+      "reviewStatus": "generated",
+      "title": "Queen of Spain Maria Louisa, née Bourbon-Parma",
+      "date": "1790",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-del-prado-madrid",
+      "location": "Museo del Prado",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.413888888,
+      "lon": -3.692222222,
+      "source": "http://www.wikidata.org/entity/Q59260209",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Mar%C3%ADa%20Luisa%20de%20Parma%2C%20reina%20de%20Espa%C3%B1a.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
+    },
+    {
       "id": "Q6109322",
       "artistId": "francisco-goya",
       "artistName": "Francisco Goya",
@@ -8778,6 +8930,25 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q3211168",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20novillada.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
+    },
+    {
+      "id": "Q2735507",
+      "artistId": "francisco-goya",
+      "artistName": "Francisco Goya",
+      "reviewStatus": "generated",
+      "title": "The Clothed Maja",
+      "date": "1800",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museo-del-prado-madrid",
+      "location": "Museo del Prado",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.413888888,
+      "lon": -3.692222222,
+      "source": "http://www.wikidata.org/entity/Q2735507",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Goya%20Maja%20ubrana2.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
@@ -9636,12 +9807,12 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
-      "id": "Q152867",
+      "id": "Q61858173",
       "artistId": "francisco-goya",
       "artistName": "Francisco Goya",
       "reviewStatus": "generated",
       "title": "Untitled record",
-      "date": "1800",
+      "date": "Date unknown",
       "type": "Painting",
       "attribution": "Accepted",
       "locationId": "museo-del-prado-madrid",
@@ -9650,8 +9821,8 @@
       "country": "Spain",
       "lat": 40.413888888,
       "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q152867",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Maja%20desnuda%20%28museo%20del%20Prado%29.jpg",
+      "source": "http://www.wikidata.org/entity/Q61858173",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20con%20gorra%20%28Goya%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
@@ -9671,25 +9842,6 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q17994271",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20buitre%20carn%C3%ADvoro.%20%2876%29%20-%20Goya.JPG",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
-    },
-    {
-      "id": "Q61858173",
-      "artistId": "francisco-goya",
-      "artistName": "Francisco Goya",
-      "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "Date unknown",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q61858173",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20con%20gorra%20%28Goya%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
@@ -10183,7 +10335,7 @@
       "lat": 40.413888888,
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q2213811",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jheronimus%20Bosch%20-%20De%20hooiwagen%20%28c.1516%2C%20Prado%29.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bosch%20-%20Haywain%20Triptych%20%281512-1515%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Hieronymus%20Bosch%20by%20Cornelis%20Cort.jpg"
     },
     {
@@ -10469,25 +10621,6 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q27698867",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Penitent%20Magdalene%20%28Veronese%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Veronese%20-%20AUTORITRATTO%20%282%29%20-%20Museo%20dell%27Ermitage.jpg"
-    },
-    {
-      "id": "Q27698860",
-      "artistId": "paolo-veronese",
-      "artistName": "Paolo Veronese",
-      "reviewStatus": "generated",
-      "title": "Saint Jerome meditating",
-      "date": "1585",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q27698860",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Jerome%20meditating.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Veronese%20-%20AUTORITRATTO%20%282%29%20-%20Museo%20dell%27Ermitage.jpg"
     },
     {
@@ -11153,25 +11286,6 @@
       "lon": -3.692222222,
       "source": "http://www.wikidata.org/entity/Q2664637",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Christ%20Falling%20on%20the%20Way%20to%20Calvary%20-%20Raphael.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg"
-    },
-    {
-      "id": "Q427390",
-      "artistId": "raphael",
-      "artistName": "Raphael",
-      "reviewStatus": "generated",
-      "title": "La Perla",
-      "date": "1518",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museo-del-prado-madrid",
-      "location": "Museo del Prado",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.413888888,
-      "lon": -3.692222222,
-      "source": "http://www.wikidata.org/entity/Q427390",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Rafael%20-%20La%20Perla.JPG",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg"
     },
     {
@@ -13398,25 +13512,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
-      "id": "Q2735507",
-      "artistId": "francisco-goya",
-      "artistName": "Francisco Goya",
-      "reviewStatus": "generated",
-      "title": "The Clothed Maja",
-      "date": "1800",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "royal-academy-of-fine-arts-of-san-fernando-madrid",
-      "location": "Royal Academy of Fine Arts of San Fernando",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.41779,
-      "lon": -3.70071,
-      "source": "http://www.wikidata.org/entity/Q2735507",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Goya%20Maja%20ubrana2.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
-    },
-    {
       "id": "Q3819135",
       "artistId": "francisco-goya",
       "artistName": "Francisco Goya",
@@ -13474,12 +13569,12 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg"
     },
     {
-      "id": "Q121543839",
-      "artistId": "peter-paul-rubens",
-      "artistName": "Peter Paul Rubens",
+      "id": "Q4004621",
+      "artistId": "titian",
+      "artistName": "Titian",
       "reviewStatus": "generated",
-      "title": "The Calydonian boar hunt",
-      "date": "1637",
+      "title": "Eleven Caesars",
+      "date": "1530",
       "type": "Painting",
       "attribution": "Accepted",
       "locationId": "royal-alcazar-of-madrid-madrid",
@@ -13488,28 +13583,9 @@
       "country": "Spain",
       "lat": 40.4181,
       "lon": -3.71417,
-      "source": "http://www.wikidata.org/entity/Q121543839",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Peter%20Paul%20Rubens%20-%20Portrait%20of%20the%20Artist%20-%20Google%20Art%20Project.jpg"
-    },
-    {
-      "id": "Q121543792",
-      "artistId": "peter-paul-rubens",
-      "artistName": "Peter Paul Rubens",
-      "reviewStatus": "generated",
-      "title": "The Calydonian boar hunt",
-      "date": "1610",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "royal-alcazar-of-madrid-madrid",
-      "location": "Royal Alcazar of Madrid",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.4181,
-      "lon": -3.71417,
-      "source": "http://www.wikidata.org/entity/Q121543792",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Peter%20Paul%20Rubens%20-%20Portrait%20of%20the%20Artist%20-%20Google%20Art%20Project.jpg"
+      "source": "http://www.wikidata.org/entity/Q4004621",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Titien%2012empereurs.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vecellio%20di%20Gregorio%20Tiziano%20-%20autoritratto.jpg"
     },
     {
       "id": "Q496966",
@@ -13832,6 +13908,25 @@
       "lon": -3.694925,
       "source": "http://www.wikidata.org/entity/Q21711317",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/CTB.1995.26%20cristo-cruz%20VAN%20DYCK%20Carmen%20thyssen.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20van%20Dyck%20-%20Self-portrait.jpg"
+    },
+    {
+      "id": "Q21711847",
+      "artistId": "anthony-van-dyck",
+      "artistName": "Anthony van Dyck",
+      "reviewStatus": "generated",
+      "title": "Portrait of James le Roy, Lord of Herbaix",
+      "date": "1631",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "thyssen-bornemisza-museum-madrid",
+      "location": "Thyssen-Bornemisza Museum",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.416041,
+      "lon": -3.694925,
+      "source": "http://www.wikidata.org/entity/Q21711847",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20Portrait%20of%20Jacques%20Le%20Roy%20-%20WGA07397.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20van%20Dyck%20-%20Self-portrait.jpg"
     },
     {
@@ -14386,6 +14481,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%201933-2.jpg"
     },
     {
+      "id": "Q21713098",
+      "artistId": "edvard-munch",
+      "artistName": "Edvard Munch",
+      "reviewStatus": "generated",
+      "title": "Encounter in Space",
+      "date": "1899",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "thyssen-bornemisza-museum-madrid",
+      "location": "Thyssen-Bornemisza Museum",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.416041,
+      "lon": -3.694925,
+      "source": "http://www.wikidata.org/entity/Q21713098",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%20-%20Encounter%20in%20Space.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%201933-2.jpg"
+    },
+    {
       "id": "Q18889823",
       "artistId": "edvard-munch",
       "artistName": "Edvard Munch",
@@ -14443,25 +14557,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
-      "id": "Q5411596",
-      "artistId": "el-greco",
-      "artistName": "El Greco",
-      "reviewStatus": "generated",
-      "title": "The Annunciation",
-      "date": "1576",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "thyssen-bornemisza-museum-madrid",
-      "location": "Thyssen-Bornemisza Museum",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.416041,
-      "lon": -3.694925,
-      "source": "http://www.wikidata.org/entity/Q5411596",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20%28Dom%C3%A9nikos%20Theotok%C3%B3poulos%29%20-%20The%20Annunciation%20-%20Google%20Art%20Project.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
-    },
-    {
       "id": "Q21711736",
       "artistId": "el-greco",
       "artistName": "El Greco",
@@ -14478,6 +14573,25 @@
       "lon": -3.694925,
       "source": "http://www.wikidata.org/entity/Q21711736",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20The%20Annunciation%20-%20WGA10522.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
+    },
+    {
+      "id": "Q5411596",
+      "artistId": "el-greco",
+      "artistName": "El Greco",
+      "reviewStatus": "generated",
+      "title": "The Annunciation",
+      "date": "1576",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "thyssen-bornemisza-museum-madrid",
+      "location": "Thyssen-Bornemisza Museum",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.416041,
+      "lon": -3.694925,
+      "source": "http://www.wikidata.org/entity/Q5411596",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20%28Dom%C3%A9nikos%20Theotok%C3%B3poulos%29%20-%20The%20Annunciation%20-%20Google%20Art%20Project.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
@@ -14802,25 +14916,6 @@
       "source": "http://www.wikidata.org/entity/Q6025964",
       "externalImage": "",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Braque%2C%201908%2C%20photograph%20published%20in%20Gelett%20Burgess%2C%20The%20Wild%20Men%20of%20Paris%2C%20Architectural%20Record%2C%20May%201910.jpg"
-    },
-    {
-      "id": "Q21711484",
-      "artistId": "giovanni-battista-tiepolo",
-      "artistName": "Giovanni Battista Tiepolo",
-      "reviewStatus": "generated",
-      "title": "Christ on the Route to Calvary",
-      "date": "1730",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "thyssen-bornemisza-museum-madrid",
-      "location": "Thyssen-Bornemisza Museum",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.416041,
-      "lon": -3.694925,
-      "source": "http://www.wikidata.org/entity/Q21711484",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20%28e%20studio%29%20-%20Cristo%20Via%20del%20Golgota.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tiepolo%2C%20Giovanni%20Battista%20-%20Fresken%20Treppenhaus%20des%20W%C3%BCrzburger%20Residenzschlosses%2C%20Szenen%20zur%20Apotheose%20des%20F%C3%BCrstbischofs%2C%20Detail%20Giovanni%20Battista%20Tiepolo%20-%201750-1753.jpg"
     },
     {
       "id": "Q9395626",
@@ -17065,6 +17160,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20Autorretrato%2045%20x%2038%20cm%20-%20Colecci%C3%B3n%20Real%20Academia%20de%20Bellas%20Artes%20de%20San%20Carlos%20-%20Museo%20de%20Bellas%20Artes%20de%20Valencia.jpg"
     },
     {
+      "id": "Q18891234",
+      "artistId": "edvard-munch",
+      "artistName": "Edvard Munch",
+      "reviewStatus": "generated",
+      "title": "Thor Lütken",
+      "date": "1892",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museu-nacional-d-art-de-catalunya-montjuic",
+      "location": "Museu Nacional d'Art de Catalunya",
+      "city": "Montjuïc",
+      "country": "Spain",
+      "lat": 41.368333333,
+      "lon": 2.153305555,
+      "source": "http://www.wikidata.org/entity/Q18891234",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%20-%20Thor%20L%C3%BCtken%20-%20Woll%20299.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%201933-2.jpg"
+    },
+    {
       "id": "Q31202697",
       "artistId": "el-greco",
       "artistName": "El Greco",
@@ -17119,6 +17233,25 @@
       "lon": 2.153305555,
       "source": "http://www.wikidata.org/entity/Q28782687",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20-%20Christ%20Crucified%20-%20Google%20Art%20Project.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
+    },
+    {
+      "id": "Q19947676",
+      "artistId": "francisco-de-zurbaran",
+      "artistName": "Francisco de Zurbarán",
+      "reviewStatus": "generated",
+      "title": "Saint Francis of Assisi",
+      "date": "1640",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museu-nacional-d-art-de-catalunya-montjuic",
+      "location": "Museu Nacional d'Art de Catalunya",
+      "city": "Montjuïc",
+      "country": "Spain",
+      "lat": 41.368333333,
+      "lon": 2.153305555,
+      "source": "http://www.wikidata.org/entity/Q19947676",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Fran%C3%A7ois%20d%27Assise%20-%20Francisco%20de%20Zurbaran%20%28A%20115%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20autoportrait.jpg"
     },
     {
@@ -17217,6 +17350,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {
+      "id": "Q21711484",
+      "artistId": "giovanni-battista-tiepolo",
+      "artistName": "Giovanni Battista Tiepolo",
+      "reviewStatus": "generated",
+      "title": "Christ on the Route to Calvary",
+      "date": "1730",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museu-nacional-d-art-de-catalunya-montjuic",
+      "location": "Museu Nacional d'Art de Catalunya",
+      "city": "Montjuïc",
+      "country": "Spain",
+      "lat": 41.368333333,
+      "lon": 2.153305555,
+      "source": "http://www.wikidata.org/entity/Q21711484",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20%28e%20studio%29%20-%20Cristo%20Via%20del%20Golgota.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tiepolo%2C%20Giovanni%20Battista%20-%20Fresken%20Treppenhaus%20des%20W%C3%BCrzburger%20Residenzschlosses%2C%20Szenen%20zur%20Apotheose%20des%20F%C3%BCrstbischofs%2C%20Detail%20Giovanni%20Battista%20Tiepolo%20-%201750-1753.jpg"
+    },
+    {
       "id": "Q23933341",
       "artistId": "giovanni-battista-tiepolo",
       "artistName": "Giovanni Battista Tiepolo",
@@ -17253,6 +17405,25 @@
       "source": "http://www.wikidata.org/entity/Q23499306",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Henri%20de%20Toulouse-Lautrec%20-%20May%20Belfort%20-%20Google%20Art%20Project.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Photolautrec.jpg"
+    },
+    {
+      "id": "Q3815048",
+      "artistId": "jean-honore-fragonard",
+      "artistName": "Jean-Honoré Fragonard",
+      "reviewStatus": "generated",
+      "title": "Untitled record",
+      "date": "1769",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "museu-nacional-d-art-de-catalunya-montjuic",
+      "location": "Museu Nacional d'Art de Catalunya",
+      "city": "Montjuïc",
+      "country": "Spain",
+      "lat": 41.368333333,
+      "lon": 2.153305555,
+      "source": "http://www.wikidata.org/entity/Q3815048",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Col%20renaixement%20ambit%2045%202%20big.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg"
     },
     {
       "id": "Q18719571",
@@ -18034,25 +18205,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tiepolo%2C%20Giovanni%20Battista%20-%20Fresken%20Treppenhaus%20des%20W%C3%BCrzburger%20Residenzschlosses%2C%20Szenen%20zur%20Apotheose%20des%20F%C3%BCrstbischofs%2C%20Detail%20Giovanni%20Battista%20Tiepolo%20-%201750-1753.jpg"
     },
     {
-      "id": "Q3815048",
-      "artistId": "jean-honore-fragonard",
-      "artistName": "Jean-Honoré Fragonard",
-      "reviewStatus": "generated",
-      "title": "Jean-Claude Richard, abbé of Saint-Non",
-      "date": "1769",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museu-nacional-d-art-de-catalunya-sants-montjuic",
-      "location": "Museu Nacional d'Art de Catalunya",
-      "city": "Sants-Montjuïc",
-      "country": "Spain",
-      "lat": 41.368333333,
-      "lon": 2.153305555,
-      "source": "http://www.wikidata.org/entity/Q3815048",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Col%20renaixement%20ambit%2045%202%20big.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20self-portrait.jpg"
-    },
-    {
       "id": "Q104798460",
       "artistId": "el-greco",
       "artistName": "El Greco",
@@ -18221,7 +18373,7 @@
       "lon": -5.999260309,
       "source": "http://www.wikidata.org/entity/Q105525573",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Inmaculada%20de%20San%20Vicente%2C%20Murillo%2C%20hacia%201640-1645.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q123905498",
@@ -18259,7 +18411,7 @@
       "lon": -6.000126118,
       "source": "http://www.wikidata.org/entity/Q22120723",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20Colossale%2C%20par%20Bartolom%C3%A9%20Esteban%20Murillo.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q2880218",
@@ -18278,7 +18430,7 @@
       "lon": -6.000126118,
       "source": "http://www.wikidata.org/entity/Q2880218",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Virgen%20de%20la%20servilleta%2C%20Bartolom%C3%A9%20Esteban%20Murillo.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q5289575",
@@ -18316,7 +18468,7 @@
       "lon": -6.000126118,
       "source": "http://www.wikidata.org/entity/Q107290861",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20-%20Saint%20L%C3%A9andre%20et%20saint%20Bonaventure%2C%201665-1666.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q9396767",
@@ -18905,7 +19057,7 @@
       "lon": -5.993095562,
       "source": "http://www.wikidata.org/entity/Q107304805",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Leandro.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q135332735",
@@ -19763,6 +19915,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
+      "id": "Q6118477",
+      "artistId": "el-greco",
+      "artistName": "El Greco",
+      "reviewStatus": "generated",
+      "title": "Saint Benedict",
+      "date": "1577",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "monastery-of-saint-dominic-of-silos-toledo",
+      "location": "Monastery of Saint Dominic of Silos",
+      "city": "Toledo",
+      "country": "Spain",
+      "lat": 39.859363,
+      "lon": -4.028685,
+      "source": "http://www.wikidata.org/entity/Q6118477",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Benito%20%28El%20Greco%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
+    },
+    {
       "id": "Q16621909",
       "artistId": "el-greco",
       "artistName": "El Greco",
@@ -20010,44 +20181,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
-      "id": "Q71571588",
-      "artistId": "el-greco",
-      "artistName": "El Greco",
-      "reviewStatus": "generated",
-      "title": "Apostle Andrew at full-length",
-      "date": "1591",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museum-of-santa-cruz-toledo",
-      "location": "Museum of Santa Cruz",
-      "city": "Toledo",
-      "country": "Spain",
-      "lat": 39.860130555,
-      "lon": -4.020569444,
-      "source": "http://www.wikidata.org/entity/Q71571588",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Andr%C3%A9s%2C%20de%20El%20Greco.%20%28Real%20Monasterio%20de%20Santa%20Mar%C3%ADa%20de%20Guadalupe%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
-    },
-    {
-      "id": "Q71593660",
-      "artistId": "el-greco",
-      "artistName": "El Greco",
-      "reviewStatus": "generated",
-      "title": "Apostle Peter at full-length",
-      "date": "1591",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museum-of-santa-cruz-toledo",
-      "location": "Museum of Santa Cruz",
-      "city": "Toledo",
-      "country": "Spain",
-      "lat": 39.860130555,
-      "lon": -4.020569444,
-      "source": "http://www.wikidata.org/entity/Q71593660",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Pedro%20ap%C3%B3stol%2C%20de%20El%20Greco%20%28Real%20Monasterio%20de%20Santa%20Mar%C3%ADa%20de%20Guadalupe%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
-    },
-    {
       "id": "Q16591039",
       "artistId": "el-greco",
       "artistName": "El Greco",
@@ -20140,25 +20273,6 @@
       "lon": -4.020569444,
       "source": "http://www.wikidata.org/entity/Q5392381",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Inmaculada%20Oballe%20El%20Greco.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
-    },
-    {
-      "id": "Q16621891",
-      "artistId": "el-greco",
-      "artistName": "El Greco",
-      "reviewStatus": "generated",
-      "title": "Saint Andrew and Saint Peter",
-      "date": "Date unknown",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "museum-of-santa-cruz-toledo",
-      "location": "Museum of Santa Cruz",
-      "city": "Toledo",
-      "country": "Spain",
-      "lat": 39.860130555,
-      "lon": -4.020569444,
-      "source": "http://www.wikidata.org/entity/Q16621891",
-      "externalImage": "",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
@@ -20824,7 +20938,7 @@
       "lon": -0.370833333,
       "source": "http://www.wikidata.org/entity/Q106691050",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Agust%C3%ADn%20lavando%20los%20pies%20a%20Cristo%2C%20de%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Museo%20de%20Bellas%20Artes%20de%20Valencia%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q3630736",
@@ -21394,25 +21508,6 @@
       "lon": 1.729359,
       "source": "http://www.wikidata.org/entity/Q15994180",
       "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
-    },
-    {
-      "id": "Q59260209",
-      "artistId": "francisco-goya",
-      "artistName": "Francisco Goya",
-      "reviewStatus": "generated",
-      "title": "Queen of Spain Maria Louisa, née Bourbon-Parma",
-      "date": "1790",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "biblioteca-museu-victor-balaguer-vilanova-i-la-geltru",
-      "location": "Biblioteca Museu Víctor Balaguer",
-      "city": "Vilanova i la Geltrú",
-      "country": "Spain",
-      "lat": 41.22139,
-      "lon": 1.729359,
-      "source": "http://www.wikidata.org/entity/Q59260209",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Mar%C3%ADa%20Luisa%20de%20Parma%2C%20reina%20de%20Espa%C3%B1a.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicente%20L%C3%B3pez%20Porta%C3%B1a%20-%20el%20pintor%20Francisco%20de%20Goya.jpg"
     },
     {

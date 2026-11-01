@@ -21,7 +21,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -46,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +71,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +96,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +296,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q116241576",
+      "title": "Untitled record",
+      "date": "1891",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "art-gallery-of-ontario-toronto",
+      "location": "Art Gallery of Ontario",
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.653611111,
+      "lon": -79.392777777,
+      "source": "http://www.wikidata.org/entity/Q116241576",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20The%20Staircase%20Landing%2C%20rue%20de%20Miromesnil%2C%201891.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -321,32 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q116241576",
-      "title": "Untitled record",
-      "date": "1891",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "art-gallery-of-ontario-toronto",
-      "location": "Art Gallery of Ontario",
-      "city": "Toronto",
-      "country": "Canada",
-      "lat": 43.653613,
-      "lon": -79.39278,
-      "source": "http://www.wikidata.org/entity/Q116241576",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20The%20Staircase%20Landing%2C%20rue%20de%20Miromesnil%2C%201891.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -371,7 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -396,7 +396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -546,7 +546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -571,7 +571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -596,7 +596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -621,7 +621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -646,7 +646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -671,7 +671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -796,7 +796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -821,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -846,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -871,7 +871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -921,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -946,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1096,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1121,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1146,7 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1171,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1196,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1221,7 +1221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1246,7 +1246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1271,7 +1271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1296,7 +1296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1321,7 +1321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1346,7 +1346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1371,7 +1371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1396,7 +1396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1421,7 +1421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1446,7 +1446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1471,7 +1471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1496,7 +1496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1521,7 +1521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1546,7 +1546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1571,7 +1571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1596,7 +1596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1621,7 +1621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1646,7 +1646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1671,7 +1671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1696,7 +1696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1721,7 +1721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1746,7 +1746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1771,7 +1771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1796,7 +1796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1821,7 +1821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1846,7 +1846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1871,7 +1871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1896,7 +1896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1921,7 +1921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1946,7 +1946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1971,7 +1971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -1996,7 +1996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2021,7 +2021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2046,7 +2046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2071,7 +2071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2096,7 +2096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2121,7 +2121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2146,7 +2146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2171,7 +2171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2196,7 +2196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2221,7 +2221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2246,7 +2246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2271,7 +2271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2296,7 +2296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2321,7 +2321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2346,7 +2346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2371,7 +2371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2396,7 +2396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2421,7 +2421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2446,7 +2446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2471,7 +2471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2496,7 +2496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2521,7 +2521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2546,7 +2546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2571,7 +2571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2596,7 +2596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2621,7 +2621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2646,7 +2646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2671,7 +2671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2696,7 +2696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2721,7 +2721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2746,7 +2746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2771,7 +2771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2796,7 +2796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2821,7 +2821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2846,7 +2846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2871,7 +2871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2896,7 +2896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2921,7 +2921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2946,7 +2946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2971,7 +2971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -2996,7 +2996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3021,7 +3021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3046,7 +3046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3071,7 +3071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3096,7 +3096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3121,7 +3121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3146,7 +3146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3171,7 +3171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3196,7 +3196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3221,7 +3221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3246,7 +3246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3271,7 +3271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3296,7 +3296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3321,7 +3321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3346,7 +3346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3371,7 +3371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3396,7 +3396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3421,7 +3421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3446,7 +3446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3471,7 +3471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3496,7 +3496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3521,7 +3521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3546,7 +3546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3571,7 +3571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3596,7 +3596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3621,7 +3621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3646,7 +3646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3671,7 +3671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3696,7 +3696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3721,7 +3721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3746,7 +3746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3771,7 +3771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3796,7 +3796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3821,7 +3821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3846,7 +3846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3871,7 +3871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3896,7 +3896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3921,7 +3921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3946,7 +3946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3971,7 +3971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -3996,7 +3996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4021,7 +4021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4046,7 +4046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4071,7 +4071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4096,7 +4096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4121,7 +4121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4146,7 +4146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4171,7 +4171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4196,7 +4196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4221,7 +4221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4246,7 +4246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4271,7 +4271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4296,7 +4296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4321,7 +4321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4346,7 +4346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4371,7 +4371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4396,7 +4396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4421,57 +4421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q106874634",
-      "title": "Landscape at Criquebeuf",
-      "date": "Date unknown",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "fogg-museum-cambridge",
-      "location": "Fogg Museum",
-      "city": "Cambridge",
-      "country": "United States",
-      "lat": 42.37409,
-      "lon": -71.114358,
-      "source": "http://www.wikidata.org/entity/Q106874634",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q106864847",
-      "title": "Woman in Green",
-      "date": "1909",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "fogg-museum-cambridge",
-      "location": "Fogg Museum",
-      "city": "Cambridge",
-      "country": "United States",
-      "lat": 42.37409,
-      "lon": -71.114358,
-      "source": "http://www.wikidata.org/entity/Q106864847",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Woman%20in%20Green%2C%20c.%201909.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4496,7 +4446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4521,7 +4471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4546,7 +4496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4571,7 +4521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4596,7 +4546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4621,7 +4571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4646,7 +4596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4671,7 +4621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4696,7 +4646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4721,7 +4671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4746,7 +4696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4771,7 +4721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4796,7 +4746,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q106874634",
+      "title": "Landscape at Criquebeuf",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "harvard-art-museums-cambridge",
+      "location": "Harvard Art Museums",
+      "city": "Cambridge",
+      "country": "United States",
+      "lat": 42.37416667,
+      "lon": -71.11472222,
+      "source": "http://www.wikidata.org/entity/Q106874634",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q106864847",
+      "title": "Woman in Green",
+      "date": "1909",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "harvard-art-museums-cambridge",
+      "location": "Harvard Art Museums",
+      "city": "Cambridge",
+      "country": "United States",
+      "lat": 42.37416667,
+      "lon": -71.11472222,
+      "source": "http://www.wikidata.org/entity/Q106864847",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Woman%20in%20Green%2C%20c.%201909.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4821,7 +4821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4846,7 +4846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4871,7 +4871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4896,7 +4896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4921,7 +4921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4946,7 +4946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4971,7 +4971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -4996,7 +4996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5021,7 +5021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5046,7 +5046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5071,7 +5071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5096,7 +5096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5108,9 +5108,9 @@
       "attribution": "Accepted",
       "artistId": "edouard-vuillard",
       "artistName": "Édouard Vuillard",
-      "locationId": "hood-museum-of-art-hanover-nh",
+      "locationId": "hood-museum-of-art-hanover",
       "location": "Hood Museum of Art",
-      "city": "Hanover (NH)",
+      "city": "Hanover",
       "country": "United States",
       "lat": 43.70222222,
       "lon": -72.28805556,
@@ -5121,7 +5121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5146,7 +5146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5171,7 +5171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5196,7 +5196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5221,7 +5221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5246,7 +5246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5271,7 +5271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5296,7 +5296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5321,7 +5321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5346,7 +5346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5371,7 +5371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5396,7 +5396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5421,7 +5421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5446,7 +5446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5471,7 +5471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5496,7 +5496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5521,7 +5521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5546,7 +5546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5571,7 +5571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5596,7 +5596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5621,7 +5621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5646,7 +5646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5671,7 +5671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5696,7 +5696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5721,7 +5721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5746,7 +5746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5771,7 +5771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5796,7 +5796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5821,7 +5821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5846,7 +5846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5871,7 +5871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5887,8 +5887,8 @@
       "location": "MASI Lugano",
       "city": "Lugano",
       "country": "Switzerland",
-      "lat": 45.99934,
-      "lon": 8.94807,
+      "lat": 46.0043,
+      "lon": 8.95327,
       "source": "http://www.wikidata.org/entity/Q82807857",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%28Albi%29%20Danseuse%20-%20Edgar%20Degas%20-%20Museo%20d%27Arte%20della%20Svizzera%20italiana%2C%20Suisse.jpg",
@@ -5896,7 +5896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5921,7 +5921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5946,7 +5946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5958,9 +5958,9 @@
       "attribution": "Accepted",
       "artistId": "edouard-vuillard",
       "artistName": "Édouard Vuillard",
-      "locationId": "mcnay-art-museum-san-antonio",
+      "locationId": "mcnay-art-museum-location-unknown",
       "location": "McNay Art Museum",
-      "city": "San Antonio",
+      "city": "Location unknown",
       "country": "United States",
       "lat": 29.485516,
       "lon": -98.456748,
@@ -5971,7 +5971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -5996,7 +5996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6021,7 +6021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6046,7 +6046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6071,7 +6071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6096,7 +6096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6121,7 +6121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6146,7 +6146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6171,7 +6171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6196,7 +6196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6221,7 +6221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6246,7 +6246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6271,7 +6271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6296,7 +6296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6321,7 +6321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6346,7 +6346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6371,7 +6371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6396,7 +6396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6421,7 +6421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6446,7 +6446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6462,8 +6462,8 @@
       "location": "Milwaukee Art Museum",
       "city": "Milwaukee",
       "country": "United States",
-      "lat": 43.040073,
-      "lon": -87.897058,
+      "lat": 43.04,
+      "lon": -87.897222222,
       "source": "http://www.wikidata.org/entity/Q124652634",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Mouclier%20by%20Vuillard.jpg",
@@ -6471,7 +6471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6487,8 +6487,8 @@
       "location": "Milwaukee Art Museum",
       "city": "Milwaukee",
       "country": "United States",
-      "lat": 43.040073,
-      "lon": -87.897058,
+      "lat": 43.04,
+      "lon": -87.897222222,
       "source": "http://www.wikidata.org/entity/Q124652635",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20View%20from%20the%20Artist%27s%20Studio%2C%20Rue%20de%20la%20Pompe%2C%201905.jpg",
@@ -6496,7 +6496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6512,8 +6512,8 @@
       "location": "Milwaukee Art Museum",
       "city": "Milwaukee",
       "country": "United States",
-      "lat": 43.040073,
-      "lon": -87.897058,
+      "lat": 43.04,
+      "lon": -87.897222222,
       "source": "http://www.wikidata.org/entity/Q73824334",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Woman%20Sitting%20at%20a%20Table%2C%20ca.%201910.jpg",
@@ -6521,7 +6521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6546,7 +6546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6571,7 +6571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6596,7 +6596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6621,7 +6621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6646,7 +6646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6671,7 +6671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6696,7 +6696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6721,7 +6721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6746,7 +6746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6771,7 +6771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6796,7 +6796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6821,7 +6821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6846,7 +6846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6871,7 +6871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6896,7 +6896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6921,7 +6921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6946,32 +6946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q107113753",
-      "title": "Untitled record",
-      "date": "1916",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-art-moderne-de-troyes-troyes",
-      "location": "Musée d’Art moderne de Troyes",
-      "city": "Troyes",
-      "country": "France",
-      "lat": 48.29972222,
-      "lon": 4.08027778,
-      "source": "http://www.wikidata.org/entity/Q107113753",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Troyes%20%28Aube%29%20-%20Mus%C3%A9e%20d%27Art%20Moderne%20-%20%22L%27Usine%20de%20guerre%20%C3%A0%20Oullins%2C%20effet%20de%20soir%22%20%28Edouard%20Vuillard%2C%201917%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -6996,7 +6971,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q107113754",
+      "title": "Untitled record",
+      "date": "1916",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-art-moderne-de-troyes-troyes",
+      "location": "Musée d’Art moderne de Troyes",
+      "city": "Troyes",
+      "country": "France",
+      "lat": 48.29972222,
+      "lon": 4.08027778,
+      "source": "http://www.wikidata.org/entity/Q107113754",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Usine%20de%20fabrication%20d%27armement%20%C3%A0%20Lyon%20la%20forge%2C%201916%20vers%2C%201917%20ou.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7021,7 +7021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7046,7 +7046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7071,7 +7071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7096,7 +7096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7121,7 +7121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7146,7 +7146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7171,7 +7171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7196,7 +7196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7221,7 +7221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7246,7 +7246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7271,7 +7271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7296,7 +7296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7321,7 +7321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7341,12 +7341,12 @@
       "lon": 2.326527,
       "source": "http://www.wikidata.org/entity/Q17493347",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20vuillard%2C%20il%20salotto%20con%20tre%20lampade%2C%20rue%20saint-florentin%2C%201899.JPG",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Salon%20aux%20trois%20lampes%2C%20rue%20Saint-Florentin%2C%20par%20%C3%89douard%20Vuillard.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7371,7 +7371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7396,82 +7396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17491441",
-      "title": "Untitled record",
-      "date": "1891",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17491441",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Nu%20couch%C3%A9%20vu%20de%20dos%2C%20RF2000-29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17492161",
-      "title": "Untitled record",
-      "date": "1910",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17492161",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20La%20Place%20Vintimille%2C%20vers%201907.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17491882",
-      "title": "Untitled record",
-      "date": "1918",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17491882",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20La%20chapelle%20du%20ch%C3%A2teau%20de%20Versailles%2C%201917-1919.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7496,7 +7421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7521,7 +7446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7546,57 +7471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17492922",
-      "title": "Untitled record",
-      "date": "1937",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17492922",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Le%20Docteur%20Louis%20Viau%20dans%20son%20cabinet%20dentaire%2C%201937.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17492774",
-      "title": "Untitled record",
-      "date": "1913",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17492774",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%2C%20Frachtkahn%20am%20Kai%20in%20Hamburg%20%281913%29.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7621,7 +7496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7646,14 +7521,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q17492280",
+      "id": "Q17491441",
       "title": "Untitled record",
-      "date": "1911",
+      "date": "1891",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "edouard-vuillard",
@@ -7664,89 +7539,14 @@
       "country": "France",
       "lat": 48.859972,
       "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17492280",
+      "source": "http://www.wikidata.org/entity/Q17491441",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20La%20salle%20%C3%A0%20manger%20rouge%2C%201910-1911.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Nu%20couch%C3%A9%20vu%20de%20dos%2C%20RF2000-29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17492109",
-      "title": "Untitled record",
-      "date": "1908",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17492109",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20vuillard%2C%20il%20covone%20con%20tre%20falciatori%2C%201907-08.JPG",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17492802",
-      "title": "Untitled record",
-      "date": "1935",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17492802",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Le%20ch%C3%A2teau%20d%27eau%2C%20vers%201936.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17492057",
-      "title": "Untitled record",
-      "date": "1896",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17492057",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20La%20Maison%20de%20Mallarm%C3%A9%20%C3%A0%20Valvins%2C%201896.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7771,7 +7571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7796,7 +7596,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17492774",
+      "title": "Untitled record",
+      "date": "1913",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17492774",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%2C%20Frachtkahn%20am%20Kai%20in%20Hamburg%20%281913%29.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7821,7 +7646,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123338517",
+      "title": "Untitled record",
+      "date": "1896",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q123338517",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Salomon%20and%20Cogeval%2C%20VI-116.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7846,7 +7696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7871,7 +7721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7896,7 +7746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7921,7 +7771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -7946,57 +7796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123338542",
-      "title": "Untitled record",
-      "date": "1899",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q123338542",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Salomon%20and%20Cogeval%2C%20VII-036.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q123338562",
-      "title": "Untitled record",
-      "date": "1903",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q123338562",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Salomon%20and%20Cogeval%2C%20VIII-092.png",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8021,14 +7821,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q17494415",
+      "id": "Q123338542",
       "title": "Untitled record",
-      "date": "1888",
+      "date": "1899",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "edouard-vuillard",
@@ -8039,21 +7839,21 @@
       "country": "France",
       "lat": 48.859972,
       "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17494415",
+      "source": "http://www.wikidata.org/entity/Q123338542",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Nature%20morte%20%C3%A0%20la%20salade%2C%20Vers%201887-1888.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Salomon%20and%20Cogeval%2C%20VII-036.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q17494708",
+      "id": "Q123338562",
       "title": "Untitled record",
-      "date": "1900",
+      "date": "1903",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "edouard-vuillard",
@@ -8064,64 +7864,14 @@
       "country": "France",
       "lat": 48.859972,
       "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17494708",
+      "source": "http://www.wikidata.org/entity/Q123338562",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Paysage%20%C3%A0%20l%27Etang-la-Ville%20%28Yvelines%20%29%2C%20vers%201900.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Salomon%20and%20Cogeval%2C%20VIII-092.png",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17493399",
-      "title": "Untitled record",
-      "date": "1892",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17493399",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Le%20sommeil%2C%201892.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17493144",
-      "title": "Untitled record",
-      "date": "1927",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
-      "location": "Musée d'Orsay",
-      "city": "7th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859972,
-      "lon": 2.326527,
-      "source": "http://www.wikidata.org/entity/Q17493144",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8146,7 +7896,182 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q64494965",
+      "title": "Untitled record",
+      "date": "1892",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q64494965",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Salomon%20and%20Cogeval%2C%20IV-039.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17494415",
+      "title": "Untitled record",
+      "date": "1888",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17494415",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Nature%20morte%20%C3%A0%20la%20salade%2C%20Vers%201887-1888.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17492161",
+      "title": "Untitled record",
+      "date": "1910",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17492161",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20La%20Place%20Vintimille%2C%20vers%201907.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17491882",
+      "title": "Untitled record",
+      "date": "1918",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17491882",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20La%20chapelle%20du%20ch%C3%A2teau%20de%20Versailles%2C%201917-1919.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17494708",
+      "title": "Untitled record",
+      "date": "1900",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17494708",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Paysage%20%C3%A0%20l%27Etang-la-Ville%20%28Yvelines%20%29%2C%20vers%201900.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17493144",
+      "title": "Untitled record",
+      "date": "1927",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17493144",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17493236",
+      "title": "Untitled record",
+      "date": "1908",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17493236",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Le%20port%20par%20temps%20gris%2C%20Le%20Pouliguen%20%28Loire-Atlantique%29%2C%201908.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8171,7 +8096,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17492280",
+      "title": "Untitled record",
+      "date": "1911",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17492280",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20La%20salle%20%C3%A0%20manger%20rouge%2C%201910-1911.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8196,7 +8146,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17492802",
+      "title": "Untitled record",
+      "date": "1935",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17492802",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Le%20ch%C3%A2teau%20d%27eau%2C%20vers%201936.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8221,7 +8196,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17491891",
+      "title": "Untitled record",
+      "date": "1937",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-d-orsay-7th-arrondissement-of-paris",
+      "location": "Musée d'Orsay",
+      "city": "7th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859972,
+      "lon": 2.326527,
+      "source": "http://www.wikidata.org/entity/Q17491891",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8246,7 +8246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8271,7 +8271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8296,7 +8296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8321,7 +8321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8346,7 +8346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8371,7 +8371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8396,7 +8396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8421,7 +8421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8446,7 +8446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8471,7 +8471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8496,7 +8496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8521,7 +8521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8546,7 +8546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8571,7 +8571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8596,7 +8596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8621,7 +8621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8646,7 +8646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8671,7 +8671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8696,14 +8696,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q123976728",
+      "id": "Q17492922",
       "title": "Untitled record",
-      "date": "1901",
+      "date": "1937",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "edouard-vuillard",
@@ -8714,14 +8714,14 @@
       "country": "France",
       "lat": 48.86063847,
       "lon": 2.352277186,
-      "source": "http://www.wikidata.org/entity/Q123976728",
+      "source": "http://www.wikidata.org/entity/Q17492922",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Int%C3%A9rieur%20aux%20deux%20chaises.%20Salle%20%C3%A0%20manger%2C%20rue%20Truffaut%2C%201901.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Le%20Docteur%20Louis%20Viau%20dans%20son%20cabinet%20dentaire%2C%201937.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8746,7 +8746,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q123976728",
+      "title": "Untitled record",
+      "date": "1901",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "musee-national-d-art-moderne-quartier-saint-merri",
+      "location": "Musée National d'Art Moderne",
+      "city": "Quartier Saint-Merri",
+      "country": "France",
+      "lat": 48.86063847,
+      "lon": 2.352277186,
+      "source": "http://www.wikidata.org/entity/Q123976728",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Int%C3%A9rieur%20aux%20deux%20chaises.%20Salle%20%C3%A0%20manger%2C%20rue%20Truffaut%2C%201901.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8771,7 +8796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8796,7 +8821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8821,7 +8846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8846,7 +8871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8871,7 +8896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8896,7 +8921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8921,7 +8946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8946,7 +8971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8971,7 +8996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -8996,7 +9021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9021,7 +9046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9046,7 +9071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9071,7 +9096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9096,7 +9121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9121,7 +9146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9146,7 +9171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9171,7 +9196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9196,7 +9221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9221,7 +9246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9246,7 +9271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9271,7 +9296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9296,7 +9321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9321,7 +9346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9346,7 +9371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9371,7 +9396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9396,7 +9421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9421,7 +9446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9446,7 +9471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9471,7 +9496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9496,7 +9521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9521,7 +9546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9546,7 +9571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9571,7 +9596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9596,7 +9621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9621,7 +9646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9646,7 +9671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9671,7 +9696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9696,7 +9721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9721,32 +9746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q28537520",
-      "title": "Girl in an Interior",
-      "date": "1910",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "national-gallery-city-of-westminster",
-      "location": "National Gallery",
-      "city": "City of Westminster",
-      "country": "United Kingdom",
-      "lat": 51.508888888,
-      "lon": -0.128333333,
-      "source": "http://www.wikidata.org/entity/Q28537520",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Girl%20in%20an%20Interior%2C%20c.1910.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9771,7 +9771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9796,7 +9796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9821,7 +9821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9846,7 +9846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9858,9 +9858,9 @@
       "attribution": "Accepted",
       "artistId": "edouard-vuillard",
       "artistName": "Édouard Vuillard",
-      "locationId": "national-gallery-of-australia-canberra",
+      "locationId": "national-gallery-of-australia-australian-capital-territory",
       "location": "National Gallery of Australia",
-      "city": "Canberra",
+      "city": "Australian Capital Territory",
       "country": "Australia",
       "lat": -35.300277777,
       "lon": 149.136388888,
@@ -9871,7 +9871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9896,7 +9896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9921,7 +9921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9946,7 +9946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9971,7 +9971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -9996,7 +9996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10021,7 +10021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10046,7 +10046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10071,7 +10071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10096,7 +10096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10121,7 +10121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10146,7 +10146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10171,7 +10171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10196,7 +10196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10221,7 +10221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10246,7 +10246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10271,7 +10271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10296,7 +10296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10321,7 +10321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10346,7 +10346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10371,7 +10371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10396,7 +10396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10421,7 +10421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10446,7 +10446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10471,7 +10471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10496,7 +10496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10521,7 +10521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10546,7 +10546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10571,7 +10571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10596,7 +10596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10621,7 +10621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10646,7 +10646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10671,7 +10671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10696,7 +10696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10721,7 +10721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10746,7 +10746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10771,7 +10771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10796,7 +10796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10821,7 +10821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10846,32 +10846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q136092132",
-      "title": "Untitled record",
-      "date": "1894",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "edouard-vuillard",
-      "artistName": "Édouard Vuillard",
-      "locationId": "royal-museums-of-fine-arts-of-belgium-brussels-capital-region",
-      "location": "Royal Museums of Fine Arts of Belgium",
-      "city": "Brussels-Capital Region",
-      "country": "Belgium",
-      "lat": 50.84168,
-      "lon": 4.358238,
-      "source": "http://www.wikidata.org/entity/Q136092132",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Vuillard%20-%20Public%20Gardens%20-%20Google%20Art%20Project.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10896,7 +10871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10921,7 +10896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10946,7 +10921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10971,7 +10946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -10996,7 +10971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11021,7 +10996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11046,7 +11021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11071,7 +11046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11096,7 +11071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11121,7 +11096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11146,7 +11121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11171,7 +11146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11196,7 +11171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11221,7 +11196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11246,7 +11221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11271,7 +11246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11296,7 +11271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11321,7 +11296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11346,7 +11321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11371,7 +11346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11396,7 +11371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11421,7 +11396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11446,7 +11421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11471,7 +11446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11496,7 +11471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11521,7 +11496,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q28537520",
+      "title": "Girl in an Interior",
+      "date": "1910",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "edouard-vuillard",
+      "artistName": "Édouard Vuillard",
+      "locationId": "tate-city-of-westminster",
+      "location": "Tate",
+      "city": "City of Westminster",
+      "country": "United Kingdom",
+      "lat": 51.491062,
+      "lon": -0.127789,
+      "source": "http://www.wikidata.org/entity/Q28537520",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Vuillard%20-%20Girl%20in%20an%20Interior%2C%20c.1910.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q239394",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11546,7 +11546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11571,7 +11571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11596,7 +11596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11621,7 +11621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11646,7 +11646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11671,7 +11671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11696,7 +11696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11721,7 +11721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11746,7 +11746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11771,7 +11771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11796,7 +11796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11821,7 +11821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11846,7 +11846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11871,7 +11871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11896,7 +11896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11921,7 +11921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11946,7 +11946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11971,7 +11971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -11996,7 +11996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12021,7 +12021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12046,7 +12046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12071,7 +12071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12096,7 +12096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12121,7 +12121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12146,7 +12146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12171,7 +12171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12196,7 +12196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12221,7 +12221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12246,7 +12246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12271,7 +12271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12296,7 +12296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12321,7 +12321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12346,7 +12346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12371,7 +12371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12396,7 +12396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12421,7 +12421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12446,7 +12446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12471,7 +12471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12496,7 +12496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12521,7 +12521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12546,7 +12546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12571,7 +12571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12596,7 +12596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     },
@@ -12621,7 +12621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q239394",
-        "retrieved": "2026-10-01",
+        "retrieved": "2026-11-01",
         "reviewStatus": "generated"
       }
     }

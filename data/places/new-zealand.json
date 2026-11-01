@@ -38,7 +38,7 @@
       "lon": 174.766237,
       "source": "http://www.wikidata.org/entity/Q27881836",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Murillo%20-%20Saint%20Joseph%20with%20the%20Infant%20Saviour%20%28Angels%20in%20the%20Clouds%29%20-%201927-2-3%20-%20Auckland%20Art%20Gallery.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Murillo%20Self-portrait.jpg"
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato%20de%20Murillo.jpg"
     },
     {
       "id": "Q27883272",
@@ -210,6 +210,25 @@
       "source": "http://www.wikidata.org/entity/Q27877156",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Gainsborough%20-%20Portrait%20of%20John%20Sparrowe%20Esq%20-%20M1956-2-1%20-%20Auckland%20Art%20Gallery.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Gainsborough%20by%20Thomas%20Gainsborough.jpg"
+    },
+    {
+      "id": "Q64597083",
+      "artistId": "monet",
+      "artistName": "Claude Monet",
+      "reviewStatus": "generated",
+      "title": "La Débâcle",
+      "date": "1880",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "dunedin-public-art-gallery-dunedin-city",
+      "location": "Dunedin Public Art Gallery",
+      "city": "Dunedin City",
+      "country": "New Zealand",
+      "lat": -45.87451,
+      "lon": 170.50281,
+      "source": "http://www.wikidata.org/entity/Q64597083",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%27La%20D%C3%A9b%C3%A2cle%27%2C%20oil%20on%20canvas%20painting%20by%20Monet%2C%201880%2C%20Dunedin%20Public%20Art%20Gallery.JPG",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%201899%20Nadar%20crop.jpg"
     },
     {
       "id": "Q28473785",

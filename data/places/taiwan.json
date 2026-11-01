@@ -39,6 +39,25 @@
       "source": "http://www.wikidata.org/entity/Q110916894",
       "externalImage": "",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%2C%20photograph%20Atelier%20Nadar%2C%20c.%201860s.jpg"
+    },
+    {
+      "id": "Q110916893",
+      "artistId": "jean-baptiste-camille-corot",
+      "artistName": "Jean-Baptiste-Camille Corot",
+      "reviewStatus": "generated",
+      "title": "Boatman by the Island",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "chimei-museum-rende-district",
+      "location": "Chimei Museum",
+      "city": "Rende District",
+      "country": "Taiwan",
+      "lat": 22.92666667,
+      "lon": 120.24361111,
+      "source": "http://www.wikidata.org/entity/Q110916893",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Corot%20-%20Boatman%20by%20the%20Island%2C%200006015.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille%20Corot%20c1850.png"
     }
   ]
 }
