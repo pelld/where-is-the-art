@@ -288,25 +288,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait-1889.jpg"
     },
     {
-      "id": "Q131742158",
-      "artistId": "pierre-bonnard",
-      "artistName": "Pierre Bonnard",
-      "reviewStatus": "generated",
-      "title": "Woman reading a book",
-      "date": "1905",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-serbia-belgrade",
-      "location": "National Museum of Serbia",
-      "city": "Belgrade",
-      "country": "Serbia",
-      "lat": 44.81677,
-      "lon": 20.45965,
-      "source": "http://www.wikidata.org/entity/Q131742158",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait-1889.jpg"
-    },
-    {
       "id": "Q7068331",
       "artistId": "pierre-auguste-renoir",
       "artistName": "Pierre-Auguste Renoir",
@@ -380,25 +361,6 @@
       "lon": 20.45965,
       "source": "http://www.wikidata.org/entity/Q136324112",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoret%201289.0.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg"
-    },
-    {
-      "id": "Q7232301",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "reviewStatus": "generated",
-      "title": "Portrait of Christina of Denmark",
-      "date": "1556",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-serbia-belgrade",
-      "location": "National Museum of Serbia",
-      "city": "Belgrade",
-      "country": "Serbia",
-      "lat": 44.81677,
-      "lon": 20.45965,
-      "source": "http://www.wikidata.org/entity/Q7232301",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Christina%20of%20Denmark%20with%20a%20globe%20and%20a%20compass.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg"
     }
   ]

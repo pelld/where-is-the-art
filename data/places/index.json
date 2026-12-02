@@ -1,261 +1,261 @@
 {
-  "generatedAt": "2026-11-01T12:02:58.213Z",
+  "generatedAt": "2026-12-02T00:07:25.648Z",
   "countries": [
     {
       "id": "united-states",
       "name": "United States",
-      "works": 13571,
+      "works": 13329,
       "artists": 100,
-      "institutions": 258,
-      "cities": 161
+      "institutions": 261,
+      "cities": 162
     },
     {
       "id": "united-kingdom",
       "name": "United Kingdom",
-      "works": 3985,
-      "artists": 89,
-      "institutions": 298,
-      "cities": 194
+      "works": 3956,
+      "artists": 90,
+      "institutions": 294,
+      "cities": 190
     },
     {
       "id": "france",
       "name": "France",
-      "works": 2722,
-      "artists": 85,
-      "institutions": 231,
-      "cities": 175
+      "works": 2798,
+      "artists": 89,
+      "institutions": 229,
+      "cities": 174
     },
     {
       "id": "germany",
       "name": "Germany",
-      "works": 2283,
+      "works": 2189,
       "artists": 85,
-      "institutions": 128,
-      "cities": 81
+      "institutions": 123,
+      "cities": 77
     },
     {
       "id": "italy",
       "name": "Italy",
-      "works": 1350,
-      "artists": 68,
-      "institutions": 250,
-      "cities": 75
+      "works": 1358,
+      "artists": 67,
+      "institutions": 251,
+      "cities": 77
     },
     {
       "id": "netherlands",
       "name": "Netherlands",
-      "works": 1273,
+      "works": 1258,
       "artists": 70,
-      "institutions": 46,
-      "cities": 31
+      "institutions": 45,
+      "cities": 30
     },
     {
       "id": "spain",
       "name": "Spain",
-      "works": 1160,
-      "artists": 69,
+      "works": 1152,
+      "artists": 70,
       "institutions": 95,
       "cities": 47
     },
     {
-      "id": "switzerland",
-      "name": "Switzerland",
-      "works": 821,
-      "artists": 56,
-      "institutions": 44,
-      "cities": 31
-    },
-    {
       "id": "russia",
       "name": "Russia",
-      "works": 807,
-      "artists": 63,
-      "institutions": 52,
-      "cities": 40
+      "works": 814,
+      "artists": 64,
+      "institutions": 55,
+      "cities": 42
+    },
+    {
+      "id": "switzerland",
+      "name": "Switzerland",
+      "works": 802,
+      "artists": 57,
+      "institutions": 44,
+      "cities": 30
     },
     {
       "id": "norway",
       "name": "Norway",
-      "works": 728,
-      "artists": 30,
-      "institutions": 6,
-      "cities": 4
+      "works": 800,
+      "artists": 29,
+      "institutions": 9,
+      "cities": 6
     },
     {
       "id": "japan",
       "name": "Japan",
-      "works": 593,
+      "works": 596,
       "artists": 54,
-      "institutions": 68,
-      "cities": 63
+      "institutions": 69,
+      "cities": 64
     },
     {
       "id": "sweden",
       "name": "Sweden",
-      "works": 544,
-      "artists": 60,
-      "institutions": 12,
+      "works": 540,
+      "artists": 61,
+      "institutions": 13,
       "cities": 7
     },
     {
       "id": "austria",
       "name": "Austria",
-      "works": 455,
-      "artists": 60,
-      "institutions": 25,
+      "works": 451,
+      "artists": 61,
+      "institutions": 22,
       "cities": 7
     },
     {
       "id": "belgium",
       "name": "Belgium",
-      "works": 364,
-      "artists": 55,
-      "institutions": 33,
+      "works": 363,
+      "artists": 56,
+      "institutions": 35,
       "cities": 17
     },
     {
       "id": "denmark",
       "name": "Denmark",
-      "works": 266,
-      "artists": 49,
-      "institutions": 8,
+      "works": 269,
+      "artists": 50,
+      "institutions": 9,
       "cities": 6
     },
     {
       "id": "canada",
       "name": "Canada",
-      "works": 159,
-      "artists": 48,
-      "institutions": 11,
-      "cities": 8
+      "works": 161,
+      "artists": 49,
+      "institutions": 10,
+      "cities": 7
     },
     {
       "id": "ireland",
       "name": "Ireland",
-      "works": 135,
-      "artists": 48,
+      "works": 142,
+      "artists": 50,
       "institutions": 4,
       "cities": 2
     },
     {
       "id": "hungary",
       "name": "Hungary",
-      "works": 132,
-      "artists": 39,
-      "institutions": 5,
-      "cities": 5
-    },
-    {
-      "id": "australia",
-      "name": "Australia",
-      "works": 125,
-      "artists": 48,
-      "institutions": 7,
-      "cities": 7
+      "works": 136,
+      "artists": 38,
+      "institutions": 4,
+      "cities": 4
     },
     {
       "id": "brazil",
       "name": "Brazil",
-      "works": 123,
+      "works": 126,
       "artists": 46,
-      "institutions": 11,
+      "institutions": 13,
+      "cities": 7
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "works": 121,
+      "artists": 49,
+      "institutions": 7,
       "cities": 7
     },
     {
       "id": "poland",
       "name": "Poland",
-      "works": 107,
-      "artists": 46,
-      "institutions": 17,
-      "cities": 11
+      "works": 108,
+      "artists": 47,
+      "institutions": 18,
+      "cities": 12
     },
     {
       "id": "israel",
       "name": "Israel",
-      "works": 98,
+      "works": 99,
       "artists": 33,
       "institutions": 5,
       "cities": 5
     },
     {
-      "id": "vatican-city",
-      "name": "Vatican City",
-      "works": 84,
-      "artists": 14,
-      "institutions": 8,
-      "cities": 1
-    },
-    {
       "id": "mexico",
       "name": "Mexico",
-      "works": 82,
-      "artists": 27,
+      "works": 87,
+      "artists": 30,
       "institutions": 13,
       "cities": 6
     },
     {
+      "id": "vatican-city",
+      "name": "Vatican City",
+      "works": 86,
+      "artists": 15,
+      "institutions": 8,
+      "cities": 1
+    },
+    {
       "id": "argentina",
       "name": "Argentina",
-      "works": 69,
-      "artists": 31,
+      "works": 70,
+      "artists": 32,
       "institutions": 6,
       "cities": 3
     },
     {
       "id": "finland",
       "name": "Finland",
-      "works": 51,
-      "artists": 16,
-      "institutions": 2,
-      "cities": 1
-    },
-    {
-      "id": "palestine",
-      "name": "Palestine",
-      "works": 46,
-      "artists": 22,
-      "institutions": 1,
+      "works": 53,
+      "artists": 18,
+      "institutions": 3,
       "cities": 1
     },
     {
       "id": "portugal",
       "name": "Portugal",
-      "works": 44,
-      "artists": 19,
+      "works": 46,
+      "artists": 20,
       "institutions": 5,
       "cities": 4
     },
     {
+      "id": "palestine",
+      "name": "Palestine",
+      "works": 43,
+      "artists": 20,
+      "institutions": 1,
+      "cities": 1
+    },
+    {
+      "id": "armenia",
+      "name": "Armenia",
+      "works": 26,
+      "artists": 7,
+      "institutions": 2,
+      "cities": 2
+    },
+    {
       "id": "greece",
       "name": "Greece",
-      "works": 30,
+      "works": 26,
       "artists": 12,
       "institutions": 8,
       "cities": 5
     },
     {
-      "id": "armenia",
-      "name": "Armenia",
-      "works": 27,
-      "artists": 8,
+      "id": "francia",
+      "name": "Francia",
+      "works": 25,
+      "artists": 13,
       "institutions": 2,
-      "cities": 2
-    },
-    {
-      "id": "serbia",
-      "name": "Serbia",
-      "works": 21,
-      "artists": 16,
-      "institutions": 1,
       "cities": 1
     },
     {
-      "id": "romania",
-      "name": "Romania",
-      "works": 20,
-      "artists": 14,
-      "institutions": 3,
-      "cities": 2
+      "id": "weimar-republic",
+      "name": "Weimar Republic",
+      "works": 23,
+      "artists": 10,
+      "institutions": 1,
+      "cities": 1
     },
     {
       "id": "ukraine",
@@ -266,36 +266,68 @@
       "cities": 7
     },
     {
-      "id": "egypt",
-      "name": "Egypt",
-      "works": 18,
-      "artists": 10,
+      "id": "romania",
+      "name": "Romania",
+      "works": 19,
+      "artists": 13,
+      "institutions": 3,
+      "cities": 2
+    },
+    {
+      "id": "serbia",
+      "name": "Serbia",
+      "works": 19,
+      "artists": 16,
+      "institutions": 1,
+      "cities": 1
+    },
+    {
+      "id": "german-confederation",
+      "name": "German Confederation",
+      "works": 15,
+      "artists": 7,
       "institutions": 1,
       "cities": 1
     },
     {
       "id": "iran",
       "name": "Iran",
-      "works": 16,
-      "artists": 11,
+      "works": 15,
+      "artists": 10,
       "institutions": 2,
       "cities": 2
     },
     {
       "id": "algeria",
       "name": "Algeria",
-      "works": 15,
-      "artists": 12,
+      "works": 14,
+      "artists": 11,
       "institutions": 1,
       "cities": 1
     },
     {
       "id": "new-zealand",
       "name": "New Zealand",
-      "works": 15,
+      "works": 14,
       "artists": 12,
-      "institutions": 4,
-      "cities": 4
+      "institutions": 3,
+      "cities": 3
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "works": 13,
+      "artists": 8,
+      "institutions": 1,
+      "cities": 1
+    },
+    {
+      "id": "allied-occupied-germany",
+      "name": "allied-occupied Germany",
+      "works": 11,
+      "artists": 10,
+      "institutions": 1,
+      "cities": 1
     },
     {
       "id": "united-arab-emirates",
@@ -306,34 +338,50 @@
       "cities": 1
     },
     {
-      "id": "cuba",
-      "name": "Cuba",
-      "works": 10,
-      "artists": 8,
-      "institutions": 1,
-      "cities": 1
-    },
-    {
       "id": "colombia",
       "name": "Colombia",
-      "works": 9,
-      "artists": 7,
+      "works": 10,
+      "artists": 8,
       "institutions": 2,
       "cities": 2
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "works": 9,
+      "artists": 7,
+      "institutions": 1,
+      "cities": 1
     },
     {
       "id": "czech-republic",
       "name": "Czech Republic",
       "works": 9,
-      "artists": 5,
-      "institutions": 3,
-      "cities": 3
+      "artists": 7,
+      "institutions": 5,
+      "cities": 5
     },
     {
-      "id": "kingdom-of-italy",
-      "name": "Kingdom of Italy",
-      "works": 7,
+      "id": "free-city-of-frankfurt",
+      "name": "Free City of Frankfurt",
+      "works": 9,
+      "artists": 8,
+      "institutions": 2,
+      "cities": 1
+    },
+    {
+      "id": "slovakia",
+      "name": "Slovakia",
+      "works": 9,
       "artists": 5,
+      "institutions": 2,
+      "cities": 1
+    },
+    {
+      "id": "grand-duchy-of-frankfurt",
+      "name": "Grand Duchy of Frankfurt",
+      "works": 8,
+      "artists": 6,
       "institutions": 1,
       "cities": 1
     },
@@ -346,11 +394,11 @@
       "cities": 2
     },
     {
-      "id": "slovakia",
-      "name": "Slovakia",
+      "id": "holy-roman-empire",
+      "name": "Holy Roman Empire",
       "works": 6,
-      "artists": 4,
-      "institutions": 2,
+      "artists": 6,
+      "institutions": 1,
       "cities": 1
     },
     {
@@ -368,6 +416,14 @@
       "artists": 5,
       "institutions": 2,
       "cities": 2
+    },
+    {
+      "id": "kingdom-of-prussia",
+      "name": "Kingdom of Prussia",
+      "works": 4,
+      "artists": 4,
+      "institutions": 1,
+      "cities": 1
     },
     {
       "id": "venezuela",
@@ -394,19 +450,19 @@
       "cities": 2
     },
     {
-      "id": "taiwan",
-      "name": "Taiwan",
+      "id": "east-francia",
+      "name": "East Francia",
       "works": 3,
       "artists": 3,
       "institutions": 1,
       "cities": 1
     },
     {
-      "id": "luxembourg",
-      "name": "Luxembourg",
-      "works": 2,
-      "artists": 2,
-      "institutions": 2,
+      "id": "german-reich",
+      "name": "German Reich",
+      "works": 3,
+      "artists": 3,
+      "institutions": 1,
       "cities": 1
     },
     {
@@ -415,6 +471,14 @@
       "works": 2,
       "artists": 2,
       "institutions": 2,
+      "cities": 1
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "works": 2,
+      "artists": 2,
+      "institutions": 1,
       "cities": 1
     },
     {
@@ -452,6 +516,14 @@
     {
       "id": "kingdom-of-england",
       "name": "Kingdom of England",
+      "works": 1,
+      "artists": 1,
+      "institutions": 1,
+      "cities": 1
+    },
+    {
+      "id": "luxembourg",
+      "name": "Luxembourg",
       "works": 1,
       "artists": 1,
       "institutions": 1,

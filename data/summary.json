@@ -2,7 +2,7 @@
   {
     "id": "gwen-john",
     "status": "complete",
-    "records": 104,
+    "records": 105,
     "locations": 32,
     "defaultLocationId": "aberdeen-archives-gallery-and-museums-collections-aberdeen-city"
   },
@@ -16,8 +16,8 @@
   {
     "id": "tamara-de-lempicka",
     "status": "complete",
-    "records": 28,
-    "locations": 13,
+    "records": 30,
+    "locations": 14,
     "defaultLocationId": "grimaldi-castle-museum-cagnes-sur-mer"
   }
 ]

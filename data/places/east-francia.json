@@ -1,0 +1,63 @@
+{
+  "id": "east-francia",
+  "country": "East Francia",
+  "artworks": [
+    {
+      "id": "Q19820284",
+      "artistId": "alfred-sisley",
+      "artistName": "Alfred Sisley",
+      "reviewStatus": "generated",
+      "title": "Bank of the Seine in Autumn",
+      "date": "1876",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "stadel-museum-frankfurt",
+      "location": "Städel Museum",
+      "city": "Frankfurt",
+      "country": "East Francia",
+      "lat": 50.10322,
+      "lon": 8.67388,
+      "source": "http://www.wikidata.org/entity/Q19820284",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/1876%20Sisley%20Seine-Ufer%20im%20Herbst%20anagoria.JPG",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%20110.jpg"
+    },
+    {
+      "id": "Q62588557",
+      "artistId": "eugene-delacroix",
+      "artistName": "Eugène Delacroix",
+      "reviewStatus": "generated",
+      "title": "Macbeth Consulting the Witches",
+      "date": "1825",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "stadel-museum-frankfurt",
+      "location": "Städel Museum",
+      "city": "Frankfurt",
+      "country": "East Francia",
+      "lat": 50.10322,
+      "lon": 8.67388,
+      "source": "http://www.wikidata.org/entity/Q62588557",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Macbeth%20consultant%20les%20sorci%C3%A8res%20-%20St%C3%A4del.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20-%20Eug%C3%A8ne%20Delacroix%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%2025.jpg"
+    },
+    {
+      "id": "Q114697788",
+      "artistId": "raphael",
+      "artistName": "Raphael",
+      "reviewStatus": "generated",
+      "title": "Caryatid",
+      "date": "1520",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "stadel-museum-frankfurt",
+      "location": "Städel Museum",
+      "city": "Frankfurt",
+      "country": "East Francia",
+      "lat": 50.10322,
+      "lon": 8.67388,
+      "source": "http://www.wikidata.org/entity/Q114697788",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20-%20Caryatid%2C%20c1520%20-%28SM%20421Z%29.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg"
+    }
+  ]
+}

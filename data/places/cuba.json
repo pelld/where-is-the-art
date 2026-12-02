@@ -3,25 +3,6 @@
   "country": "Cuba",
   "artworks": [
     {
-      "id": "Q129255779",
-      "artistId": "anthony-van-dyck",
-      "artistName": "Anthony van Dyck",
-      "reviewStatus": "generated",
-      "title": "Portrait of Elizabeth Dormer, Lady Herbert de Raglan",
-      "date": "1635",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-fine-arts-of-cuba-havana",
-      "location": "National Museum of Fine Arts of Cuba",
-      "city": "Havana",
-      "country": "Cuba",
-      "lat": 23.1314788,
-      "lon": -82.354984,
-      "source": "http://www.wikidata.org/entity/Q129255779",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Antoon%20van%20Dyck%20-%20Retrato%20de%20Elizabeth%20Dormer%2C%20Lady%20Herbert%20de%20Raglan.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20van%20Dyck%20-%20Self-portrait.jpg"
-    },
-    {
       "id": "Q131541399",
       "artistId": "bartolome-esteban-murillo",
       "artistName": "Bartolomé Esteban Murillo",

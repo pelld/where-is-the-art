@@ -1,0 +1,63 @@
+{
+  "id": "german-reich",
+  "country": "German Reich",
+  "artworks": [
+    {
+      "id": "Q19820267",
+      "artistId": "antoine-watteau",
+      "artistName": "Antoine Watteau",
+      "reviewStatus": "generated",
+      "title": "The Embarkation for Cythera",
+      "date": "1700",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "stadel-museum-frankfurt",
+      "location": "Städel Museum",
+      "city": "Frankfurt",
+      "country": "German Reich",
+      "lat": 50.10322,
+      "lon": 8.67388,
+      "source": "http://www.wikidata.org/entity/Q19820267",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Embarkation%20for%20Cythera%20%28SM%202150%29.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/%28Treviso%29%20The%20painter%20Antoine%20Watteau%20by%20Rosalba%20Carriera%20-%20Museo%20civico%20di%20Santa%20Caterina.jpg"
+    },
+    {
+      "id": "Q114697141",
+      "artistId": "raphael",
+      "artistName": "Raphael",
+      "reviewStatus": "generated",
+      "title": "Study for the lower left section of the Disputa",
+      "date": "1508",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "stadel-museum-frankfurt",
+      "location": "Städel Museum",
+      "city": "Frankfurt",
+      "country": "German Reich",
+      "lat": 50.10322,
+      "lon": 8.67388,
+      "source": "http://www.wikidata.org/entity/Q114697141",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20-%20Study%20for%20the%20lower%20left%20section%20of%20the%20Disputa%2C%20c1508%E2%80%931509%20-%28SM%20379Z%29.png",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg"
+    },
+    {
+      "id": "Q17023940",
+      "artistId": "van-gogh",
+      "artistName": "Vincent van Gogh",
+      "reviewStatus": "generated",
+      "title": "Portrait of Dr. Gachet",
+      "date": "1890",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "stadel-museum-frankfurt",
+      "location": "Städel Museum",
+      "city": "Frankfurt",
+      "country": "German Reich",
+      "lat": 50.10322,
+      "lon": 8.67388,
+      "source": "http://www.wikidata.org/entity/Q17023940",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Bildnis%20Doktor%20Gachet.jpeg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20-%20Vincent%20van%20Gogh.jpg"
+    }
+  ]
+}

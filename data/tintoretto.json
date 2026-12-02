@@ -21,7 +21,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -46,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +71,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +96,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -321,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -346,7 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -371,57 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q30093645",
-      "title": "Untitled record",
-      "date": "1556",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "bavarian-state-painting-collections-munich",
-      "location": "Bavarian State Painting Collections",
-      "city": "Munich",
-      "country": "Germany",
-      "lat": 48.149583,
-      "lon": 11.571776,
-      "source": "http://www.wikidata.org/entity/Q30093645",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20%28Nachahmer%29%20-%20Daniel%20k%C3%BCndet%20Belsazar%20das%20Ende%20seines%20Reiches%20an%20-%202265%20-%20Bavarian%20State%20Painting%20Collections.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q29951242",
-      "title": "Untitled record",
-      "date": "1570",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "bavarian-state-painting-collections-munich",
-      "location": "Bavarian State Painting Collections",
-      "city": "Munich",
-      "country": "Germany",
-      "lat": 48.149583,
-      "lon": 11.571776,
-      "source": "http://www.wikidata.org/entity/Q29951242",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20Portr%C3%A4t%20eines%20b%C3%A4rtigen%20Mannes%20-%202281%20-%20Bavarian%20State%20Painting%20Collections.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +396,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q29951242",
+      "title": "Untitled record",
+      "date": "1570",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "bavarian-state-painting-collections-munich",
+      "location": "Bavarian State Painting Collections",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.149583,
+      "lon": 11.571776,
+      "source": "http://www.wikidata.org/entity/Q29951242",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20Portr%C3%A4t%20eines%20b%C3%A4rtigen%20Mannes%20-%202281%20-%20Bavarian%20State%20Painting%20Collections.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q29916278",
+      "title": "Untitled record",
+      "date": "1556",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "bavarian-state-painting-collections-munich",
+      "location": "Bavarian State Painting Collections",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.149583,
+      "lon": 11.571776,
+      "source": "http://www.wikidata.org/entity/Q29916278",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20Bildnis%20eines%20Mannes%20-%206596%20-%20Bavarian%20State%20Painting%20Collections.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -546,7 +546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -571,7 +571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -596,7 +596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -621,7 +621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -646,7 +646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -671,7 +671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -796,7 +796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -821,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -846,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -871,7 +871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -921,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -946,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1096,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1121,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1146,7 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1171,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1196,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1221,7 +1221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1246,7 +1246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1271,7 +1271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1296,7 +1296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1321,7 +1321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1346,7 +1346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1371,7 +1371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1396,7 +1396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1421,7 +1421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1446,7 +1446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1471,7 +1471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1496,7 +1496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1521,7 +1521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1546,7 +1546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1571,7 +1571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1596,7 +1596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1621,7 +1621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1646,7 +1646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1671,7 +1671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1696,7 +1696,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q3013303",
+      "title": "Danae",
+      "date": "1570",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q3013303",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoret-Dana%C3%A9-Lyon.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q28952743",
+      "title": "Madonna and Child with Saints",
+      "date": "1550",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q28952743",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Virgin%20with%20Child%20with%20Saint%20Catherine%20Augustin%20Marc%20and%20John%20the%20Baptist-Tintoretto-MBA%20Lyon%20A122-IMG%200309.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1721,7 +1771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1746,7 +1796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1771,7 +1821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1796,7 +1846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1821,7 +1871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1846,7 +1896,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q115676508",
+      "title": "Untitled record",
+      "date": "1580",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "department-of-paintings-of-the-louvre-location-unknown",
+      "location": "Department of Paintings of the Louvre",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 48.861111,
+      "lon": 2.335833,
+      "source": "http://www.wikidata.org/entity/Q115676508",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A9ploration%20du%20Christ%2C%20par%20Le%20Tintoret.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1871,7 +1946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1896,7 +1971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1921,7 +1996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1946,32 +2021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q131813151",
-      "title": "Bacchus, Venus and Ariadne",
-      "date": "Date unknown",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "doge-s-palace-venice",
-      "location": "Doge's Palace",
-      "city": "Venice",
-      "country": "Italy",
-      "lat": 45.433666666,
-      "lon": 12.340416666,
-      "source": "http://www.wikidata.org/entity/Q131813151",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1996,7 +2046,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q131813151",
+      "title": "Bacchus, Venus and Ariadne",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "doge-s-palace-venice",
+      "location": "Doge's Palace",
+      "city": "Venice",
+      "country": "Italy",
+      "lat": 45.433666666,
+      "lon": 12.340416666,
+      "source": "http://www.wikidata.org/entity/Q131813151",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2021,7 +2096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2046,7 +2121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2071,7 +2146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2096,7 +2171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2121,7 +2196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2146,7 +2221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2171,7 +2246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2196,7 +2271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2221,7 +2296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2246,7 +2321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2271,7 +2346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2296,7 +2371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2321,7 +2396,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17335857",
+      "title": "Muse with Lute",
+      "date": "1550",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "fuhrermuseum-linz",
+      "location": "Führermuseum",
+      "city": "Linz",
+      "country": "Austria",
+      "lat": 48.2901,
+      "lon": 14.292,
+      "source": "http://www.wikidata.org/entity/Q17335857",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20Muze%20met%20luit.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2346,7 +2446,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17335758",
+      "title": "Virgin from the Annunciation to the Virgin",
+      "date": "1560",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "fuhrermuseum-linz",
+      "location": "Führermuseum",
+      "city": "Linz",
+      "country": "Austria",
+      "lat": 48.2901,
+      "lon": 14.292,
+      "source": "http://www.wikidata.org/entity/Q17335758",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Robusti%20gen.%20Tintoretto%20%281518-1594%29%20-%20Mari%C3%A4%20Verk%C3%BCndigung%20-%203216%20-%20F%C3%BChrermuseum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2371,7 +2496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2386,9 +2511,9 @@
       "locationId": "galleria-estense-modena",
       "location": "Galleria Estense",
       "city": "Modena",
-      "country": "Kingdom of Italy",
-      "lat": 44.648018,
-      "lon": 10.921177,
+      "country": "Italy",
+      "lat": 44.64825,
+      "lon": 10.92066,
       "source": "http://www.wikidata.org/entity/Q129931565",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%20e%20Dafne%20-%20TintorettoFXD.jpg",
@@ -2396,7 +2521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2421,7 +2546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2446,7 +2571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2471,7 +2596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2496,7 +2621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2521,7 +2646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2546,7 +2671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2571,7 +2696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2596,7 +2721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2621,7 +2746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2646,7 +2771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2671,7 +2796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2696,7 +2821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2721,7 +2846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2746,7 +2871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2771,7 +2896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2796,7 +2921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2821,7 +2946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2846,7 +2971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2871,7 +2996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2896,7 +3021,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q41607332",
+      "title": "The Descent from the Cross",
+      "date": "1587",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "gallerie-dell-accademia-venezia-murano-burano",
+      "location": "Gallerie dell'Accademia",
+      "city": "Venezia-Murano-Burano",
+      "country": "Italy",
+      "lat": 45.431078,
+      "lon": 12.328139,
+      "source": "http://www.wikidata.org/entity/Q41607332",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Accademia%20-%20Deposition%20by%20Tintoretto.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2921,32 +3071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q18687918",
-      "title": "Mary with the Child, Venerated by St. Marc and St. Luke",
-      "date": "1565",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "gemaldegalerie-berlin-bezirk-mitte",
-      "location": "Gemäldegalerie Berlin",
-      "city": "Bezirk Mitte",
-      "country": "Germany",
-      "lat": 52.508611111,
-      "lon": 13.364722222,
-      "source": "http://www.wikidata.org/entity/Q18687918",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20%281518%20-%201594%29%20-%20The%20Virgin%20and%20Child%20Adored%20by%20the%20Evangelists%20Sts.%20Mark%20and%20Luke%20-%20300%20-%20Gem%C3%A4ldegalerie.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2971,13 +3096,38 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q18687918",
+      "title": "The Virgin and Child Adored by the Evangelists Saints Mark and Luke",
+      "date": "1565",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "gemaldegalerie-berlin-bezirk-mitte",
+      "location": "Gemäldegalerie Berlin",
+      "city": "Bezirk Mitte",
+      "country": "Germany",
+      "lat": 52.508611111,
+      "lon": 13.364722222,
+      "source": "http://www.wikidata.org/entity/Q18687918",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20%281518%20-%201594%29%20-%20The%20Virgin%20and%20Child%20Adored%20by%20the%20Evangelists%20Sts.%20Mark%20and%20Luke%20-%20300%20-%20Gem%C3%A4ldegalerie.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
       "id": "Q107436590",
-      "title": "Three Venetian city chamberlains before St. Mark",
+      "title": "Three Venetian State Chamberlains",
       "date": "1571",
       "type": "Painting",
       "attribution": "Accepted",
@@ -2991,12 +3141,12 @@
       "lon": 13.364722222,
       "source": "http://www.wikidata.org/entity/Q107436590",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Three%20Venetian%20city%20chamberlains%20before%20St.%20Mark%20by%20Tintoretto%20%28Gem%C3%A4ldegalerie%2C%20Berlin%29%209459.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/1571%20Tintoretto%20Die%20drei%20venezianischen%20Stadtk%C3%A4mmerer%20Gem%C3%A4ldegalerie%20Berlin%20anagoria.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3021,7 +3171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3046,7 +3196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3071,7 +3221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3096,7 +3246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3121,7 +3271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3146,7 +3296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3171,7 +3321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3196,7 +3346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3221,7 +3371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3246,7 +3396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3271,7 +3421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3296,7 +3446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3321,7 +3471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3346,7 +3496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3371,7 +3521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3396,7 +3546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3421,7 +3571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3433,9 +3583,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
       "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
+      "city": "Innere Stadt",
       "country": "Austria",
       "lat": 48.203880555,
       "lon": 16.3616,
@@ -3446,7 +3596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3471,7 +3621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3483,9 +3633,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
       "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
+      "city": "Innere Stadt",
       "country": "Austria",
       "lat": 48.203880555,
       "lon": 16.3616,
@@ -3496,7 +3646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3508,9 +3658,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
       "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
+      "city": "Innere Stadt",
       "country": "Austria",
       "lat": 48.203880555,
       "lon": 16.3616,
@@ -3521,7 +3671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3546,7 +3696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3558,9 +3708,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
       "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
+      "city": "Innere Stadt",
       "country": "Austria",
       "lat": 48.203880555,
       "lon": 16.3616,
@@ -3571,7 +3721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3596,7 +3746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3621,7 +3771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3646,7 +3796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3671,7 +3821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3696,7 +3846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3721,7 +3871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3733,9 +3883,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
       "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
+      "city": "Innere Stadt",
       "country": "Austria",
       "lat": 48.203880555,
       "lon": 16.3616,
@@ -3746,7 +3896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3771,32 +3921,82 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q28019560",
+      "id": "Q28019408",
       "title": "Untitled record",
-      "date": "1580",
+      "date": "1543",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
       "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
+      "city": "Innere Stadt",
       "country": "Austria",
       "lat": 48.203880555,
       "lon": 16.3616,
-      "source": "http://www.wikidata.org/entity/Q28019560",
+      "source": "http://www.wikidata.org/entity/Q28019408",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Robusti%2C%20gen.%20Tintoretto%20-%20Bildnis%20eines%20Prokurators%20-%20GG%2021%20-%20Kunsthistorisches%20Museum.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Simsons%20Rache%20an%20den%20Philistern%2C%20um%201543-1544.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q28019503",
+      "title": "Untitled record",
+      "date": "1555",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
+      "location": "Kunsthistorisches Museum",
+      "city": "Innere Stadt",
+      "country": "Austria",
+      "lat": 48.203880555,
+      "lon": 16.3616,
+      "source": "http://www.wikidata.org/entity/Q28019503",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Bildnis%20eines%20dunkelb%C3%A4rtigen%2C%20blau%C3%A4ugigen%20Mannes%2C%20um%201555.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q28019451",
+      "title": "Untitled record",
+      "date": "1545",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
+      "location": "Kunsthistorisches Museum",
+      "city": "Innere Stadt",
+      "country": "Austria",
+      "lat": 48.203880555,
+      "lon": 16.3616,
+      "source": "http://www.wikidata.org/entity/Q28019451",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Mucius%20Scaevola%20vor%20Porsenna%2C%20um%201545.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3821,7 +4021,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q28019560",
+      "title": "Untitled record",
+      "date": "1580",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "kunsthistorisches-museum-innere-stadt",
+      "location": "Kunsthistorisches Museum",
+      "city": "Innere Stadt",
+      "country": "Austria",
+      "lat": 48.203880555,
+      "lon": 16.3616,
+      "source": "http://www.wikidata.org/entity/Q28019560",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Robusti%2C%20gen.%20Tintoretto%20-%20Bildnis%20eines%20Prokurators%20-%20GG%2021%20-%20Kunsthistorisches%20Museum.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3846,7 +4071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3871,57 +4096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q28019503",
-      "title": "Untitled record",
-      "date": "1555",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
-      "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
-      "country": "Austria",
-      "lat": 48.203880555,
-      "lon": 16.3616,
-      "source": "http://www.wikidata.org/entity/Q28019503",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Bildnis%20eines%20dunkelb%C3%A4rtigen%2C%20blau%C3%A4ugigen%20Mannes%2C%20um%201555.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q28019451",
-      "title": "Untitled record",
-      "date": "1545",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "kunsthistorisches-museum-vienna",
-      "location": "Kunsthistorisches Museum",
-      "city": "Vienna",
-      "country": "Austria",
-      "lat": 48.203880555,
-      "lon": 16.3616,
-      "source": "http://www.wikidata.org/entity/Q28019451",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Mucius%20Scaevola%20vor%20Porsenna%2C%20um%201545.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3946,7 +4121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3971,7 +4146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3996,7 +4171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4021,7 +4196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4046,7 +4221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4071,7 +4246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4096,7 +4271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4121,7 +4296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4146,7 +4321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4171,7 +4346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4196,7 +4371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4221,7 +4396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4246,7 +4421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4271,7 +4446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4296,7 +4471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4321,7 +4496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4346,7 +4521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4371,7 +4546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4396,7 +4571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4421,7 +4596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4446,7 +4621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4471,7 +4646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4496,7 +4671,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q17335752",
+      "title": "Angel from the Annunciation to the Virgin",
+      "date": "1600",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q17335752",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/De%20verkondiging%20aan%20Maria%20de%20engel%2C%20SK-A-3986.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4521,7 +4721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4546,7 +4746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4571,7 +4771,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q7232301",
+      "title": "Portrait of Christina of Denmark",
+      "date": "1556",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "munich-central-collecting-point-munich",
+      "location": "Munich Central Collecting Point",
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.145208333,
+      "lon": 11.566619444,
+      "source": "http://www.wikidata.org/entity/Q7232301",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Christina%20of%20Denmark%20with%20a%20globe%20and%20a%20compass.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4596,7 +4821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4621,7 +4846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4646,7 +4871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4671,7 +4896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4696,7 +4921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4721,7 +4946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4746,7 +4971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4771,7 +4996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4796,7 +5021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4821,7 +5046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4846,7 +5071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4871,7 +5096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4896,7 +5121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4921,7 +5146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4946,7 +5171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4971,7 +5196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4996,7 +5221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5021,7 +5246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5046,7 +5271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5071,7 +5296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5096,7 +5321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5121,7 +5346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5146,7 +5371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5171,7 +5396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5196,7 +5421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5221,7 +5446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5246,7 +5471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5271,7 +5496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5296,7 +5521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5321,7 +5546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5346,7 +5571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5371,7 +5596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5396,7 +5621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5421,7 +5646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5446,7 +5671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5471,7 +5696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5496,7 +5721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5521,7 +5746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5546,7 +5771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5571,7 +5796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5596,7 +5821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5621,7 +5846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5646,7 +5871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5671,7 +5896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5696,7 +5921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5721,7 +5946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5746,7 +5971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5771,7 +5996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5796,7 +6021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5821,82 +6046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q3013303",
-      "title": "Danae",
-      "date": "1570",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "museum-of-fine-arts-of-lyon-1st-arrondissement-of-lyon",
-      "location": "Museum of Fine Arts of Lyon",
-      "city": "1st arrondissement of Lyon",
-      "country": "France",
-      "lat": 45.766944444,
-      "lon": 4.833611111,
-      "source": "http://www.wikidata.org/entity/Q3013303",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoret-Dana%C3%A9-Lyon.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q28952743",
-      "title": "Madonna and Child with Saints",
-      "date": "1550",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "museum-of-fine-arts-of-lyon-1st-arrondissement-of-lyon",
-      "location": "Museum of Fine Arts of Lyon",
-      "city": "1st arrondissement of Lyon",
-      "country": "France",
-      "lat": 45.766944444,
-      "lon": 4.833611111,
-      "source": "http://www.wikidata.org/entity/Q28952743",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Virgin%20with%20Child%20with%20Saint%20Catherine%20Augustin%20Marc%20and%20John%20the%20Baptist-Tintoretto-MBA%20Lyon%20A122-IMG%200309.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q115676508",
-      "title": "Untitled record",
-      "date": "1580",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "museum-of-fine-arts-of-nancy-nancy",
-      "location": "Museum of Fine Arts of Nancy",
-      "city": "Nancy",
-      "country": "France",
-      "lat": 48.69346,
-      "lon": 6.18234,
-      "source": "http://www.wikidata.org/entity/Q115676508",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A9ploration%20du%20Christ%2C%20par%20Le%20Tintoret.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5921,7 +6071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5946,7 +6096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5971,7 +6121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -5996,7 +6146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6021,7 +6171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6046,7 +6196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6071,7 +6221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6096,7 +6246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6121,7 +6271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6146,7 +6296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6171,7 +6321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6196,7 +6346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6221,7 +6371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6246,7 +6396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6271,7 +6421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6296,7 +6446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6321,7 +6471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6346,7 +6496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6371,7 +6521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6396,7 +6546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6421,7 +6571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6446,7 +6596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6471,7 +6621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6496,7 +6646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6521,7 +6671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6546,7 +6696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6571,7 +6721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6596,7 +6746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6621,7 +6771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6646,7 +6796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6671,7 +6821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6696,7 +6846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6721,7 +6871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6746,7 +6896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6771,7 +6921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6796,7 +6946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6821,7 +6971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6846,7 +6996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6871,7 +7021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6896,7 +7046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6921,7 +7071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6946,7 +7096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6971,7 +7121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -6996,32 +7146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q7232301",
-      "title": "Portrait of Christina of Denmark",
-      "date": "1556",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "national-museum-of-serbia-belgrade",
-      "location": "National Museum of Serbia",
-      "city": "Belgrade",
-      "country": "Serbia",
-      "lat": 44.81677,
-      "lon": 20.45965,
-      "source": "http://www.wikidata.org/entity/Q7232301",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Christina%20of%20Denmark%20with%20a%20globe%20and%20a%20compass.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7046,7 +7171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7071,7 +7196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7096,7 +7221,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q52301423",
+      "title": "The Wise and Foolish Virgins",
+      "date": "1546",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "tintoretto",
+      "artistName": "Tintoretto",
+      "locationId": "national-trust-location-unknown",
+      "location": "National Trust",
+      "city": "Location unknown",
+      "country": "Country unknown",
+      "lat": 51.5637,
+      "lon": -1.7972,
+      "source": "http://www.wikidata.org/entity/Q52301423",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20%28studio%20of%29%20-%20The%20Wise%20and%20Foolish%20Virgins%2C%20c.1546.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q9319",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7121,7 +7271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7146,7 +7296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7171,7 +7321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7196,7 +7346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7221,7 +7371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7246,7 +7396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7271,7 +7421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7296,7 +7446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7321,7 +7471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7346,7 +7496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7371,7 +7521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7396,7 +7546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7421,7 +7571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7446,7 +7596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7471,7 +7621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7496,7 +7646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7521,7 +7671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7546,7 +7696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7571,7 +7721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7596,7 +7746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7621,7 +7771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7646,32 +7796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17335857",
-      "title": "Muse with Lute",
-      "date": "1550",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "rijksmuseum-amsterdam",
-      "location": "Rijksmuseum",
-      "city": "Amsterdam",
-      "country": "Netherlands",
-      "lat": 52.36,
-      "lon": 4.885277777,
-      "source": "http://www.wikidata.org/entity/Q17335857",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20Muze%20met%20luit.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7696,7 +7821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7721,7 +7846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7746,32 +7871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17335758",
-      "title": "Virgin from the Annunciation to the Virgin",
-      "date": "1560",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "rijksmuseum-amsterdam",
-      "location": "Rijksmuseum",
-      "city": "Amsterdam",
-      "country": "Netherlands",
-      "lat": 52.36,
-      "lon": 4.885277777,
-      "source": "http://www.wikidata.org/entity/Q17335758",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Robusti%20gen.%20Tintoretto%20%281518-1594%29%20-%20Mari%C3%A4%20Verk%C3%BCndigung%20-%203216%20-%20F%C3%BChrermuseum.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7796,7 +7896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7821,7 +7921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7846,7 +7946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7871,7 +7971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7896,7 +7996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7921,7 +8021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7946,32 +8046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q17335752",
-      "title": "Angel from the Annunciation to the Virgin",
-      "date": "1600",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "san-beneto-venice",
-      "location": "San Beneto",
-      "city": "Venice",
-      "country": "Italy",
-      "lat": 45.4356,
-      "lon": 12.332389,
-      "source": "http://www.wikidata.org/entity/Q17335752",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/De%20verkondiging%20aan%20Maria%20de%20engel%2C%20SK-A-3986.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -7996,7 +8071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8021,7 +8096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8046,7 +8121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8071,7 +8146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8096,7 +8171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8121,7 +8196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8146,7 +8221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8171,7 +8246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8196,7 +8271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8221,32 +8296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q41607332",
-      "title": "The Descent from the Cross",
-      "date": "1587",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "santa-maria-dell-umilta-venice",
-      "location": "Santa Maria dell'Umiltà",
-      "city": "Venice",
-      "country": "Italy",
-      "lat": 45.429638888,
-      "lon": 12.334833333,
-      "source": "http://www.wikidata.org/entity/Q41607332",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Accademia%20-%20Deposition%20by%20Tintoretto.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8271,7 +8321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8296,7 +8346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8321,7 +8371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8346,7 +8396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8371,7 +8421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8396,7 +8446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8421,7 +8471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8446,7 +8496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8471,7 +8521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8496,7 +8546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8521,7 +8571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8546,7 +8596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8571,7 +8621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8596,7 +8646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8621,7 +8671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8646,7 +8696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8671,7 +8721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8696,7 +8746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8721,7 +8771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8746,7 +8796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8771,7 +8821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8796,7 +8846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8821,7 +8871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8846,7 +8896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8871,7 +8921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8896,7 +8946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8921,7 +8971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8946,7 +8996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8971,7 +9021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -8996,7 +9046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9021,7 +9071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9046,7 +9096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9071,7 +9121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9096,7 +9146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9121,7 +9171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9146,7 +9196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9171,7 +9221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9196,7 +9246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9211,7 +9261,7 @@
       "locationId": "stadel-museum-frankfurt",
       "location": "Städel Museum",
       "city": "Frankfurt",
-      "country": "Germany",
+      "country": "German Confederation",
       "lat": 50.10322,
       "lon": 8.67388,
       "source": "http://www.wikidata.org/entity/Q64787735",
@@ -9221,7 +9271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9246,7 +9296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9271,7 +9321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9296,7 +9346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9321,7 +9371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9346,7 +9396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9371,7 +9421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9396,7 +9446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9408,9 +9458,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9421,7 +9471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9433,9 +9483,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9446,7 +9496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9458,9 +9508,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9471,7 +9521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9483,9 +9533,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9496,7 +9546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9508,9 +9558,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9521,7 +9571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9533,9 +9583,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9546,7 +9596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9558,9 +9608,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9571,7 +9621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9583,9 +9633,9 @@
       "attribution": "Accepted",
       "artistId": "tintoretto",
       "artistName": "Tintoretto",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -9596,32 +9646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q52301423",
-      "title": "The Wise and Foolish Virgins",
-      "date": "1546",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "tintoretto",
-      "artistName": "Tintoretto",
-      "locationId": "upton-house-ratley-and-upton",
-      "location": "Upton House",
-      "city": "Ratley and Upton",
-      "country": "United Kingdom",
-      "lat": 52.1083,
-      "lon": -1.4616,
-      "source": "http://www.wikidata.org/entity/Q52301423",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20%28studio%20of%29%20-%20The%20Wise%20and%20Foolish%20Virgins%2C%20c.1546.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20%28cropped%29.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9646,7 +9671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9671,7 +9696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9696,7 +9721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9721,7 +9746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9746,7 +9771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9771,7 +9796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9796,7 +9821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -9821,7 +9846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q9319",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     }

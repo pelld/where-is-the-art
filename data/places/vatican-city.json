@@ -198,7 +198,7 @@
       "artistName": "Caravaggio",
       "reviewStatus": "generated",
       "title": "The Entombment of Christ",
-      "date": "1600",
+      "date": "1603",
       "type": "Painting",
       "attribution": "Accepted",
       "locationId": "pinacoteca-vaticana-vatican-city",
@@ -820,6 +820,25 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg"
     },
     {
+      "id": "Q81847815",
+      "artistId": "raphael",
+      "artistName": "Raphael",
+      "reviewStatus": "generated",
+      "title": "Acts of the Apostles",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "vatican-museums-vatican-city",
+      "location": "Vatican Museums",
+      "city": "Vatican City",
+      "country": "Vatican City",
+      "lat": 41.906388888,
+      "lon": 12.454444444,
+      "source": "http://www.wikidata.org/entity/Q81847815",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pesca%20miracolosa.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg"
+    },
+    {
       "id": "Q76844726",
       "artistId": "raphael",
       "artistName": "Raphael",
@@ -1025,7 +1044,7 @@
       "lat": 41.906388888,
       "lon": 12.454444444,
       "source": "http://www.wikidata.org/entity/Q549953",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raphaels%20Disputation%20of%20the%20Holy%20Sacrament.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Disputa%20del%20Sacramento%20%28Rafael%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg"
     },
     {
@@ -1528,7 +1547,7 @@
       "artistName": "Raphael",
       "reviewStatus": "generated",
       "title": "The Parnassus",
-      "date": "1500",
+      "date": "1600",
       "type": "Painting",
       "attribution": "Accepted",
       "locationId": "vatican-museums-vatican-city",
@@ -1597,6 +1616,25 @@
       "source": "http://www.wikidata.org/entity/Q3983944",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Volta%20della%20stanza%20della%20segnatura%2004%20teologia.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg"
+    },
+    {
+      "id": "Q26221218",
+      "artistId": "van-gogh",
+      "artistName": "Vincent van Gogh",
+      "reviewStatus": "generated",
+      "title": "Pietà",
+      "date": "1889",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "vatican-museums-vatican-city",
+      "location": "Vatican Museums",
+      "city": "Vatican City",
+      "country": "Vatican City",
+      "lat": 41.906388888,
+      "lon": 12.454444444,
+      "source": "http://www.wikidata.org/entity/Q26221218",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Piet%C3%A0%20by%20Vincent%20van%20Gogh%20%281889%29.JPG",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20-%20Vincent%20van%20Gogh.jpg"
     }
   ]
 }

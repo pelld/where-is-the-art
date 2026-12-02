@@ -3,25 +3,6 @@
   "country": "Luxembourg",
   "artworks": [
     {
-      "id": "Q112227480",
-      "artistId": "lucas-cranach-the-elder",
-      "artistName": "Lucas Cranach the Elder",
-      "reviewStatus": "generated",
-      "title": "Charity",
-      "date": "1600",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-archeology-history-and-art-luxembourg",
-      "location": "National Museum of Archeology, History and Art",
-      "city": "Luxembourg",
-      "country": "Luxembourg",
-      "lat": 49.611944444,
-      "lon": 6.133055555,
-      "source": "http://www.wikidata.org/entity/Q112227480",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20l%27Ancien%20-%20La%20Charit%C3%A9.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%20%C3%84.%20063.jpg"
-    },
-    {
       "id": "Q92082384",
       "artistId": "eugene-delacroix",
       "artistName": "Eugène Delacroix",

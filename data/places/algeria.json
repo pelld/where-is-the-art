@@ -56,7 +56,7 @@
       "lat": 36.746111111,
       "lon": 3.072222222,
       "source": "http://www.wikidata.org/entity/Q83647722",
-      "externalImage": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A9nie%20Estruc%20dite%20Nini%2C%20%C3%A0%20la%20fenetre%2C%20Eragny%20%281884%29%20-%20PRDS%20769.png",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pissarro-portrait-c1900.jpg"
     },
     {
@@ -79,25 +79,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pissarro-portrait-c1900.jpg"
     },
     {
-      "id": "Q83647708",
-      "artistId": "monet",
-      "artistName": "Claude Monet",
-      "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "1886",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-fine-arts-of-algiers-algiers",
-      "location": "National Museum of Fine Arts of Algiers",
-      "city": "Algiers",
-      "country": "Algeria",
-      "lat": 36.746111111,
-      "lon": 3.072222222,
-      "source": "http://www.wikidata.org/entity/Q83647708",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Monet%20w1118.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%201899%20Nadar%20crop.jpg"
-    },
-    {
       "id": "Q83647745",
       "artistId": "edouard-vuillard",
       "artistName": "Édouard Vuillard",
@@ -117,25 +98,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%2C%20Aged%2021%20A21192.jpg"
     },
     {
-      "id": "Q83647679",
-      "artistId": "eugene-delacroix",
-      "artistName": "Eugène Delacroix",
-      "reviewStatus": "generated",
-      "title": "Untitled record",
-      "date": "Date unknown",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "national-museum-of-fine-arts-of-algiers-algiers",
-      "location": "National Museum of Fine Arts of Algiers",
-      "city": "Algiers",
-      "country": "Algeria",
-      "lat": 36.746111111,
-      "lon": 3.072222222,
-      "source": "http://www.wikidata.org/entity/Q83647679",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Delacroix%20-%20Giaour%20traversant%20un%20gu%C3%A9%20-%20MBA%20Alger.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20-%20Eug%C3%A8ne%20Delacroix%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%2025.jpg"
-    },
-    {
       "id": "Q115676208",
       "artistId": "eugene-delacroix",
       "artistName": "Eugène Delacroix",
@@ -152,6 +114,25 @@
       "lon": 3.072222222,
       "source": "http://www.wikidata.org/entity/Q115676208",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Numa%20Pompilius%20re%C3%A7oit%20les%20conseils%20de%20la%20nymphe%20%C3%89g%C3%A9rie.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20-%20Eug%C3%A8ne%20Delacroix%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%2025.jpg"
+    },
+    {
+      "id": "Q83647679",
+      "artistId": "eugene-delacroix",
+      "artistName": "Eugène Delacroix",
+      "reviewStatus": "generated",
+      "title": "Untitled record",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "locationId": "national-museum-of-fine-arts-of-algiers-algiers",
+      "location": "National Museum of Fine Arts of Algiers",
+      "city": "Algiers",
+      "country": "Algeria",
+      "lat": 36.746111111,
+      "lon": 3.072222222,
+      "source": "http://www.wikidata.org/entity/Q83647679",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Delacroix%20-%20Giaour%20traversant%20un%20gu%C3%A9%20-%20MBA%20Alger.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20-%20Eug%C3%A8ne%20Delacroix%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%2025.jpg"
     },
     {

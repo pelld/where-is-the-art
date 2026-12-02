@@ -21,7 +21,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -46,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +71,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q1720631",
+      "title": "Castelfranco Madonna",
+      "date": "1503",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "giorgione",
+      "artistName": "Giorgione",
+      "locationId": "cathedral-of-castelfranco-veneto-castelfranco-veneto",
+      "location": "Cathedral of Castelfranco Veneto",
+      "city": "Castelfranco Veneto",
+      "country": "Italy",
+      "lat": 45.670884,
+      "lon": 11.926769,
+      "source": "http://www.wikidata.org/entity/Q1720631",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20-%20Pala%20di%20Castelfranco.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20059.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q8459",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -171,32 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q1720631",
-      "title": "Castelfranco Madonna",
-      "date": "1503",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "giorgione",
-      "artistName": "Giorgione",
-      "locationId": "dome-of-castlefranco-veneto-castelfranco-veneto",
-      "location": "Dome of Castlefranco Veneto",
-      "city": "Castelfranco Veneto",
-      "country": "Italy",
-      "lat": 45.670884,
-      "lon": 11.926769,
-      "source": "http://www.wikidata.org/entity/Q1720631",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20-%20Pala%20di%20Castelfranco.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20059.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -321,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -346,7 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -371,7 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -396,7 +396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -546,7 +546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -571,7 +571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -596,14 +596,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
       "id": "Q877191",
       "title": "The Three Philosophers",
-      "date": "1500",
+      "date": "1508",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "giorgione",
@@ -621,7 +621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -646,7 +646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -671,7 +671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -796,7 +796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -821,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -846,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -871,7 +871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -921,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -946,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1096,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1121,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1133,9 +1133,9 @@
       "attribution": "Accepted",
       "artistId": "giorgione",
       "artistName": "Giorgione",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -1146,7 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1158,9 +1158,9 @@
       "attribution": "Accepted",
       "artistId": "giorgione",
       "artistName": "Giorgione",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -1171,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1183,9 +1183,9 @@
       "attribution": "Accepted",
       "artistId": "giorgione",
       "artistName": "Giorgione",
-      "locationId": "uffizi-gallery-florence",
+      "locationId": "uffizi-gallery-borough-1",
       "location": "Uffizi Gallery",
-      "city": "Florence",
+      "city": "borough 1",
       "country": "Italy",
       "lat": 43.768333333,
       "lon": 11.255277777,
@@ -1196,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q8459",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     }

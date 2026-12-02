@@ -288,25 +288,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Henri%20Matisse%201933%20May%2020.jpg"
     },
     {
-      "id": "Q93629436",
-      "artistId": "jean-baptiste-camille-corot",
-      "artistName": "Jean-Baptiste-Camille Corot",
-      "reviewStatus": "generated",
-      "title": "Landscape with lake",
-      "date": "Date unknown",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "zambaccian-museum-bucharest",
-      "location": "Zambaccian Museum",
-      "city": "Bucharest",
-      "country": "Romania",
-      "lat": 44.46085,
-      "lon": 26.091,
-      "source": "http://www.wikidata.org/entity/Q93629436",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Corot%20-%20Paysage%20avec%20un%20lac%20-%20Mus%C3%A9e%20Zambaccian.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille%20Corot%20c1850.png"
-    },
-    {
       "id": "Q68372798",
       "artistId": "paul-cezanne",
       "artistName": "Paul Cézanne",

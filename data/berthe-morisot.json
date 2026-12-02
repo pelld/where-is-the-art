@@ -21,7 +21,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -46,7 +46,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -71,7 +71,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -96,7 +96,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -121,7 +121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -146,7 +146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -171,7 +171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -196,7 +196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -221,7 +221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -246,7 +246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -271,7 +271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -296,7 +296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -321,7 +321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -346,7 +346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -371,32 +371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q83507823",
-      "title": "Untitled record",
-      "date": "Date unknown",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "collection-bemberg-toulouse",
-      "location": "Collection Bemberg",
-      "city": "Toulouse",
-      "country": "France",
-      "lat": 43.6003,
-      "lon": 1.44206,
-      "source": "http://www.wikidata.org/entity/Q83507823",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bemberg%20Fondation%20Toulouse%20Jeune%20fille%20lisant%20de%20Berthe%20Morisot%20Pastel%2044x33.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -421,7 +396,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q83507823",
+      "title": "Untitled record",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "collection-bemberg-toulouse",
+      "location": "Collection Bemberg",
+      "city": "Toulouse",
+      "country": "France",
+      "lat": 43.6003,
+      "lon": 1.44206,
+      "source": "http://www.wikidata.org/entity/Q83507823",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Bemberg%20Fondation%20Toulouse%20Jeune%20fille%20lisant%20de%20Berthe%20Morisot%20Pastel%2044x33.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -446,7 +446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -471,7 +471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -496,7 +496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -521,7 +521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -546,12 +546,12 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q133258078",
+      "id": "Q64537424",
       "title": "Girl Seated",
       "date": "1894",
       "type": "Painting",
@@ -564,14 +564,14 @@
       "country": "United States",
       "lat": 38.891388888,
       "lon": -77.02,
-      "source": "http://www.wikidata.org/entity/Q133258078",
+      "source": "http://www.wikidata.org/entity/Q64537424",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%2C%20Girl%20Seated%2C%201894%2C%20NGA%2052305.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -596,7 +596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -621,7 +621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -646,14 +646,39 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q64537425",
+      "title": "Landscape",
+      "date": "Date unknown",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "collection-unknown-washington-d-c",
+      "location": "Collection unknown",
+      "city": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.891388888,
+      "lon": -77.02,
+      "source": "http://www.wikidata.org/entity/Q64537425",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%2C%20Landscape%2C%20NGA%2052306.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
       "id": "Q133258049",
       "title": "Landscape",
-      "date": "Date unknown",
+      "date": "1900",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "berthe-morisot",
@@ -671,7 +696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -696,7 +721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -721,7 +746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -746,7 +771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -771,7 +796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -796,7 +821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -821,7 +846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -846,13 +871,13 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q133050673",
-      "title": "Spring landscape",
+      "id": "Q64537427",
+      "title": "Spring Landscape",
       "date": "1890",
       "type": "Painting",
       "attribution": "Accepted",
@@ -864,14 +889,14 @@
       "country": "United States",
       "lat": 38.891388888,
       "lon": -77.02,
-      "source": "http://www.wikidata.org/entity/Q133050673",
+      "source": "http://www.wikidata.org/entity/Q64537427",
       "image": "",
       "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%2C%20Spring%20Landscape%2C%20c.%201890-1891%2C%20NGA%2052307.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -896,7 +921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -921,7 +946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -946,7 +971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -971,7 +996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -996,7 +1021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1021,7 +1046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1046,7 +1071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1071,7 +1096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1096,7 +1121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1121,7 +1146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1146,7 +1171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1171,7 +1196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1196,7 +1221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1221,7 +1246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1246,7 +1271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1271,7 +1296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1296,7 +1321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1321,7 +1346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1346,7 +1371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1371,7 +1396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1396,7 +1421,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q105636928",
+      "title": "Boats (Entry of the Midina to the Isle of Wight)",
+      "date": "1895",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "fogg-museum-cambridge",
+      "location": "Fogg Museum",
+      "city": "Cambridge",
+      "country": "United States",
+      "lat": 42.37409,
+      "lon": -71.114358,
+      "source": "http://www.wikidata.org/entity/Q105636928",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20-%20boats-entry-to-the-medina-in-the-isle-of-wight.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1421,7 +1471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1446,7 +1496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1471,7 +1521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1496,32 +1546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q105636928",
-      "title": "Boats (Entry of the Midina to the Isle of Wight)",
-      "date": "1895",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "harvard-art-museums-cambridge",
-      "location": "Harvard Art Museums",
-      "city": "Cambridge",
-      "country": "United States",
-      "lat": 42.37416667,
-      "lon": -71.11472222,
-      "source": "http://www.wikidata.org/entity/Q105636928",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20-%20boats-entry-to-the-medina-in-the-isle-of-wight.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1546,7 +1571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1571,7 +1596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1596,7 +1621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1621,7 +1646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1646,7 +1671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1671,7 +1696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1696,7 +1721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1721,7 +1746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1746,7 +1771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1771,7 +1796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1796,7 +1821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1821,7 +1846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1846,7 +1871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1871,7 +1896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1896,7 +1921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1921,7 +1946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1946,7 +1971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1971,7 +1996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -1996,14 +2021,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
       "id": "Q131862740",
       "title": "Young woman seated on a sofa",
-      "date": "Date unknown",
+      "date": "1900",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "berthe-morisot",
@@ -2021,7 +2046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2046,7 +2071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2071,7 +2096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2096,7 +2121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2121,7 +2146,57 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q106765159",
+      "title": "La Leçon de dessin",
+      "date": "1889",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "musee-d-art-et-d-histoire-geneve-geneva",
+      "location": "Musée d’Art et d’Histoire Genève",
+      "city": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.199304,
+      "lon": 6.151574,
+      "source": "http://www.wikidata.org/entity/Q106765159",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q67799034",
+      "title": "Portrait de Jeanne Pontillon",
+      "date": "1894",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "musee-d-art-et-d-histoire-geneve-geneva",
+      "location": "Musée d’Art et d’Histoire Genève",
+      "city": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.199304,
+      "lon": 6.151574,
+      "source": "http://www.wikidata.org/entity/Q67799034",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%20Portrait%20Jeanne%20Pontillon.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2146,7 +2221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2171,7 +2246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2196,7 +2271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2221,7 +2296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2246,7 +2321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2271,7 +2346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2296,7 +2371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2321,7 +2396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2346,7 +2421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2371,7 +2446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2396,7 +2471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2408,10 +2483,10 @@
       "attribution": "Accepted",
       "artistId": "berthe-morisot",
       "artistName": "Berthe Morisot",
-      "locationId": "musee-des-beaux-arts-de-bordeaux-location-unknown",
+      "locationId": "musee-des-beaux-arts-de-bordeaux-bordeaux",
       "location": "Musée des Beaux-Arts de Bordeaux",
-      "city": "Location unknown",
-      "country": "Country unknown",
+      "city": "Bordeaux",
+      "country": "France",
       "lat": 44.8374,
       "lon": -0.581,
       "source": "http://www.wikidata.org/entity/Q123055478",
@@ -2421,7 +2496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2446,7 +2521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2471,7 +2546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2496,7 +2571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2521,7 +2596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2546,7 +2621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2571,7 +2646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2596,7 +2671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2616,12 +2691,12 @@
       "lon": 2.267383323,
       "source": "http://www.wikidata.org/entity/Q26164546",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%20-%20Eug%C3%A8ne%20Manet%20%C3%A0%20l%27%C3%AEle%20de%20Wight.jpg",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%20-%20Eug%C3%A8ne%20Manet%20on%20the%20Isle%20of%20Wight%20%281875%2C%20Mus%C3%A9e%20Marmottan%20Monet%2C%20Paris%29.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2646,7 +2721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2671,7 +2746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2696,7 +2771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2721,7 +2796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2746,7 +2821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2771,7 +2846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2796,7 +2871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2821,7 +2896,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q63928949",
+      "title": "Untitled record",
+      "date": "1875",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
+      "location": "Musée Marmottan Monet",
+      "city": "16th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859279605,
+      "lon": 2.267383323,
+      "source": "http://www.wikidata.org/entity/Q63928949",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Au%20Bal%2C%201875%2C%20Eva%20Gonzal%C3%A8s%20-%20Parcours%20d%27une%20artiste%20libre%2C%2006.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2846,7 +2946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2871,107 +2971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q105099633",
-      "title": "Untitled record",
-      "date": "1895",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
-      "location": "Musée Marmottan Monet",
-      "city": "16th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859279605,
-      "lon": 2.267383323,
-      "source": "http://www.wikidata.org/entity/Q105099633",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q105099645",
-      "title": "Untitled record",
-      "date": "1884",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
-      "location": "Musée Marmottan Monet",
-      "city": "16th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859279605,
-      "lon": 2.267383323,
-      "source": "http://www.wikidata.org/entity/Q105099645",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20Rose%20Tr%C3%A9mi%C3%A8re.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q105099636",
-      "title": "Untitled record",
-      "date": "1893",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
-      "location": "Musée Marmottan Monet",
-      "city": "16th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859279605,
-      "lon": 2.267383323,
-      "source": "http://www.wikidata.org/entity/Q105099636",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%20Marmottan.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q105099662",
-      "title": "Untitled record",
-      "date": "1892",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
-      "location": "Musée Marmottan Monet",
-      "city": "16th arrondissement of Paris",
-      "country": "France",
-      "lat": 48.859279605,
-      "lon": 2.267383323,
-      "source": "http://www.wikidata.org/entity/Q105099662",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -2996,14 +2996,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
-      "id": "Q63928949",
+      "id": "Q105099633",
       "title": "Untitled record",
-      "date": "1875",
+      "date": "1895",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "berthe-morisot",
@@ -3014,14 +3014,39 @@
       "country": "France",
       "lat": 48.859279605,
       "lon": 2.267383323,
-      "source": "http://www.wikidata.org/entity/Q63928949",
+      "source": "http://www.wikidata.org/entity/Q105099633",
       "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Au%20bal%2C%20par%20Berthe%20Morisot.jpg",
+      "externalImage": "",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q105099645",
+      "title": "Untitled record",
+      "date": "1884",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
+      "location": "Musée Marmottan Monet",
+      "city": "16th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859279605,
+      "lon": 2.267383323,
+      "source": "http://www.wikidata.org/entity/Q105099645",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20Rose%20Tr%C3%A9mi%C3%A8re.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3046,7 +3071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3071,7 +3096,32 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q105099636",
+      "title": "Untitled record",
+      "date": "1893",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
+      "location": "Musée Marmottan Monet",
+      "city": "16th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859279605,
+      "lon": 2.267383323,
+      "source": "http://www.wikidata.org/entity/Q105099636",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%20Marmottan.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3096,7 +3146,82 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q105099662",
+      "title": "Untitled record",
+      "date": "1892",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "musee-marmottan-monet-16th-arrondissement-of-paris",
+      "location": "Musée Marmottan Monet",
+      "city": "16th arrondissement of Paris",
+      "country": "France",
+      "lat": 48.859279605,
+      "lon": 2.267383323,
+      "source": "http://www.wikidata.org/entity/Q105099662",
+      "image": "",
+      "externalImage": "",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q142248334",
+      "title": "Bather in Shirt",
+      "date": "1894",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "museo-soumaya-mexico-city",
+      "location": "Museo Soumaya",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.44066,
+      "lon": -99.20462,
+      "source": "http://www.wikidata.org/entity/Q142248334",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20-%20BAIGNEUSE%20EN%20CHEMISE%2C%201894.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
+        "reviewStatus": "generated"
+      }
+    },
+    {
+      "id": "Q142248351",
+      "title": "Study of woods",
+      "date": "1893",
+      "type": "Painting",
+      "attribution": "Accepted",
+      "artistId": "berthe-morisot",
+      "artistName": "Berthe Morisot",
+      "locationId": "museo-soumaya-mexico-city",
+      "location": "Museo Soumaya",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.44066,
+      "lon": -99.20462,
+      "source": "http://www.wikidata.org/entity/Q142248351",
+      "image": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20-%20%C3%89TUDE%20DE%20FOR%C3%8AT%2C%201893.jpg",
+      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
+      "provenance": {
+        "source": "Wikidata",
+        "artistQid": "Q105320",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3121,14 +3246,14 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
     {
       "id": "Q118330142",
       "title": "Jeanne Pontillon à la capeline",
-      "date": "Date unknown",
+      "date": "1900",
       "type": "Painting",
       "attribution": "Accepted",
       "artistId": "berthe-morisot",
@@ -3146,57 +3271,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q106765159",
-      "title": "La Leçon de dessin",
-      "date": "1889",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "museum-of-art-and-history-geneva-geneva",
-      "location": "Museum of Art and History Geneva",
-      "city": "Geneva",
-      "country": "Switzerland",
-      "lat": 46.199304,
-      "lon": 6.151574,
-      "source": "http://www.wikidata.org/entity/Q106765159",
-      "image": "",
-      "externalImage": "",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
-        "reviewStatus": "generated"
-      }
-    },
-    {
-      "id": "Q67799034",
-      "title": "Portrait de Jeanne Pontillon",
-      "date": "1894",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "artistId": "berthe-morisot",
-      "artistName": "Berthe Morisot",
-      "locationId": "museum-of-art-and-history-geneva-geneva",
-      "location": "Museum of Art and History Geneva",
-      "city": "Geneva",
-      "country": "Switzerland",
-      "lat": 46.199304,
-      "lon": 6.151574,
-      "source": "http://www.wikidata.org/entity/Q67799034",
-      "image": "",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%20Portrait%20Jeanne%20Pontillon.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
-      "provenance": {
-        "source": "Wikidata",
-        "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3221,7 +3296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3246,7 +3321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3271,7 +3346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3296,7 +3371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3321,7 +3396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3346,7 +3421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3371,7 +3446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3396,7 +3471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3421,7 +3496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3446,7 +3521,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3471,7 +3546,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3483,9 +3558,9 @@
       "attribution": "Accepted",
       "artistId": "berthe-morisot",
       "artistName": "Berthe Morisot",
-      "locationId": "national-museum-of-art-architecture-and-design-oslo",
+      "locationId": "national-museum-of-art-architecture-and-design-location-unknown",
       "location": "National Museum of Art, Architecture and Design",
-      "city": "Oslo",
+      "city": "Location unknown",
       "country": "Norway",
       "lat": 59.911666666,
       "lon": 10.729166666,
@@ -3496,7 +3571,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3521,7 +3596,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3546,7 +3621,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3571,7 +3646,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3596,7 +3671,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3621,7 +3696,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3646,7 +3721,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3671,7 +3746,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3696,7 +3771,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3721,7 +3796,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3746,7 +3821,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3771,7 +3846,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3796,7 +3871,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3821,7 +3896,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3846,7 +3921,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3871,7 +3946,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3896,7 +3971,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3921,7 +3996,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3946,7 +4021,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3971,7 +4046,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -3996,7 +4071,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4021,7 +4096,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4046,7 +4121,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4071,7 +4146,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4096,7 +4171,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4121,7 +4196,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4146,7 +4221,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4171,7 +4246,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4191,12 +4266,12 @@
       "lon": -83.559444444,
       "source": "http://www.wikidata.org/entity/Q78654710",
       "image": "",
-      "externalImage": "",
+      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20-%20in-the-garden-at-maurecourt.jpg",
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Morisot%20berthe%20photo.jpg",
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4221,7 +4296,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4246,7 +4321,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4271,7 +4346,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4296,7 +4371,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4321,7 +4396,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4346,7 +4421,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4371,7 +4446,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4396,7 +4471,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     },
@@ -4421,7 +4496,7 @@
       "provenance": {
         "source": "Wikidata",
         "artistQid": "Q105320",
-        "retrieved": "2026-11-01",
+        "retrieved": "2026-12-02",
         "reviewStatus": "generated"
       }
     }

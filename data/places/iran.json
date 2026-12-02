@@ -174,25 +174,6 @@
       "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin%201891.png"
     },
     {
-      "id": "Q21027920",
-      "artistId": "pierre-auguste-renoir",
-      "artistName": "Pierre-Auguste Renoir",
-      "reviewStatus": "generated",
-      "title": "Gabrielle with Open Blouse",
-      "date": "1907",
-      "type": "Painting",
-      "attribution": "Accepted",
-      "locationId": "tehran-museum-of-contemporary-art-district-6",
-      "location": "Tehran Museum of Contemporary Art",
-      "city": "District 6",
-      "country": "Iran",
-      "lat": 35.711388888,
-      "lon": 51.390555555,
-      "source": "http://www.wikidata.org/entity/Q21027920",
-      "externalImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%20042.jpg",
-      "artistImage": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Auguste%20Renoir%2C%20uncropped%20image.jpg"
-    },
-    {
       "id": "Q105103218",
       "artistId": "suzanne-valadon",
       "artistName": "Suzanne Valadon",
